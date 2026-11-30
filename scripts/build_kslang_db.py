@@ -4373,6 +4373,54 @@ MEME = [
      "주말에 카페에서 다꾸하면서 힐링했어.", "I spent the weekend at a café doing 다꾸. So relaxing.",
      "Pasé el fin de semana en un café haciendo 다꾸. Qué relajante.",
      "Hobby communities, stationery shops, social media", "Verified (web-checked)"),
+    ("웃수저", "ut-su-jeo", "Born funny",
+     "Someone born with a natural gift for making people laugh. A play on 금수저 (\"gold spoon\", born rich): 웃음 (laughter) + 수저 (spoon).",
+     "Alguien que nació con el don natural de hacer reír. Juego de palabras con 금수저 (\"cuchara de oro\", nacer rico): 웃음 (risa) + 수저 (cuchara).",
+     "우리 반 반장은 진짜 웃수저야. 말만 하면 다 웃어.", "Our class president is a total 웃수저. Everyone laughs the second she talks.",
+     "Nuestra delegada de clase es una 웃수저 total. Todos se ríen apenas habla.",
+     "Compliment for a naturally funny friend, family member or TV personality", "Verified (web-checked)"),
+    ("밥수저", "bap-su-jeo", "Born to eat",
+     "Someone who isn't rich or especially funny but loves food and always eats with gusto. Another member of the -수저 (spoon) word family.",
+     "Alguien que no es rico ni especialmente gracioso, pero ama la comida y siempre come con ganas. Otro miembro de la familia -수저 (cuchara).",
+     "난 금수저도 웃수저도 아니고 그냥 밥수저야.", "I'm not a gold spoon or a funny spoon, I'm just a rice spoon.",
+     "No soy cuchara de oro ni cuchara graciosa, solo soy cuchara de arroz.",
+     "Self-deprecating joke among friends, usually at a meal", "Verified (web-checked)"),
+    ("뽀시래기", "ppo-si-rae-gi", "Tiny cutie",
+     "Something small and adorable: a little kid, a puppy, a kitten, a tiny cute object. Originally a regional dialect word for crumbs (부스러기).",
+     "Algo pequeño y adorable: un niño chiquito, un cachorro, un gatito, un objeto mini y tierno. Originalmente era una palabra dialectal para \"migajas\" (부스러기).",
+     "이 강아지 완전 뽀시래기야, 손바닥만 해!", "This puppy is such a 뽀시래기, it's the size of my palm!",
+     "¡Este cachorro es un 뽀시래기 total, cabe en mi mano!",
+     "Gushing over babies, pets and mini things online", "Verified (web-checked)"),
+    ("독파민", "dok-pa-min", "Book dopamine",
+     "The rush of fun and accomplishment you get from reading, especially from finishing a book. 독서 (reading) + 도파민 (dopamine).",
+     "La emoción y la sensación de logro que da leer, sobre todo terminar un libro. 독서 (lectura) + 도파민 (dopamina).",
+     "마지막 장 덮는 순간 독파민 터졌다.", "The moment I closed the last page, the 독파민 hit.",
+     "En cuanto cerré la última página, me llegó el 독파민.",
+     "Book lovers' posts on SNS and reading-challenge communities", "Verified (web-checked)"),
+    ("오독완", "o-dok-wan", "Today's reading: done",
+     "Short for 오늘의 독서 완료, \"today's reading, done.\" A hashtag-style check-in after your daily reading.",
+     "Abreviatura de 오늘의 독서 완료, \"lectura de hoy, lista\". Un registro estilo hashtag después de leer cada día.",
+     "자기 전에 30페이지 읽고 오독완 인증!", "Read 30 pages before bed, 오독완 posted!",
+     "¡Leí 30 páginas antes de dormir, 오독완 publicado!",
+     "Reading-habit posts and hashtags on Instagram and Threads", "Verified (web-checked)"),
+    ("벽돌책", "byeok-dol-chaek", "Brick book",
+     "A playful name for a book so thick and long it's like a brick.",
+     "Forma divertida de llamar a un libro tan grueso y largo que parece un ladrillo.",
+     "이번 달 목표는 벽돌책 한 권 끝내기야.", "This month's goal is finishing one 벽돌책.",
+     "La meta de este mes es terminar un 벽돌책.",
+     "Reading challenges, book clubs and bookstore talk", "Verified (web-checked)"),
+    ("맵찔이", "maep-jjil-i", "Spice wimp",
+     "A playful name for someone who can't handle spicy food. 맵다 (spicy) + 찌질이 (wimp).",
+     "Forma juguetona de llamar a alguien que no aguanta la comida picante. 맵다 (picante) + 찌질이 (debilucho).",
+     "난 맵찔이라 불닭은 우유 없이 못 먹어.", "I'm a 맵찔이, I can't eat buldak without milk.",
+     "Soy 맵찔이, no puedo comer buldak sin leche.",
+     "Ordering food, mukbang comments, spicy-noodle challenges", "Verified (web-checked)"),
+    ("맵부심", "maep-bu-sim", "Spice pride",
+     "Pride in being able to eat really spicy food. 맵다 (spicy) + 자부심 (pride).",
+     "El orgullo de poder comer comida muy picante. 맵다 (picante) + 자부심 (orgullo).",
+     "맵부심 부리다가 결국 물 세 컵 마셨어.", "I showed off my 맵부심 and ended up drinking three glasses of water.",
+     "Presumí mi 맵부심 y terminé tomando tres vasos de agua.",
+     "Spicy-food challenges, friends ordering tteokbokki or mala", "Verified (web-checked)"),
 ]
 
 DATING = [
@@ -5006,6 +5054,18 @@ DATING = [
      "친구로만 생각했는데 갑자기 고백공격 당해서 너무 어색해.", "I only saw him as a friend, then he hit me with a confession attack. So awkward.",
      "Solo lo veía como amigo y de repente me lanzó un ataque de confesión. Qué incómodo.",
      "Dating talk and online posts", "Verified (web-checked)"),
+    ("샬랑", "syal-lang", "Chalant",
+     "A Gen Z dating style that's the opposite of playing it cool: openly showing real interest and honest feelings. From the TikTok slang \"chalant.\"",
+     "Un estilo de citas de la Gen Z que es lo contrario de hacerse el indiferente: mostrar interés real y sentimientos sinceros. Viene del slang de TikTok \"chalant\".",
+     "밀당 말고 샬랑하게, 좋으면 좋다고 말할래.", "No mind games, I'm going 샬랑. If I like you, I'll say it.",
+     "Nada de juegos, voy en modo 샬랑. Si me gustas, te lo digo.",
+     "Dating talk on SNS and magazine trend pieces", "Verified (web-checked)"),
+    ("논샬랑", "non-syal-lang", "Nonchalant (dating)",
+     "The cool, aloof dating attitude: keeping your interest low-key and never showing too much. From the English word \"nonchalant.\"",
+     "La actitud fría y distante en las citas: mostrar poco interés y nunca demasiado. Del inglés \"nonchalant\".",
+     "답장 일부러 늦게 하는 거 너무 논샬랑 아니야?", "Isn't replying late on purpose way too 논샬랑?",
+     "¿Contestar tarde a propósito no es demasiado 논샬랑?",
+     "Comparing dating styles, usually set against 샬랑", "Verified (web-checked)"),
 ]
 
 CATEGORIES = [
@@ -5029,6 +5089,7 @@ CATEGORIES = [
 # Format: ("YYYY-MM-DD", ["단어1", "단어2", ...])
 # ---------------------------------------------------------------------------
 NEW_WORDS_LOG = [
+    ("2026-11-30", ["웃수저", "밥수저", "뽀시래기", "독파민", "오독완", "벽돌책", "맵찔이", "맵부심", "샬랑", "논샬랑"]),
     ("2026-11-25", ["하이라이트 메들리"]),
     ("2026-11-23", ["정뚝떨", "고백공격", "무공해", "김포족", "슬세권", "트민남", "화성인", "이선좌", "포도알", "다꾸"]),
     ("2026-11-16", ["예절샷", "관크", "회전문", "포테크", "사생팬", "MSG", "마라맛", "숏드", "셀소", "자니"]),
@@ -5900,6 +5961,16 @@ ZH_TW_TRANSLATIONS = {
     "포도알": ("字面是「葡萄粒」：售票座位圖上還能選的座位，顯示成像葡萄的彩色圓點。포도알을 잡다＝搶到空位。", "只剩一顆포도알，我一按就不見了。"),
     "다꾸": ("「다이어리 꾸미기」（手帳裝飾）的縮寫：用貼紙、紙膠帶、便條紙裝飾手帳或日記。愛好者叫「다꾸러」。", "週末在咖啡廳다꾸，超療癒。"),
     "하이라이트 메들리": ("專輯發行前幾天公開的短預告影片，把每一首歌（主打歌和收錄曲）的片段串在一起，讓粉絲大約一分鐘就能先聽到整張專輯。", "一聽到하이라이트 메들리（全曲試聽影片）就迷上了其中一首收錄曲。"),
+    "웃수저": ("天生很會逗人笑的人。仿「금수저」（金湯匙，含著金湯匙出生）造的詞：웃음（笑）＋수저（湯匙）。", "我們班長真的是웃수저，她一開口大家就笑。"),
+    "밥수저": ("不是富家子、也不特別搞笑，但對吃很認真、吃什麼都香的人。也是「-수저」（湯匙）家族的一員。", "我不是금수저也不是웃수저，就只是밥수저。"),
+    "뽀시래기": ("小小隻、超可愛的東西：小朋友、小狗、小貓、迷你可愛的小物。原本是韓國地方方言裡「碎屑」（부스러기）的意思。", "這隻小狗根本是뽀시래기，只有手掌那麼大！"),
+    "독파민": ("從閱讀得到的快感和成就感，尤其是讀完一本書的時候。독서（讀書）＋도파민（多巴胺）。", "闔上最後一頁的瞬間，독파민整個爆發。"),
+    "오독완": ("「오늘의 독서 완료」（今日閱讀完成）的縮寫。每天讀完書後打卡用的 hashtag 式說法。", "睡前讀了30頁，오독완打卡！"),
+    "벽돌책": ("開玩笑地稱呼厚得像磚頭、份量超多的書。", "這個月的目標是看完一本벽돌책。"),
+    "맵찔이": ("開玩笑地稱呼不太能吃辣的人。맵다（辣）＋찌질이（遜咖）。", "我是맵찔이，吃火辣雞麵一定要配牛奶。"),
+    "맵부심": ("對自己很能吃辣感到自豪。맵다（辣）＋자부심（自豪感）。", "逞맵부심結果灌了三杯水。"),
+    "샬랑": ("Z世代的戀愛方式，和裝酷相反：坦率地表現真心和興趣。來自 TikTok 流行語「chalant」。", "不玩欲擒故縱，我要샬랑，喜歡就直說。"),
+    "논샬랑": ("戀愛中裝酷、保持距離的態度：把好感藏起來，絕不表現太多。來自英文「nonchalant」。", "故意晚回訊息，不會太논샬랑嗎？"),
 }
 
 # ---------------------------------------------------------------------------
@@ -6744,6 +6815,16 @@ ZH_CN_TRANSLATIONS = {
     "포도알": ("字面是“葡萄粒”：售票座位图上还能选的座位，显示成像葡萄的彩色圆点。포도알을 잡다＝抢到空位。", "只剩一颗포도알，我一按就不见了。"),
     "다꾸": ("“다이어리 꾸미기”（手帐装饰）的缩写：用贴纸、纸胶带、便条纸装饰手帐或日记。爱好者叫“다꾸러”。", "周末在咖啡厅다꾸，超疗愈。"),
     "하이라이트 메들리": ("专辑发行前几天公开的短预告视频，把每一首歌（主打歌和收录曲）的片段串在一起，让粉丝大约一分钟就能先听到整张专辑。", "一听到하이라이트 메들리（全曲试听视频）就迷上了其中一首收录曲。"),
+    "웃수저": ("天生很会逗人笑的人。仿“금수저”（金汤匙，含着金汤匙出生）造的词：웃음（笑）＋수저（汤匙）。", "我们班长真的是웃수저，她一开口大家就笑。"),
+    "밥수저": ("不是富家子、也不特别搞笑，但对吃很认真、吃什么都香的人。也是“-수저”（汤匙）家族的一员。", "我不是금수저也不是웃수저，就只是밥수저。"),
+    "뽀시래기": ("小小只、超可爱的东西：小朋友、小狗、小猫、迷你可爱的小物。原本是韩国地方方言里“碎屑”（부스러기）的意思。", "这只小狗根本是뽀시래기，只有手掌那么大！"),
+    "독파민": ("从阅读得到的快感和成就感，尤其是读完一本书的时候。독서（读书）＋도파민（多巴胺）。", "阖上最后一页的瞬间，독파민整个爆发。"),
+    "오독완": ("“오늘의 독서 완료”（今日阅读完成）的缩写。每天读完书后打卡用的 hashtag 式说法。", "睡前读了30页，오독완打卡！"),
+    "벽돌책": ("开玩笑地称呼厚得像砖头、份量超多的书。", "这个月的目标是看完一本벽돌책。"),
+    "맵찔이": ("开玩笑地称呼不太能吃辣的人。맵다（辣）＋찌질이（逊咖）。", "我是맵찔이，吃火辣鸡面一定要配牛奶。"),
+    "맵부심": ("对自己很能吃辣感到自豪。맵다（辣）＋자부심（自豪感）。", "逞맵부심结果灌了三杯水。"),
+    "샬랑": ("Z世代的恋爱方式，和装酷相反：坦率地表现真心和兴趣。来自 TikTok 流行语“chalant”。", "不玩欲擒故纵，我要샬랑，喜欢就直说。"),
+    "논샬랑": ("恋爱中装酷、保持距离的态度：把好感藏起来，绝不表现太多。来自英文“nonchalant”。", "故意晚回消息，不会太논샬랑吗？"),
 }
 
 # ---------------------------------------------------------------------------
@@ -7602,6 +7683,16 @@ JA_TRANSLATIONS = {
     "포도알": ("直訳は「ぶどうの粒」。チケットの座席表で選べる席のこと。色付きの丸がぶどうに見えることから。포도알을 잡다＝空席をつかむ。", "포도알が1個残ってたのに、押した瞬間に消えた。"),
     "다꾸": ("「다이어리 꾸미기（手帳デコ）」の略。シールやマスキングテープ、メモ帳で手帳や日記をデコること。好きな人は「다꾸러」。", "週末はカフェで다꾸して癒やされた。"),
     "하이라이트 메들리": ("アルバム発売の数日前に公開される短いプレビュー映像。タイトル曲もカップリング曲も全曲のサビ部分をつなげていて、ファンはアルバム全体を1分ほどで先に聴ける。", "ハイライトメドレーを聴いた瞬間、カップリング曲の一つにハマった。"),
+    "웃수저": ("生まれつき人を笑わせる才能がある人。「금수저（金のスプーン＝お金持ちの家に生まれた人）」をもじった言葉で、웃음（笑い）＋수저（スプーン）。", "うちのクラスの委員長はほんと웃수저。しゃべるだけでみんな笑う。"),
+    "밥수저": ("お金持ちでも特別面白いわけでもないけど、食べることに全力で、何でもおいしそうに食べる人。「-수저（スプーン）」ファミリーの一つ。", "私は금수저でも웃수저でもなく、ただの밥수저。"),
+    "뽀시래기": ("小さくてかわいいもの。小さな子ども、子犬、子猫、ミニサイズのかわいい物など。もとは「くず・かけら（부스러기）」を意味する方言。", "この子犬、完全に뽀시래기。手のひらサイズ！"),
+    "독파민": ("読書から得られる楽しさや達成感、特に一冊読み終えたときの快感。독서（読書）＋도파민（ドーパミン）。", "最後のページを閉じた瞬間、독파민が爆発した。"),
+    "오독완": ("「오늘의 독서 완료（今日の読書完了）」の略。毎日の読書を終えたあとにハッシュタグ感覚で記録する言葉。", "寝る前に30ページ読んで오독완の記録！"),
+    "벽돌책": ("レンガみたいに分厚くて長い本を冗談っぽく呼ぶ言葉。", "今月の目標は벽돌책を一冊読み切ること。"),
+    "맵찔이": ("辛いものが苦手な人を冗談っぽく呼ぶ言葉。맵다（辛い）＋찌질이（ヘタレ）。", "私は맵찔이だから、プルダックは牛乳なしじゃ無理。"),
+    "맵부심": ("激辛を食べられることへのプライド。맵다（辛い）＋자부심（自負）。", "맵부심を見せつけたら、結局水を3杯飲んだ。"),
+    "샬랑": ("クールぶるのとは正反対の、Z世代の恋愛スタイル。本気の気持ちや興味を素直に見せること。TikTokのスラング「chalant」から。", "駆け引きなしで샬랑にいく。好きなら好きって言う。"),
+    "논샬랑": ("恋愛でクールに距離を取る態度。好意を控えめにして、出しすぎないこと。英語の「nonchalant」から。", "わざと返信を遅らせるの、논샬랑すぎない？"),
 }
 
 # ---------------------------------------------------------------------------
@@ -33717,6 +33808,355 @@ DETAILS = {
             }
         ]
     },
+    "웃수저": {
+        "nuance": {
+            "en": "Warm praise, never an insult. It celebrates easygoing humor that doesn't put anyone down.",
+            "es": "Un elogio cariñoso, nunca un insulto. Celebra un humor natural que no rebaja a nadie.",
+            "zh": "溫暖的稱讚，不是損人。誇的是自然、不貶低別人的幽默感。",
+            "cn": "温暖的称赞，不是损人。夸的是自然、不贬低别人的幽默感。",
+            "ja": "温かいほめ言葉で、悪口ではない。人を下げない自然なユーモアをたたえる言葉。"
+        },
+        "usage": {
+            "en": "Say \"너 웃수저구나\" to someone who keeps cracking everyone up. It belongs to the -수저 family: 금수저 (born rich), 흙수저 (born poor), 밥수저 (born to eat).",
+            "es": "Di \"너 웃수저구나\" a alguien que hace reír a todos. Es de la familia -수저: 금수저 (nacer rico), 흙수저 (nacer pobre), 밥수저 (nacer para comer).",
+            "zh": "對一直把大家逗笑的人說「너 웃수저구나」。屬於「-수저」家族：금수저（富家）、흙수저（窮家）、밥수저（天生愛吃）。",
+            "cn": "对一直把大家逗笑的人说“너 웃수저구나”。属于“-수저”家族：금수저（富家）、흙수저（穷家）、밥수저（天生爱吃）。",
+            "ja": "みんなを笑わせ続ける人に「너 웃수저구나」と言う。「-수저」ファミリーの一つ：금수저（お金持ち）、흙수저（貧しい家）、밥수저（食べるのが好き）。"
+        },
+        "culture": {
+            "en": "The \"spoon class\" words (금수저, 흙수저) started as sharp jokes about inherited wealth. 웃수저 turns the same pattern into something everyone can be born with.",
+            "es": "Las palabras de \"clase de cuchara\" (금수저, 흙수저) nacieron como bromas duras sobre la riqueza heredada. 웃수저 usa el mismo molde para algo que cualquiera puede tener.",
+            "zh": "「湯匙階級論」（금수저、흙수저）原本是諷刺財富世襲的說法。웃수저把同一個句型變成人人都可能擁有的天賦。",
+            "cn": "“汤匙阶级论”（금수저、흙수저）原本是讽刺财富世袭的说法。웃수저把同一个句型变成人人都可能拥有的天赋。",
+            "ja": "「スプーン階級論」（금수저・흙수저）はもともと親の財力を皮肉る言葉。웃수저は同じ型を、誰でも持てる才能の話に変えた。"
+        },
+        "register": "everyday",
+        "similar": [
+            "웃음벨",
+            "예능감",
+            "밥수저"
+        ],
+        "tags": [
+            "praise",
+            "funny"
+        ],
+        "sources": [
+            {
+                "title": "[요즘말 사전] 금수저보다 탐나는 '웃수저'",
+                "publisher": "브라보마이라이프",
+                "date": "2026-11-23",
+                "url": "https://bravo.etoday.co.kr/view/atc_view/20366"
+            }
+        ]
+    },
+    "밥수저": {
+        "nuance": {
+            "en": "Self-deprecating and cheerful. Eating 복스럽게 (heartily, in a way that looks lucky) is a compliment in Korea.",
+            "es": "Autocrítico y alegre. En Corea, comer 복스럽게 (con ganas, de forma que da gusto ver) es un cumplido.",
+            "zh": "自嘲又開朗。在韓國，吃得「복스럽게」（吃相有福氣）是一種稱讚。",
+            "cn": "自嘲又开朗。在韩国，吃得“복스럽게”（吃相有福气）是一种称赞。",
+            "ja": "自虐っぽいけど明るい。韓国では「복스럽게」（福々しく、おいしそうに）食べるのはほめ言葉。"
+        },
+        "usage": {
+            "en": "Mostly used about yourself. Pairs naturally with 웃수저 and 금수저 in a joke.",
+            "es": "Se usa sobre todo para hablar de uno mismo. Combina bien con 웃수저 y 금수저 en una broma.",
+            "zh": "大多用來說自己，常和웃수저、금수저一起拿來開玩笑。",
+            "cn": "大多用来说自己，常和웃수저、금수저一起拿来开玩笑。",
+            "ja": "主に自分のことを言うときに使う。웃수저や금수저と並べて冗談にするのが定番。"
+        },
+        "register": "casual",
+        "similar": [
+            "웃수저",
+            "먹짱"
+        ],
+        "tags": [
+            "food",
+            "funny"
+        ],
+        "sources": [
+            {
+                "title": "[요즘말 사전] 금수저보다 탐나는 '웃수저'",
+                "publisher": "브라보마이라이프",
+                "date": "2026-11-23",
+                "url": "https://bravo.etoday.co.kr/view/atc_view/20366"
+            }
+        ]
+    },
+    "뽀시래기": {
+        "nuance": {
+            "en": "Full of affection. It only works when said with love, like a fond nickname.",
+            "es": "Lleno de cariño. Solo funciona si se dice con amor, como un apodo tierno.",
+            "zh": "充滿疼愛的語氣，要帶著寵愛說才對味，像暱稱一樣。",
+            "cn": "充满疼爱的语气，要带着宠爱说才对味，像暱称一样。",
+            "ja": "愛情たっぷりの言葉。かわいがる気持ちを込めて言うからこそ成り立つ、あだ名のような表現。"
+        },
+        "usage": {
+            "en": "Great for pets, babies, younger siblings and mini goods. Avoid using it about a stranger's body or height; it can come across as awkward.",
+            "es": "Ideal para mascotas, bebés, hermanos menores y cositas mini. Evita usarlo sobre el cuerpo o la estatura de un desconocido; puede sonar raro.",
+            "zh": "適合用在寵物、寶寶、弟弟妹妹或迷你小物上。別拿來說不熟的人的身材或身高，可能會很尷尬。",
+            "cn": "适合用在宠物、宝宝、弟弟妹妹或迷你小物上。别拿来说不熟的人的身材或身高，可能会很尴尬。",
+            "ja": "ペット、赤ちゃん、年下のきょうだい、ミニグッズにぴったり。知らない人の体格や身長に使うと気まずく受け取られることも。"
+        },
+        "register": "casual",
+        "similar": [
+            "졸귀",
+            "세젤귀",
+            "커엽다"
+        ],
+        "tags": [
+            "praise",
+            "internet"
+        ],
+        "sources": [
+            {
+                "title": "[요즘말 사전] 우리 손주가 '뽀시래기'라고?",
+                "publisher": "브라보마이라이프",
+                "date": "2026-10-12",
+                "url": "https://bravo.etoday.co.kr/view/atc_view/20139"
+            }
+        ]
+    },
+    "독파민": {
+        "nuance": {
+            "en": "Positive and a little proud. It frames reading as something as addictive as scrolling, in a good way.",
+            "es": "Positivo y un poco orgulloso. Presenta la lectura como algo tan adictivo como hacer scroll, pero en el buen sentido.",
+            "zh": "正面、帶點驕傲。把讀書說成像滑手機一樣會上癮，但是好的那種。",
+            "cn": "正面、带点骄傲。把读书说成像滑手机一样会上瘾，但是好的那种。",
+            "ja": "ポジティブで少し誇らしげ。読書をスマホのスクロールみたいにハマるもの、ただし良い意味で、と表現する言葉。"
+        },
+        "usage": {
+            "en": "Use it in a review caption or when a book kept you up all night. Often shows up next to 오독완 and 텍스트힙.",
+            "es": "Úsalo en la reseña de un libro o cuando un libro no te dejó dormir. Suele aparecer junto a 오독완 y 텍스트힙.",
+            "zh": "可以用在讀書心得貼文，或一本書讓你熬夜看完時。常和오독완、텍스트힙一起出現。",
+            "cn": "可以用在读书心得贴文，或一本书让你熬夜看完时。常和오독완、텍스트힙一起出现。",
+            "ja": "読書感想の投稿や、夢中で徹夜して読んだときに。오독완や텍스트힙と一緒に使われることが多い。"
+        },
+        "register": "everyday",
+        "similar": [
+            "텍스트힙",
+            "오독완",
+            "벽돌책"
+        ],
+        "tags": [
+            "internet",
+            "praise"
+        ],
+        "sources": [
+            {
+                "title": "[요즘말 사전] 자꾸만 당기는 '독파민'",
+                "publisher": "브라보마이라이프",
+                "date": "2026-10-19",
+                "url": "https://bravo.etoday.co.kr/view/atc_view/20140"
+            }
+        ]
+    },
+    "오독완": {
+        "nuance": {
+            "en": "Upbeat and habit-building. It copies the famous 오운완 (today's workout, done).",
+            "es": "Animado y de buenos hábitos. Imita al famoso 오운완 (entrenamiento de hoy, listo).",
+            "zh": "積極、適合養成習慣。是模仿有名的「오운완」（今日運動完成）。",
+            "cn": "积极、适合养成习惯。是模仿有名的“오운완”（今日运动完成）。",
+            "ja": "前向きで習慣づくりっぽい言葉。有名な「오운완（今日の運動完了）」をまねた形。"
+        },
+        "usage": {
+            "en": "Post it with a photo of your book or the page you stopped at. Works as a hashtag: #오독완.",
+            "es": "Publícalo con una foto de tu libro o de la página donde te quedaste. Funciona como hashtag: #오독완.",
+            "zh": "配上書或讀到的那一頁的照片發文，也可以當 hashtag：#오독완。",
+            "cn": "配上书或读到的那一页的照片发文，也可以当 hashtag：#오독완。",
+            "ja": "本や読み終えたページの写真と一緒に投稿。ハッシュタグ #오독완 としても使える。"
+        },
+        "register": "text",
+        "similar": [
+            "오운완",
+            "텍스트힙",
+            "독파민"
+        ],
+        "tags": [
+            "internet",
+            "chat"
+        ],
+        "sources": [
+            {
+                "title": "[요즘말 사전] 자꾸만 당기는 '독파민'",
+                "publisher": "브라보마이라이프",
+                "date": "2026-10-19",
+                "url": "https://bravo.etoday.co.kr/view/atc_view/20140"
+            }
+        ]
+    },
+    "벽돌책": {
+        "nuance": {
+            "en": "Humorous, with a hint of respect. Finishing one is a small brag.",
+            "es": "Humorístico, con un toque de respeto. Terminar uno es para presumir un poco.",
+            "zh": "幽默又帶點敬意，看完一本可以小小炫耀一下。",
+            "cn": "幽默又带点敬意，看完一本可以小小炫耀一下。",
+            "ja": "ユーモラスで少し尊敬もこもった言葉。読み切ったらちょっと自慢できる。"
+        },
+        "usage": {
+            "en": "Use it for any huge novel, classic or nonfiction tome. \"벽돌책 깨기\" means conquering one.",
+            "es": "Sirve para cualquier novela enorme, clásico o libro de no ficción gigante. \"벽돌책 깨기\" significa conquistar uno.",
+            "zh": "超厚的小說、經典或非虛構巨作都能這樣叫。「벽돌책 깨기」就是攻克一本磚頭書。",
+            "cn": "超厚的小说、经典或非虚构巨作都能这样叫。“벽돌책 깨기”就是攻克一本砖头书。",
+            "ja": "分厚い小説、古典、ノンフィクションの大作などに使える。「벽돌책 깨기」は一冊攻略すること。"
+        },
+        "register": "everyday",
+        "similar": [
+            "텍스트힙",
+            "독파민"
+        ],
+        "tags": [
+            "funny"
+        ],
+        "sources": [
+            {
+                "title": "[요즘말 사전] 자꾸만 당기는 '독파민'",
+                "publisher": "브라보마이라이프",
+                "date": "2026-10-19",
+                "url": "https://bravo.etoday.co.kr/view/atc_view/20140"
+            }
+        ]
+    },
+    "맵찔이": {
+        "nuance": {
+            "en": "Light teasing, and most often used about yourself. It's a joke between friends, not a real insult.",
+            "es": "Una burla ligera, y casi siempre se usa sobre uno mismo. Es una broma entre amigos, no un insulto de verdad.",
+            "zh": "輕鬆的揶揄，最常拿來說自己。是朋友間的玩笑，不是真的罵人。",
+            "cn": "轻松的揶揄，最常拿来说自己。是朋友间的玩笑，不是真的骂人。",
+            "ja": "軽いからかいで、自分のことを言うのが一番多い。友達同士の冗談で、本気の悪口ではない。"
+        },
+        "usage": {
+            "en": "Say \"나 맵찔이야\" when you ask for the mild version. The opposite is 맵부심 (spice pride).",
+            "es": "Di \"나 맵찔이야\" cuando pidas la versión suave. Lo contrario es 맵부심 (orgullo picante).",
+            "zh": "點小辣時可以說「나 맵찔이야」。相反詞是맵부심（吃辣的自豪）。",
+            "cn": "点小辣时可以说“나 맵찔이야”。相反词是맵부심（吃辣的自豪）。",
+            "ja": "辛さ控えめを頼むときに「나 맵찔이야」。反対は맵부심（辛いもの自慢）。"
+        },
+        "register": "casual",
+        "similar": [
+            "맵부심",
+            "위쑤시개"
+        ],
+        "tags": [
+            "food",
+            "funny"
+        ],
+        "sources": [
+            {
+                "title": "[요즘말 사전] 속 쓰려도 찾는다? '위쑤시개'",
+                "publisher": "브라보마이라이프",
+                "date": "2026-10-26",
+                "url": "https://bravo.etoday.co.kr/view/atc_view/20141"
+            }
+        ]
+    },
+    "맵부심": {
+        "nuance": {
+            "en": "Playful bragging. Often used right before the speaker regrets it.",
+            "es": "Presumir en broma. Suele usarse justo antes de arrepentirse.",
+            "zh": "開玩笑式的炫耀，常常是說完就後悔的那種。",
+            "cn": "开玩笑式的炫耀，常常是说完就后悔的那种。",
+            "ja": "冗談まじりの自慢。言った直後に後悔するパターンが多い。"
+        },
+        "usage": {
+            "en": "\"맵부심 부리다\" means to show off your spice tolerance. Opposite of 맵찔이.",
+            "es": "\"맵부심 부리다\" significa presumir de aguantar el picante. Lo contrario de 맵찔이.",
+            "zh": "「맵부심 부리다」就是炫耀自己很能吃辣。和맵찔이相反。",
+            "cn": "“맵부심 부리다”就是炫耀自己很能吃辣。和맵찔이相反。",
+            "ja": "「맵부심 부리다」は辛さへの強さを見せつけること。맵찔이の反対。"
+        },
+        "register": "casual",
+        "similar": [
+            "맵찔이",
+            "위쑤시개"
+        ],
+        "tags": [
+            "food",
+            "funny"
+        ],
+        "sources": [
+            {
+                "title": "[요즘말 사전] 속 쓰려도 찾는다? '위쑤시개'",
+                "publisher": "브라보마이라이프",
+                "date": "2026-10-26",
+                "url": "https://bravo.etoday.co.kr/view/atc_view/20141"
+            }
+        ]
+    },
+    "샬랑": {
+        "nuance": {
+            "en": "Positive and sincere. It's framed as a fresh answer to years of \"don't text back too fast\" advice.",
+            "es": "Positivo y sincero. Se presenta como respuesta a años de consejos tipo \"no contestes tan rápido\".",
+            "zh": "正面又真誠，被看作是對多年來「別太快回訊息」那種建議的反擊。",
+            "cn": "正面又真诚，被看作是对多年来“别太快回消息”那种建议的反击。",
+            "ja": "ポジティブで誠実。「返信は早すぎないように」という長年のアドバイスへの新しい答えとして語られる。"
+        },
+        "usage": {
+            "en": "Contrasted with 논샬랑 (nonchalant). Mostly seen in trend articles and SNS captions rather than everyday speech.",
+            "es": "Se contrasta con 논샬랑 (nonchalant). Se ve más en artículos de tendencias y captions de redes que en el habla diaria.",
+            "zh": "常和논샬랑（nonchalant）對比。比起日常口語，更多出現在趨勢文章和社群貼文。",
+            "cn": "常和논샬랑（nonchalant）对比。比起日常口语，更多出现在趋势文章和社群贴文。",
+            "ja": "논샬랑（ノンシャラン）と対比される。日常会話よりトレンド記事やSNSのキャプションでよく見る。"
+        },
+        "culture": {
+            "en": "\"Chalant\" isn't a real dictionary word; it was made by dropping the \"non-\" from \"nonchalant\" and spread on TikTok before Korean media picked it up.",
+            "es": "\"Chalant\" no existe en el diccionario: se creó quitando el \"non-\" de \"nonchalant\" y se difundió en TikTok antes de llegar a los medios coreanos.",
+            "zh": "「chalant」並不是字典裡的字，是把「nonchalant」的「non-」拿掉造出來的，先在 TikTok 流行，再被韓國媒體報導。",
+            "cn": "“chalant”并不是字典里的字，是把“nonchalant”的“non-”拿掉造出来的，先在 TikTok 流行，再被韩国媒体报导。",
+            "ja": "「chalant」は辞書にない言葉で、「nonchalant」から「non-」を取って作られた。TikTokで広まり、韓国メディアでも紹介された。"
+        },
+        "register": "casual",
+        "similar": [
+            "논샬랑",
+            "플러팅",
+            "밀당"
+        ],
+        "tags": [
+            "romance",
+            "internet"
+        ],
+        "sources": [
+            {
+                "title": "쿨병 걸린 밀레니얼은 모르는 Z세대의 직진 사랑법 '샬랑'",
+                "publisher": "보그 코리아",
+                "date": "2026-03-04",
+                "url": "https://www.vogue.co.kr/2026/03/04/%ec%bf%a8%eb%b3%91-%ea%b1%b8%eb%a6%b0-%eb%b0%80%eb%a0%88%eb%8b%88%ec%96%bc%ec%9d%80-%eb%aa%a8%eb%a5%b4%eb%8a%94-z%ec%84%b8%eb%8c%80%ec%9d%98-%ec%a7%81%ec%a7%84-%ec%82%ac%eb%9e%91%eb%b2%95-%ec%83%ac/"
+            }
+        ]
+    },
+    "논샬랑": {
+        "nuance": {
+            "en": "A bit critical now. Calling someone 논샬랑 suggests they're playing it too cool.",
+            "es": "Ahora suena un poco crítico. Decirle a alguien 논샬랑 sugiere que se hace demasiado el indiferente.",
+            "zh": "現在帶點批評意味，說人논샬랑是暗示對方裝太酷了。",
+            "cn": "现在带点批评意味，说人논샬랑是暗示对方装太酷了。",
+            "ja": "今は少し批判的なニュアンス。논샬랑と言うと、クールぶりすぎだと言っているようなもの。"
+        },
+        "usage": {
+            "en": "Mostly used as the foil for 샬랑. Close in spirit to 밀당 (push-and-pull), but focused on looking uninterested.",
+            "es": "Se usa sobre todo como contraste de 샬랑. Parecido a 밀당 (tira y afloja), pero centrado en parecer desinteresado.",
+            "zh": "多半拿來和샬랑對比。和밀당（欲擒故縱）很像，但重點在裝作不在乎。",
+            "cn": "多半拿来和샬랑对比。和밀당（欲擒故纵）很像，但重点在装作不在乎。",
+            "ja": "主に샬랑の対比として使う。밀당（駆け引き）に近いが、無関心に見せることが中心。"
+        },
+        "register": "casual",
+        "similar": [
+            "샬랑",
+            "밀당",
+            "츤데레"
+        ],
+        "tags": [
+            "romance",
+            "internet"
+        ],
+        "sources": [
+            {
+                "title": "쿨병 걸린 밀레니얼은 모르는 Z세대의 직진 사랑법 '샬랑'",
+                "publisher": "보그 코리아",
+                "date": "2026-03-04",
+                "url": "https://www.vogue.co.kr/2026/03/04/%ec%bf%a8%eb%b3%91-%ea%b1%b8%eb%a6%b0-%eb%b0%80%eb%a0%88%eb%8b%88%ec%96%bc%ec%9d%80-%eb%aa%a8%eb%a5%b4%eb%8a%94-z%ec%84%b8%eb%8c%80%ec%9d%98-%ec%a7%81%ec%a7%84-%ec%82%ac%eb%9e%91%eb%b2%95-%ec%83%ac/"
+            }
+        ]
+    },
 }
 
 
@@ -33997,80 +34437,12 @@ QUIZ_UI = {
 # order; the home page "trending" strip shows the first three. Every entry must
 # be a `kr` that exists in CATEGORIES. update_main_pages.py injects these into
 # the pages, so edit them here only. The weekly update swaps these out.
-EDITOR_PICKS = ['정뚝떨', '김포족', '이선좌', '총공', '하이틴']
+EDITOR_PICKS = ['웃수저', '샬랑', '맵찔이', '가요대전', '김포족']
 
 # Home page "today's card" — rotates daily through this pool (by date).
-TODAYS_CARD_POOL = ['정뚝떨', '무공해', '슬세권', '트민남', '포도알', '다꾸', '고백공격']
+TODAYS_CARD_POOL = ['웃수저', '뽀시래기', '독파민', '오독완', '맵부심', '샬랑', '벽돌책']
 
 QUIZ = [
-    {
-        "type": "meaning",
-        "answer": "볼매",
-        "options": [
-            "볼매",
-            "반전매력",
-            "금사빠",
-            "심쿵"
-        ]
-    },
-    {
-        "type": "meaning",
-        "answer": "만반잘부",
-        "options": [
-            "만반잘부",
-            "별다줄",
-            "할많하않",
-            "많관부"
-        ]
-    },
-    {
-        "type": "situation",
-        "answer": "뒷공부",
-        "options": [
-            "뒷공부",
-            "갓생",
-            "오운완",
-            "내돈내산"
-        ],
-        "situation": {
-            "en": "Your friend partied with you all week and swore she didn't study at all. Then she gets the top score on the exam. You text her: \"You totally did ___!\"",
-            "es": "Tu amiga estuvo de fiesta contigo toda la semana y juró que no estudió nada. Luego saca la mejor nota del examen. Le escribes: \"¡Seguro hiciste ___!\"",
-            "zh": "朋友整週都跟你一起玩，還發誓完全沒讀書。結果考試拿了第一名。你傳訊息給她：「你一定是___了吧！」",
-            "cn": "朋友整周都跟你一起玩，还发誓完全没读书。结果考试拿了第一名。你传消息给她：“你一定是___了吧！”",
-            "ja": "一週間ずっと一緒に遊んで「全然勉強してない」と言っていた友達が、テストで一番の点数。あなたはこう送る：「絶対___したでしょ！」"
-        },
-        "note": {
-            "en": "뒷공부 = studying behind everyone's back while acting like you're just hanging out.",
-            "es": "뒷공부 = estudiar a escondidas mientras finges que solo estás de fiesta.",
-            "zh": "뒷공부＝表面上一起玩，背地裡偷偷讀書。",
-            "cn": "뒷공부＝表面上一起玩，背地里偷偷读书。",
-            "ja": "뒷공부＝遊んでるふりをして、陰でこっそり勉強すること。"
-        }
-    },
-    {
-        "type": "situation",
-        "answer": "이븐하게",
-        "options": [
-            "이븐하게",
-            "존맛탱",
-            "국룰",
-            "갓성비"
-        ],
-        "situation": {
-            "en": "Your friend cuts open the steak she cooked and it's the exact same pink from edge to edge. Copying the serious judge from a famous cooking show, you say: \"It's cooked ___.\"",
-            "es": "Tu amiga corta el filete que cocinó y está exactamente igual de rosado de borde a borde. Imitando al juez serio de un famoso programa de cocina, dices: \"Está cocido ___.\"",
-            "zh": "朋友切開她煎的牛排，從邊緣到中心都是一樣的粉紅色。你學著知名料理節目裡那位嚴肅的評審說：「熟度___。」",
-            "cn": "朋友切开她煎的牛排，从边缘到中心都是一样的粉红色。你学着知名料理节目里那位严肃的评审说：“熟度___。”",
-            "ja": "友達が焼いたステーキを切ると、端から端までまったく同じピンク色。有名な料理番組の真面目な審査員をまねて一言：「___火が通ってる。」"
-        },
-        "note": {
-            "en": "이븐하게 = \"evenly\" (English even + -하게), a meme from the judge's comments on Culinary Class Wars (흑백요리사).",
-            "es": "이븐하게 = \"de forma pareja\" (even en inglés + -하게), meme de los comentarios del juez en Culinary Class Wars (흑백요리사).",
-            "zh": "이븐하게＝「均勻地」（英文even＋-하게），來自《黑白大廚》（흑백요리사）評審評語的迷因。",
-            "cn": "이븐하게＝“均匀地”（英文even＋-하게），来自《黑白大厨》（흑백요리사）评审评语的迷因。",
-            "ja": "이븐하게＝「均一に」（英語のeven＋-하게）。『白と黒のスプーン』（흑백요리사）の審査員コメントから生まれたミーム。"
-        }
-    },
     {
         "type": "meaning",
         "answer": "관크",
@@ -34205,6 +34577,74 @@ QUIZ = [
             "zh": "슬세권＝슬리퍼（拖鞋）＋역세권（車站生活圈）。스세권則是星巴克附近。",
             "cn": "슬세권＝슬리퍼（拖鞋）＋역세권（车站生活圈）。스세권则是星巴克附近。",
             "ja": "슬세권＝슬리퍼（スリッパ）＋역세권（駅近）。스세권はスタバの近くという意味。"
+        }
+    },
+    {
+        "type": "meaning",
+        "answer": "웃수저",
+        "options": [
+            "웃수저",
+            "밥수저",
+            "예능감",
+            "금사빠"
+        ]
+    },
+    {
+        "type": "meaning",
+        "answer": "뽀시래기",
+        "options": [
+            "뽀시래기",
+            "졸귀",
+            "세젤예",
+            "내돈내산"
+        ]
+    },
+    {
+        "type": "situation",
+        "answer": "맵찔이",
+        "options": [
+            "맵찔이",
+            "맵부심",
+            "먹짱",
+            "위쑤시개"
+        ],
+        "situation": {
+            "en": "At a tteokbokki place, your friend orders the mildest level and still needs a glass of milk after one bite. You laugh and call her a:",
+            "es": "En un local de tteokbokki, tu amiga pide el nivel más suave y aun así necesita un vaso de leche tras el primer bocado. Te ríes y le dices que es una:",
+            "zh": "在辣炒年糕店，朋友點了最不辣的等級，吃一口還是要灌牛奶。你笑著說她是：",
+            "cn": "在辣炒年糕店，朋友点了最不辣的等级，吃一口还是要灌牛奶。你笑着说她是：",
+            "ja": "トッポッキ屋で、友達は一番辛くないレベルを頼んだのに、一口で牛乳が必要に。あなたは笑ってこう呼ぶ："
+        },
+        "note": {
+            "en": "맵찔이 = someone who can't handle spice. 맵부심 is the opposite: pride in eating very spicy food.",
+            "es": "맵찔이 = alguien que no aguanta el picante. 맵부심 es lo contrario: el orgullo de comer muy picante.",
+            "zh": "맵찔이＝不太能吃辣的人。맵부심正好相反，是對很能吃辣的自豪。",
+            "cn": "맵찔이＝不太能吃辣的人。맵부심正好相反，是对很能吃辣的自豪。",
+            "ja": "맵찔이＝辛いものが苦手な人。맵부심はその反対で、激辛を食べられる自慢。"
+        }
+    },
+    {
+        "type": "situation",
+        "answer": "오독완",
+        "options": [
+            "오독완",
+            "오운완",
+            "텍스트힙",
+            "내돈내산"
+        ],
+        "situation": {
+            "en": "You read your 20 pages for the day, snap a photo of the open book and post it with a hashtag meaning \"today's reading, done.\" The hashtag is:",
+            "es": "Leíste tus 20 páginas del día, le tomas foto al libro abierto y la publicas con un hashtag que significa \"lectura de hoy, lista\". El hashtag es:",
+            "zh": "你讀完今天的20頁，拍下翻開的書，配上意思是「今日閱讀完成」的 hashtag 發文。這個 hashtag 是：",
+            "cn": "你读完今天的20页，拍下翻开的书，配上意思是“今日阅读完成”的 hashtag 发文。这个 hashtag 是：",
+            "ja": "今日の20ページを読み終えて、開いた本を撮って「今日の読書完了」という意味のハッシュタグで投稿。そのハッシュタグは："
+        },
+        "note": {
+            "en": "오독완 = 오늘의 독서 완료. It copies 오운완 (today's workout, done).",
+            "es": "오독완 = 오늘의 독서 완료. Imita a 오운완 (entrenamiento de hoy, listo).",
+            "zh": "오독완＝오늘의 독서 완료（今日閱讀完成），模仿오운완（今日運動完成）。",
+            "cn": "오독완＝오늘의 독서 완료（今日阅读完成），模仿오운완（今日运动完成）。",
+            "ja": "오독완＝오늘의 독서 완료（今日の読書完了）。오운완（今日の運動完了）をまねた形。"
         }
     }
 ]
