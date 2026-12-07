@@ -2750,6 +2750,18 @@ BROADCAST = [
      "매일 아침 생양파를 먹는다고? 너 진짜 화성인이다.", "You eat a raw onion every morning? You're a real Martian.",
      "¿Te comes una cebolla cruda cada mañana? Eres un marciano de verdad.",
      "Variety TV vocabulary, everyday teasing", "Verified (web-checked)"),
+    ("짬바", "jjam-ba", "Veteran vibes",
+     "The confident aura that only comes from years of experience. Short for 짬에서 나오는 바이브 (\"the vibe that comes from seniority\").",
+     "El aura segura que solo dan los años de experiencia. Viene de 짬에서 나오는 바이브 (\"la vibra que da la veteranía\").",
+     "생방송 사고 났는데 MC가 바로 수습하는 거 봐. 이게 짬바지.", "Something went wrong on live TV and the host fixed it instantly. That's veteran vibes.",
+     "Hubo un fallo en vivo y el presentador lo arregló al instante. Eso es 짬바.",
+     "Variety shows, stage reviews, comments about veteran performers", "Verified (web-checked)"),
+    ("숏툰", "syot-toon", "Short-toon",
+     "A long webtoon condensed into a video under a minute that sums up the plot with quick images. Short (form) + webtoon.",
+     "Un webtoon largo condensado en un video de menos de un minuto que resume la trama con imágenes rápidas. Short (formato corto) + webtoon.",
+     "100화짜리 웹툰을 숏툰으로 1분 만에 봤어.", "I got through a 100-episode webtoon in one minute with a short-toon.",
+     "Me vi un webtoon de 100 capítulos en un minuto con un 숏툰.",
+     "YouTube Shorts, TikTok, Reels, articles about short-form trends", "Verified (web-checked)"),
 ]
 
 MEME = [
@@ -4421,6 +4433,42 @@ MEME = [
      "맵부심 부리다가 결국 물 세 컵 마셨어.", "I showed off my 맵부심 and ended up drinking three glasses of water.",
      "Presumí mi 맵부심 y terminé tomando tres vasos de agua.",
      "Spicy-food challenges, friends ordering tteokbokki or mala", "Verified (web-checked)"),
+    ("월급루팡", "wol-geup-lu-pang", "Salary thief (slacking on paid time)",
+     "Someone who slacks off at work but still collects their paycheck — a \"salary Lupin,\" after the gentleman thief Arsène Lupin. Often shortened to 월루.",
+     "Alguien que flojea en el trabajo pero cobra igual: un \"Lupin del sueldo\", por el ladrón de guante blanco Arsène Lupin. Se acorta a 월루.",
+     "오늘 일이 하나도 없어서 하루 종일 월급루팡 중이야.", "There's zero work today, so I'm being a salary thief all day.",
+     "Hoy no hay nada de trabajo, así que llevo todo el día de 월급루팡.",
+     "Office workers' chats, workplace memes, social media", "Verified (web-checked)"),
+    ("퇴준생", "toe-jun-saeng", "Quit-prepper",
+     "Someone who still has a job but is quietly preparing to quit — saving money, studying or job-hunting on the side. A play on 취준생 (job seeker).",
+     "Alguien que aún tiene trabajo pero se prepara en silencio para renunciar: ahorra, estudia o busca empleo a escondidas. Juego con 취준생 (quien busca trabajo).",
+     "요즘 퇴근하고 자격증 공부해. 나 이제 퇴준생이야.", "I study for a certificate after work these days. I'm officially a quit-prepper.",
+     "Ahora estudio para una certificación después del trabajo. Ya soy 퇴준생.",
+     "Office workers' talk, career articles, social media", "Verified (web-checked)"),
+    ("롬곡", "rom-gok", "Tears (눈물 upside down)",
+     "\"Tears\" — 눈물 flipped upside down. Rotate 눈물 180° and it looks like 롬곡. Used instead of ㅠㅠ when something makes you cry.",
+     "\"Lágrimas\": 눈물 al revés. Si giras 눈물 180° parece 롬곡. Se usa en vez de ㅠㅠ cuando algo te hace llorar.",
+     "마지막 회 보다가 롬곡 터졌어.", "I burst into tears watching the last episode.",
+     "Se me salieron las lágrimas viendo el último capítulo.",
+     "Online comments, texting, fan posts", "Verified (web-checked)"),
+    ("혼영", "hon-yeong", "Going to the movies alone",
+     "Watching a movie at the theater by yourself. Short for 혼자 영화 (\"movie alone\"), part of the 혼- (solo) family like 혼밥 and 혼술.",
+     "Ir solo al cine. Viene de 혼자 영화 (\"película a solas\"), de la familia 혼- (en solitario) como 혼밥 y 혼술.",
+     "주말에 혼영 했는데 완전 편하고 좋았어.", "I went to a movie alone this weekend and it was so comfy.",
+     "Fui al cine solo este finde y fue súper cómodo.",
+     "Everyday talk, social media, lifestyle articles", "Verified (web-checked)"),
+    ("멍청비용", "meong-cheong-bi-yong", "Stupid tax",
+     "Money wasted through your own carelessness — a gym membership you never use, a late fee, buying something you already had. Literally \"dumb cost.\"",
+     "Dinero que pierdes por tu propio descuido: un gimnasio que nunca usas, un recargo por retraso, comprar algo que ya tenías. Literalmente \"costo tonto\".",
+     "택시 타고 왔는데 우산 두고 내려서 또 샀어. 오늘 멍청비용만 이만 원.", "I left my umbrella in the taxi and had to buy another. That's ₩20,000 of stupid tax today.",
+     "Dejé el paraguas en el taxi y tuve que comprar otro. Hoy pagué 20.000 wones de 멍청비용.",
+     "Everyday talk, money-saving posts, social media", "Verified (web-checked)"),
+    ("맥싱", "maek-sing", "-maxxing",
+     "Doing something to the absolute max, as efficiently as possible — from the English internet suffix \"-maxxing.\" Used in combos like 슬립맥싱 (sleepmaxxing) or 프로틴맥싱 (proteinmaxxing).",
+     "Hacer algo al máximo y de la forma más eficiente posible, del sufijo de internet en inglés \"-maxxing\". Se usa en combinaciones como 슬립맥싱 (sleepmaxxing) o 프로틴맥싱 (proteinmaxxing).",
+     "요즘 슬립맥싱 중이라 밤 10시에 자.", "I'm sleepmaxxing these days, so I'm in bed by 10 p.m.",
+     "Estoy en modo 슬립맥싱, así que me duermo a las 10 de la noche.",
+     "Social media, wellness and self-improvement content, trend articles", "Verified (web-checked)"),
 ]
 
 DATING = [
@@ -5066,6 +5114,18 @@ DATING = [
      "답장 일부러 늦게 하는 거 너무 논샬랑 아니야?", "Isn't replying late on purpose way too 논샬랑?",
      "¿Contestar tarde a propósito no es demasiado 논샬랑?",
      "Comparing dating styles, usually set against 샬랑", "Verified (web-checked)"),
+    ("환승이별", "hwan-seung-i-byeol", "Breaking up for someone new",
+     "Ending a relationship because you've already moved on to someone new — the new romance starts before (or right as) the old one ends. Literally \"transfer breakup,\" like switching trains.",
+     "Terminar una relación porque ya estás con otra persona: el nuevo romance empieza antes (o justo cuando) termina el anterior. Literalmente \"ruptura con transbordo\", como cambiar de tren.",
+     "걔 헤어지자마자 새 남친 생겼대. 완전 환승이별이잖아.", "She got a new boyfriend the moment they broke up. That's a total 환승이별.",
+     "Consiguió novio nuevo apenas terminaron. Eso es un 환승이별 total.",
+     "Breakup gossip, dating advice columns, comment sections", "Verified (web-checked)"),
+    ("철벽", "cheol-byeok", "Iron wall (shutting down flirting)",
+     "Putting up an \"iron wall\" against romantic interest — dodging flirting, keeping people at a distance and refusing to let anything turn into dating. Usually 철벽 치다 (\"to put up the iron wall\").",
+     "Levantar un \"muro de hierro\" ante el interés romántico: esquivar coqueteos, mantener distancia y no dejar que nada se convierta en una cita. Normalmente 철벽 치다 (\"poner el muro de hierro\").",
+     "걔한테 밥 먹자고 했는데 \"바빠서\"만 다섯 번째야. 철벽 장난 아니다.", "I asked him to grab dinner and that's the fifth \"I'm busy.\" What an iron wall.",
+     "Lo invité a cenar y es el quinto \"estoy ocupado\". Qué muro de hierro.",
+     "Dating talk, dating shows, chats with friends", "Verified (web-checked)"),
 ]
 
 CATEGORIES = [
@@ -5089,6 +5149,7 @@ CATEGORIES = [
 # Format: ("YYYY-MM-DD", ["단어1", "단어2", ...])
 # ---------------------------------------------------------------------------
 NEW_WORDS_LOG = [
+    ("2026-12-07", ["환승이별", "철벽", "월급루팡", "퇴준생", "롬곡", "짬바", "혼영", "멍청비용", "맥싱", "숏툰"]),
     ("2026-11-30", ["웃수저", "밥수저", "뽀시래기", "독파민", "오독완", "벽돌책", "맵찔이", "맵부심", "샬랑", "논샬랑"]),
     ("2026-11-25", ["하이라이트 메들리"]),
     ("2026-11-23", ["정뚝떨", "고백공격", "무공해", "김포족", "슬세권", "트민남", "화성인", "이선좌", "포도알", "다꾸"]),
@@ -5971,6 +6032,16 @@ ZH_TW_TRANSLATIONS = {
     "맵부심": ("對自己很能吃辣感到自豪。맵다（辣）＋자부심（自豪感）。", "逞맵부심結果灌了三杯水。"),
     "샬랑": ("Z世代的戀愛方式，和裝酷相反：坦率地表現真心和興趣。來自 TikTok 流行語「chalant」。", "不玩欲擒故縱，我要샬랑，喜歡就直說。"),
     "논샬랑": ("戀愛中裝酷、保持距離的態度：把好感藏起來，絕不表現太多。來自英文「nonchalant」。", "故意晚回訊息，不會太논샬랑嗎？"),
+    "환승이별": ("因為已經有了新對象才分手——新戀情在舊感情結束前（或剛結束時）就開始了。字面是「轉乘式分手」，像換搭另一班車。", "她一分手馬上就有新男友了，根本是환승이별嘛。"),
+    "철벽": ("對曖昧和追求築起「鐵壁」——閃避撩撥、保持距離，不讓任何關係發展成戀愛。常說철벽 치다（築鐵壁）。", "約他吃飯，已經第五次回「很忙」了。這鐵壁也太硬。"),
+    "월급루팡": ("上班摸魚卻照領薪水的人——「薪水亞森‧羅蘋」，取自怪盜亞森‧羅蘋。常縮寫成월루。", "今天完全沒工作，整天都在當월급루팡。"),
+    "퇴준생": ("還在上班，卻在默默準備辭職的人——偷偷存錢、讀書或找下一份工作。仿취준생（求職生）造的詞。", "最近下班後都在準備證照。我現在是퇴준생了。"),
+    "롬곡": ("「眼淚」——把눈물倒過來寫。눈물轉180度看起來就像롬곡。被感動或難過時用來代替ㅠㅠ。", "看最後一集看到롬곡爆發。"),
+    "짬바": ("只有多年經驗才有的從容氣場。是짬에서 나오는 바이브（資歷帶來的氣場）的縮寫。", "直播出包，主持人馬上救回來。這就是짬바。"),
+    "혼영": ("自己一個人去電影院看電影。是혼자 영화（一個人看電影）的縮寫，跟혼밥、혼술同屬「혼-」（一個人）系列。", "週末去혼영，超自在超舒服。"),
+    "멍청비용": ("因為自己粗心而白花的錢——辦了卻沒去的健身房、逾期罰款、買了家裡早就有的東西。字面是「笨蛋費用」。", "雨傘忘在計程車上又買了一把。今天光멍청비용就兩萬韓元。"),
+    "맥싱": ("把某件事做到極致、最有效率——來自英文網路後綴「-maxxing」。常組成슬립맥싱（睡眠最大化）、프로틴맥싱（蛋白質最大化）等。", "最近在슬립맥싱，晚上十點就睡。"),
+    "숏툰": ("把長篇網漫濃縮成不到一分鐘的影片，用快速切換的畫面交代劇情。短影音＋網漫。", "一百話的網漫，用숏툰一分鐘就看完了。"),
 }
 
 # ---------------------------------------------------------------------------
@@ -6825,6 +6896,16 @@ ZH_CN_TRANSLATIONS = {
     "맵부심": ("对自己很能吃辣感到自豪。맵다（辣）＋자부심（自豪感）。", "逞맵부심结果灌了三杯水。"),
     "샬랑": ("Z世代的恋爱方式，和装酷相反：坦率地表现真心和兴趣。来自 TikTok 流行语“chalant”。", "不玩欲擒故纵，我要샬랑，喜欢就直说。"),
     "논샬랑": ("恋爱中装酷、保持距离的态度：把好感藏起来，绝不表现太多。来自英文“nonchalant”。", "故意晚回消息，不会太논샬랑吗？"),
+    "환승이별": ("因为已经有了新对象才分手——新恋情在旧感情结束前（或刚结束时）就开始了。字面是“转乘式分手”，像换搭另一班车。", "她一分手马上就有新男友了，根本是환승이별嘛。"),
+    "철벽": ("对暧昧和追求筑起“铁壁”——闪避撩拨、保持距离，不让任何关系发展成恋爱。常说철벽 치다（筑铁壁）。", "约他吃饭，已经第五次回“很忙”了。这铁壁也太硬。"),
+    "월급루팡": ("上班摸鱼却照领薪水的人——“薪水亚森‧罗苹”，取自怪盗亚森‧罗苹。常缩写成월루。", "今天完全没工作，整天都在当월급루팡。"),
+    "퇴준생": ("还在上班，却在默默准备辞职的人——偷偷存钱、读书或找下一份工作。仿취준생（求职生）造的词。", "最近下班后都在准备证照。我现在是퇴준생了。"),
+    "롬곡": ("“眼泪”——把눈물倒过来写。눈물转180度看起来就像롬곡。被感动或难过时用来代替ㅠㅠ。", "看最后一集看到롬곡爆发。"),
+    "짬바": ("只有多年经验才有的从容气场。是짬에서 나오는 바이브（资历带来的气场）的缩写。", "直播出包，主持人马上救回来。这就是짬바。"),
+    "혼영": ("自己一个人去电影院看电影。是혼자 영화（一个人看电影）的缩写，跟혼밥、혼술同属“혼-”（一个人）系列。", "周末去혼영，超自在超舒服。"),
+    "멍청비용": ("因为自己粗心而白花的钱——办了却没去的健身房、逾期罚款、买了家里早就有的东西。字面是“笨蛋费用”。", "雨伞忘在出租车上又买了一把。今天光멍청비용就两万韩元。"),
+    "맥싱": ("把某件事做到极致、最有效率——来自英文网络后缀“-maxxing”。常组成슬립맥싱（睡眠最大化）、프로틴맥싱（蛋白质最大化）等。", "最近在슬립맥싱，晚上十点就睡。"),
+    "숏툰": ("把长篇网漫浓缩成不到一分钟的视频，用快速切换的画面交代剧情。短影音＋网漫。", "一百话的网漫，用숏툰一分钟就看完了。"),
 }
 
 # ---------------------------------------------------------------------------
@@ -7693,6 +7774,16 @@ JA_TRANSLATIONS = {
     "맵부심": ("激辛を食べられることへのプライド。맵다（辛い）＋자부심（自負）。", "맵부심を見せつけたら、結局水を3杯飲んだ。"),
     "샬랑": ("クールぶるのとは正反対の、Z世代の恋愛スタイル。本気の気持ちや興味を素直に見せること。TikTokのスラング「chalant」から。", "駆け引きなしで샬랑にいく。好きなら好きって言う。"),
     "논샬랑": ("恋愛でクールに距離を取る態度。好意を控えめにして、出しすぎないこと。英語の「nonchalant」から。", "わざと返信を遅らせるの、논샬랑すぎない？"),
+    "환승이별": ("新しい相手ができたから別れること。前の恋が終わる前（または終わった瞬間）に次の恋が始まっている状態。直訳は「乗り換え別れ」。", "別れた瞬間に新しい彼氏ができたらしい。完全に환승이별じゃん。"),
+    "철벽": ("恋愛的なアプローチに「鉄壁」を張ること。好意をかわし、距離を置いて、恋愛に発展させない。よく철벽 치다（鉄壁を張る）と言う。", "ご飯に誘ったのに「忙しい」がもう5回目。鉄壁すぎる。"),
+    "월급루팡": ("仕事をサボっているのに給料はちゃんともらう人。怪盗アルセーヌ・ルパンにかけた「給料ルパン」。略して월루。", "今日は仕事がゼロだから、一日中월급루팡してる。"),
+    "퇴준생": ("会社に勤めながら、こっそり退職の準備をしている人。貯金したり勉強したり転職活動したり。취준생（就活生）をもじった言葉。", "最近仕事終わりに資格の勉強してる。もう퇴준생だよ。"),
+    "롬곡": ("「涙」のこと。눈물を180度回転させると롬곡に見える。泣けるときにㅠㅠの代わりに使う。", "最終回見てたら롬곡があふれた。"),
+    "짬바": ("長年の経験からしか出ないオーラ。짬에서 나오는 바이브（キャリアから出るバイブス）の略。", "生放送でトラブルがあったのに、MCがすぐ立て直した。これぞ짬바。"),
+    "혼영": ("映画館で一人で映画を見ること。혼자 영화（一人で映画）の略で、혼밥や혼술と同じ「혼-」（ひとり）シリーズ。", "週末に혼영したけど、めっちゃ気楽で最高だった。"),
+    "멍청비용": ("自分のうっかりで無駄にしたお金。行かないジムの会費、延滞料、家にあるのにまた買った物など。直訳は「バカ費用」。", "タクシーに傘を置き忘れてまた買った。今日の멍청비용だけで2万ウォン。"),
+    "맥싱": ("何かをとことん、最も効率よくやること。英語のネットスラング「-maxxing」から。슬립맥싱（睡眠マックス）、프로틴맥싱（プロテインマックス）のように組み合わせて使う。", "最近슬립맥싱中だから夜10時に寝てる。"),
+    "숏툰": ("長編ウェブトゥーンを1分以内の動画にまとめ、テンポのいい画像でストーリーを紹介するもの。ショート動画＋ウェブトゥーン。", "100話のウェブトゥーンを숏툰で1分で見た。"),
 }
 
 # ---------------------------------------------------------------------------
@@ -34157,6 +34248,379 @@ DETAILS = {
             }
         ]
     },
+    "환승이별": {
+        "nuance": {
+            "en": "Strongly negative — it implies the person was already emotionally (or actually) cheating before the breakup.",
+            "es": "Muy negativo: da a entender que la persona ya estaba engañando, emocionalmente o de verdad, antes de terminar.",
+            "zh": "非常負面——暗示對方在分手前就已經精神出軌（甚至真的劈腿）。",
+            "cn": "非常负面——暗示对方在分手前就已经精神出轨（甚至真的劈腿）。",
+            "ja": "かなりネガティブ。別れる前から気持ちが（あるいは実際に）浮気していたことをほのめかす。"
+        },
+        "usage": {
+            "en": "\"환승이별 당했어\" (\"I got dumped for someone new\").",
+            "es": "\"환승이별 당했어\" (\"Me dejaron por otra persona\").",
+            "zh": "「환승이별 당했어」（我被轉乘式分手了）。",
+            "cn": "“환승이별 당했어”（我被转乘式分手了）。",
+            "ja": "「환승이별 당했어」（乗り換えられて振られた）。"
+        },
+        "culture": {
+            "en": "It borrows 환승 from public transport, where you \"transfer\" between subway and bus lines without paying twice.",
+            "es": "Toma 환승 del transporte público, donde \"transbordas\" entre metro y autobús sin pagar dos veces.",
+            "zh": "환승來自大眾運輸的「轉乘」——在地鐵、公車之間換車不用再付一次錢。",
+            "cn": "환승来自大众运输的“转乘”——在地铁、公车之间换车不用再付一次钱。",
+            "ja": "환승は公共交通の「乗り換え」から。地下鉄とバスを乗り継いでも二重に払わなくていい仕組み。"
+        },
+        "register": "casual",
+        "similar": [
+            "잠수이별",
+            "이별",
+            "환승연애"
+        ],
+        "tags": [
+            "romance"
+        ],
+        "sources": [
+            {
+                "title": "환승이별, 나와 그 사이에 낀 제3자에게 책임 물을 수 있을까",
+                "publisher": "경향신문",
+                "date": "2019-01-11",
+                "url": "https://www.khan.co.kr/article/201901111652005"
+            }
+        ]
+    },
+    "철벽": {
+        "nuance": {
+            "en": "Can be teasing or admiring — a 철벽남/철벽녀 is someone nobody can win over. The opposite is someone who flirts easily.",
+            "es": "Puede ser burla o admiración: un 철벽남/철벽녀 es alguien a quien nadie logra conquistar. Lo opuesto es quien coquetea con facilidad.",
+            "zh": "可以是調侃也可以是佩服——철벽남／철벽녀就是誰都追不到的人。相反就是很容易被撩的人。",
+            "cn": "可以是调侃也可以是佩服——철벽남／철벽녀就是谁都追不到的人。相反就是很容易被撩的人。",
+            "ja": "からかいにも感心にも使う。철벽남／철벽녀は誰も落とせない人のこと。反対は簡単になびく人。"
+        },
+        "usage": {
+            "en": "\"철벽 치지 마\" (\"Stop putting up walls\"), \"철벽남\" (\"iron-wall guy\").",
+            "es": "\"철벽 치지 마\" (\"Deja de poner muros\"), \"철벽남\" (\"chico muro de hierro\").",
+            "zh": "「철벽 치지 마」（別再築牆了）、「철벽남」（鐵壁男）。",
+            "cn": "“철벽 치지 마”（别再筑墙了）、“철벽남”（铁壁男）。",
+            "ja": "「철벽 치지 마」（壁作らないでよ）、「철벽남」（鉄壁男子）。"
+        },
+        "culture": {
+            "en": "Korean dating shows love a 철벽 cast member — fans wait to see who finally breaks the wall.",
+            "es": "A los realities de citas coreanos les encanta un participante 철벽: los fans esperan a ver quién por fin rompe el muro.",
+            "zh": "韓國戀愛綜藝很愛有철벽型的參加者——觀眾就等著看誰能攻破那道牆。",
+            "cn": "韩国恋爱综艺很爱有철벽型的参加者——观众就等着看谁能攻破那道墙。",
+            "ja": "韓国の恋愛リアリティには철벽タイプの出演者がつきもの。誰がその壁を崩すのかが見どころ。"
+        },
+        "register": "casual",
+        "similar": [
+            "밀당",
+            "모솔",
+            "어장관리"
+        ],
+        "tags": [
+            "romance"
+        ],
+        "sources": [
+            {
+                "title": "사랑하고 싶지만 연애는 안 한다, 철벽 치는 남자가 자주 하는 말 6",
+                "publisher": "GQ Korea",
+                "date": "2026-08-05",
+                "url": "https://www.gqkorea.co.kr/?p=392992"
+            }
+        ]
+    },
+    "월급루팡": {
+        "nuance": {
+            "en": "Mostly self-deprecating and playful when said about yourself. Said about a coworker, it's a real complaint.",
+            "es": "Sobre todo autoburlón y en broma si lo dices de ti. Dicho de un compañero, es una queja de verdad.",
+            "zh": "說自己時多半是自嘲開玩笑；說同事就是真的在抱怨了。",
+            "cn": "说自己时多半是自嘲开玩笑；说同事就是真的在抱怨了。",
+            "ja": "自分のことなら自虐ネタ。同僚のことを言うと本気の不満になる。"
+        },
+        "usage": {
+            "en": "\"오늘은 월루 데이\" (\"Today's a slack-off day\").",
+            "es": "\"오늘은 월루 데이\" (\"Hoy es día de flojear\").",
+            "zh": "「오늘은 월루 데이」（今天是摸魚日）。",
+            "cn": "“오늘은 월루 데이”（今天是摸鱼日）。",
+            "ja": "「오늘은 월루 데이」（今日はサボりデー）。"
+        },
+        "register": "casual",
+        "similar": [
+            "조용한퇴사",
+            "칼퇴",
+            "사축"
+        ],
+        "tags": [
+            "worklife",
+            "funny"
+        ],
+        "sources": [
+            {
+                "title": "\"난 월급루팡 아닌 월급좀도둑\" 인터넷에서 화제 모으고 있는 34세 남성의 글",
+                "publisher": "위키트리",
+                "date": "2023-03-29",
+                "url": "https://www.wikitree.co.kr/articles/840907"
+            }
+        ]
+    },
+    "퇴준생": {
+        "nuance": {
+            "en": "Sounds more planned than 퇴사각 (a moment when you feel like quitting) — it's an ongoing status.",
+            "es": "Suena más planeado que 퇴사각 (el momento en que te dan ganas de renunciar): es un estado continuo.",
+            "zh": "比퇴사각（覺得該辭職的瞬間）更有計畫——是一種持續中的身分。",
+            "cn": "比퇴사각（觉得该辞职的瞬间）更有计划——是一种持续中的身分。",
+            "ja": "퇴사각（辞めたくなる瞬間）より計画的。続いている状態を表す。"
+        },
+        "usage": {
+            "en": "\"퇴준생 모드\" (\"quit-prep mode\").",
+            "es": "\"퇴준생 모드\" (\"modo preparando renuncia\").",
+            "zh": "「퇴준생 모드」（準備辭職模式）。",
+            "cn": "“퇴준생 모드”（准备辞职模式）。",
+            "ja": "「퇴준생 모드」（退職準備モード）。"
+        },
+        "register": "casual",
+        "similar": [
+            "퇴사각",
+            "월급루팡",
+            "조용한퇴사"
+        ],
+        "tags": [
+            "worklife"
+        ],
+        "sources": [
+            {
+                "title": "[지윤정의 XYZ 코칭] <13> 퇴준생을 대하는 태도",
+                "publisher": "전자신문",
+                "date": "2019-07-07",
+                "url": "https://m.etnews.com/20190705000184"
+            }
+        ]
+    },
+    "롬곡": {
+        "nuance": {
+            "en": "Playful and a bit retro-internet — it softens real crying into a joke.",
+            "es": "Juguetón y algo de internet de antes: convierte el llanto en algo gracioso.",
+            "zh": "俏皮又帶點老派網路感——把真的哭變成好笑的說法。",
+            "cn": "俏皮又带点老派网络感——把真的哭变成好笑的说法。",
+            "ja": "ちょっとふざけた、懐かしめのネット語。本気の涙を軽く言える。"
+        },
+        "usage": {
+            "en": "\"롬곡옾높\" (눈물폭풍 upside down, \"a storm of tears\").",
+            "es": "\"롬곡옾높\" (눈물폭풍 al revés, \"tormenta de lágrimas\").",
+            "zh": "「롬곡옾높」（눈물폭풍倒過來，「淚水風暴」）。",
+            "cn": "“롬곡옾높”（눈물폭풍倒过来，“泪水风暴”）。",
+            "ja": "「롬곡옾높」（눈물폭풍を逆さにした形、「涙の嵐」）。"
+        },
+        "culture": {
+            "en": "Part of 야민정음, the Korean internet game of reading Hangul by its shape instead of its sound.",
+            "es": "Es parte del 야민정음, el juego de internet coreano de leer el hangul por su forma y no por su sonido.",
+            "zh": "屬於야민정음——韓國網友把韓文字當圖形來讀、而不是照發音讀的文字遊戲。",
+            "cn": "属于야민정음——韩国网友把韩文本当图形来读、而不是照发音读的文本游戏。",
+            "ja": "ハングルを音ではなく形で読む韓国ネットの言葉遊び「야민정음」の一つ。"
+        },
+        "register": "text",
+        "similar": [
+            "ㅠㅠ",
+            "오열",
+            "눈물버튼"
+        ],
+        "tags": [
+            "internet",
+            "chat",
+            "reaction"
+        ],
+        "sources": [
+            {
+                "title": "'핵인싸'되는 신조어…#괄도네넴띤 # TMI #JJT #우유남 #삼귀다",
+                "publisher": "아이뉴스24",
+                "date": "2019-02-19",
+                "url": "https://www.inews24.com/view/1158750"
+            }
+        ]
+    },
+    "짬바": {
+        "nuance": {
+            "en": "Always a compliment, usually for someone senior handling a tough moment calmly.",
+            "es": "Siempre es un elogio, normalmente para alguien con experiencia que maneja con calma un momento difícil.",
+            "zh": "一定是稱讚，通常用在資深的人從容應付難關的時候。",
+            "cn": "一定是称赞，通常用在资深的人从容应付难关的时候。",
+            "ja": "いつも褒め言葉。ベテランがピンチを落ち着いて切り抜けたときによく使う。"
+        },
+        "usage": {
+            "en": "\"짬바 나온다\" (\"The veteran vibes are showing\").",
+            "es": "\"짬바 나온다\" (\"Se nota la veteranía\").",
+            "zh": "「짬바 나온다」（老手氣場出來了）。",
+            "cn": "“짬바 나온다”（老手气场出来了）。",
+            "ja": "「짬바 나온다」（ベテランの貫禄が出てる）。"
+        },
+        "culture": {
+            "en": "짬 comes from military slang for seniority (how long you've been in), so 짬바 has a \"been there, done that\" feel.",
+            "es": "짬 viene de la jerga militar para la antigüedad (cuánto tiempo llevas), por eso 짬바 suena a \"ya lo he visto todo\".",
+            "zh": "짬來自軍中俚語，指資歷（待多久），所以짬바有種「什麼場面沒見過」的感覺。",
+            "cn": "짬来自军中俚语，指资历（待多久），所以짬바有种“什么场面没见过”的感觉。",
+            "ja": "짬は軍隊スラングで「在籍期間・キャリア」のこと。だから짬바には「場数を踏んできた」感じがある。"
+        },
+        "register": "casual",
+        "similar": [
+            "클라스",
+            "명불허전",
+            "고인물"
+        ],
+        "tags": [
+            "praise",
+            "variety"
+        ],
+        "sources": [
+            {
+                "title": "'핵인싸'되는 신조어…#괄도네넴띤 # TMI #JJT #우유남 #삼귀다",
+                "publisher": "아이뉴스24",
+                "date": "2019-02-19",
+                "url": "https://www.inews24.com/view/1158750"
+            }
+        ]
+    },
+    "혼영": {
+        "nuance": {
+            "en": "Neutral to positive — it frames going alone as a choice, not loneliness.",
+            "es": "Neutro o positivo: presenta ir solo como una elección, no como soledad.",
+            "zh": "中性偏正面——把一個人去當成選擇，而不是孤單。",
+            "cn": "中性偏正面——把一个人去当成选择，而不是孤单。",
+            "ja": "中立〜ポジティブ。寂しさではなく、自分で選んだスタイルとして言う。"
+        },
+        "usage": {
+            "en": "\"혼영족\" (\"people who go to movies alone\").",
+            "es": "\"혼영족\" (\"gente que va sola al cine\").",
+            "zh": "「혼영족」（一個人看電影族）。",
+            "cn": "“혼영족”（一个人看电影族）。",
+            "ja": "「혼영족」（一人映画派）。"
+        },
+        "register": "casual",
+        "similar": [
+            "혼밥",
+            "혼술",
+            "혼코노",
+            "혼족"
+        ],
+        "tags": [
+            "chat"
+        ],
+        "sources": [
+            {
+                "title": "'핵인싸'되는 신조어…#괄도네넴띤 # TMI #JJT #우유남 #삼귀다",
+                "publisher": "아이뉴스24",
+                "date": "2019-02-19",
+                "url": "https://www.inews24.com/view/1158750"
+            }
+        ]
+    },
+    "멍청비용": {
+        "nuance": {
+            "en": "Self-deprecating and funny. Different from 시발비용, which is money spent on purpose to blow off stress.",
+            "es": "Autoburlón y gracioso. Distinto de 시발비용, que es dinero gastado a propósito para desestresarse.",
+            "zh": "自嘲又好笑。跟시발비용不同——那是為了發洩壓力而故意花的錢。",
+            "cn": "自嘲又好笑。跟시발비용不同——那是为了发泄压力而故意花的钱。",
+            "ja": "自虐的で笑える言い方。ストレス発散のためにわざと使う시발비용とは別物。"
+        },
+        "usage": {
+            "en": "\"멍청비용 줄이기\" (\"cutting down on stupid tax\").",
+            "es": "\"멍청비용 줄이기\" (\"reducir el gasto tonto\").",
+            "zh": "「멍청비용 줄이기」（減少笨蛋支出）。",
+            "cn": "“멍청비용 줄이기”（减少笨蛋支出）。",
+            "ja": "「멍청비용 줄이기」（バカ費用を減らす）。"
+        },
+        "register": "casual",
+        "similar": [
+            "시발비용",
+            "텅장",
+            "무지출챌린지"
+        ],
+        "tags": [
+            "funny",
+            "worklife"
+        ],
+        "sources": [
+            {
+                "title": "'스세권·플렉스·꾸안꾸'…신조어 당황하지 마세요",
+                "publisher": "매일신문",
+                "date": "2020-01-20",
+                "url": "https://www.imaeil.com/page/view/2020012000392764264"
+            }
+        ]
+    },
+    "맥싱": {
+        "nuance": {
+            "en": "Often half-joking — it can sound like dedicated self-improvement or like overdoing it. Some people now push back with \"normal-maxxing\" (just living normally).",
+            "es": "Muchas veces medio en broma: puede sonar a superación personal o a exagerar. Algunos responden con \"normal-maxxing\" (vivir normal y ya).",
+            "zh": "常常半開玩笑——聽起來可能是認真自我提升，也可能是做過頭。也有人反過來喊「노멀맥싱」（就正常過日子）。",
+            "cn": "常常半开玩笑——听起来可能是认真自我提升，也可能是做过头。也有人反过来喊“노멀맥싱”（就正常过日子）。",
+            "ja": "半分冗談のことが多い。真剣な自己改善にも、やりすぎにも聞こえる。逆に「노멀맥싱」（普通に生きる）と返す人も。"
+        },
+        "usage": {
+            "en": "\"___맥싱\": 슬립맥싱, 짐맥싱 (gymmaxxing), 파이버맥싱 (fibermaxxing).",
+            "es": "\"___맥싱\": 슬립맥싱, 짐맥싱 (gymmaxxing), 파이버맥싱 (fibermaxxing).",
+            "zh": "「___맥싱」：슬립맥싱、짐맥싱（健身最大化）、파이버맥싱（纖維最大化）。",
+            "cn": "“___맥싱”：슬립맥싱、짐맥싱（健身最大化）、파이버맥싱（纤维最大化）。",
+            "ja": "「___맥싱」：슬립맥싱、짐맥싱（ジムマックス）、파이버맥싱（食物繊維マックス）。"
+        },
+        "culture": {
+            "en": "Korean media picked it up in 2026 after \"-maxxing\" was named a word of the year by an English dictionary site.",
+            "es": "Los medios coreanos lo adoptaron en 2026, después de que un diccionario en línea en inglés eligiera \"-maxxing\" como palabra del año.",
+            "zh": "2026年英文線上字典把「-maxxing」選為年度詞彙後，韓國媒體也開始介紹這個說法。",
+            "cn": "2026年英文在线字典把“-maxxing”选为年度词汇后，韩国媒体也开始介绍这个说法。",
+            "ja": "2026年に英語のオンライン辞書が「-maxxing」を今年の言葉に選んだあと、韓国メディアでも紹介されるようになった。"
+        },
+        "register": "casual",
+        "similar": [
+            "갓생",
+            "오운완",
+            "저속노화"
+        ],
+        "tags": [
+            "internet"
+        ],
+        "sources": [
+            {
+                "title": "올해의 단어가 '맥싱'이라고? 2026년 신조어 총정리",
+                "publisher": "Harper's BAZAAR Korea",
+                "date": "2026-11-17",
+                "url": "https://www.harpersbazaar.co.kr/article/1913205"
+            }
+        ]
+    },
+    "숏툰": {
+        "nuance": {
+            "en": "Neutral. Part of a set of short-form words like 숏드 (short drama).",
+            "es": "Neutro. Forma parte de un grupo de palabras de formato corto como 숏드 (drama corto).",
+            "zh": "中性。和숏드（短劇）一樣屬於短影音系列用語。",
+            "cn": "中性。和숏드（短剧）一样属于短影音系列用语。",
+            "ja": "中立的。숏드（ショートドラマ）などと同じショート動画系の言葉。"
+        },
+        "usage": {
+            "en": "\"숏툰으로 줄거리만 봤어\" (\"I just watched the plot as a short-toon\").",
+            "es": "\"숏툰으로 줄거리만 봤어\" (\"Solo vi la trama en un 숏툰\").",
+            "zh": "「숏툰으로 줄거리만 봤어」（只用숏툰看了劇情）。",
+            "cn": "“숏툰으로 줄거리만 봤어”（只用숏툰看了剧情）。",
+            "ja": "「숏툰으로 줄거리만 봤어」（숏툰であらすじだけ見た）。"
+        },
+        "register": "everyday",
+        "similar": [
+            "숏드",
+            "몰아보기",
+            "배속재생",
+            "웹소설"
+        ],
+        "tags": [
+            "webtoon",
+            "internet"
+        ],
+        "sources": [
+            {
+                "title": "Why watching TV shows is now a 60-second affair for young Koreans",
+                "publisher": "Korea JoongAng Daily",
+                "date": "2024-10-30",
+                "url": "https://www.koreajoongangdaily.com/korea/why-watching-tv-shows-is-now-a-60-second-affair-for-young-koreans/12046603"
+            }
+        ]
+    },
 }
 
 
@@ -34437,80 +34901,12 @@ QUIZ_UI = {
 # order; the home page "trending" strip shows the first three. Every entry must
 # be a `kr` that exists in CATEGORIES. update_main_pages.py injects these into
 # the pages, so edit them here only. The weekly update swaps these out.
-EDITOR_PICKS = ['웃수저', '샬랑', '맵찔이', '가요대전', '김포족']
+EDITOR_PICKS = ['환승이별', '롬곡', '철벽', '가요대전', '대상']
 
 # Home page "today's card" — rotates daily through this pool (by date).
-TODAYS_CARD_POOL = ['웃수저', '뽀시래기', '독파민', '오독완', '맵부심', '샬랑', '벽돌책']
+TODAYS_CARD_POOL = ['맥싱', '짬바', '혼영', '멍청비용', '월급루팡', '퇴준생', '숏툰']
 
 QUIZ = [
-    {
-        "type": "meaning",
-        "answer": "관크",
-        "options": [
-            "관크",
-            "떼창",
-            "직관",
-            "다회차"
-        ]
-    },
-    {
-        "type": "meaning",
-        "answer": "포테크",
-        "options": [
-            "포테크",
-            "앨범깡",
-            "탑꾸",
-            "영끌"
-        ]
-    },
-    {
-        "type": "situation",
-        "answer": "예절샷",
-        "options": [
-            "예절샷",
-            "폴꾸",
-            "얼빡샷",
-            "인생네컷"
-        ],
-        "situation": {
-            "en": "At a café, you prop your bias's photocard next to your latte and snap a photo before taking a sip. That photo is a:",
-            "es": "En un café, apoyas la photocard de tu bias junto a tu latte y le tomas una foto antes del primer sorbo. Esa foto es un:",
-            "zh": "在咖啡廳，你把本命的小卡靠在拿鐵旁邊，喝第一口前先拍一張。這張照片叫：",
-            "cn": "在咖啡厅，你把本命的小卡靠在拿铁旁边，喝第一口前先拍一张。这张照片叫：",
-            "ja": "カフェで推しのトレカをラテの横に立てて、飲む前にまず一枚パシャリ。この写真は："
-        },
-        "note": {
-            "en": "예절샷 = the \"etiquette shot\" of your photocard out and about. 폴꾸 is decorating the card itself, not photographing it somewhere.",
-            "es": "예절샷 = la \"foto de etiqueta\" de tu photocard en salidas. 폴꾸 es decorar la carta, no fotografiarla en algún lugar.",
-            "zh": "예절샷＝帶小卡出門拍的「禮節照」。폴꾸是裝飾小卡本身，不是帶去哪裡拍照。",
-            "cn": "예절샷＝带小卡出门拍的“礼节照”。폴꾸是装饰小卡本身，不是带去哪里拍照。",
-            "ja": "예절샷＝お出かけ先でトレカを撮る「礼儀ショット」。폴꾸はトレカ自体をデコることで、どこかで撮影することではない。"
-        }
-    },
-    {
-        "type": "situation",
-        "answer": "MSG",
-        "options": [
-            "MSG",
-            "억텐",
-            "뇌피셜",
-            "팩폭"
-        ],
-        "situation": {
-            "en": "On a talk show, a guest's story about a tiny mishap keeps getting bigger and more dramatic every time they tell it. The host says they added:",
-            "es": "En un programa de charla, la historia de un invitado sobre un pequeño percance se vuelve más grande y dramática cada vez que la cuenta. El presentador dice que le puso:",
-            "zh": "在脫口秀上，來賓講一件小糗事，每講一次就越誇張越戲劇化。主持人說他加了：",
-            "cn": "在脱口秀上，来宾讲一件小糗事，每讲一次就越夸张越戏剧化。主持人说他加了：",
-            "ja": "トーク番組で、ゲストのちょっとした失敗談が話すたびにどんどん大げさになっていく。MCが「入れたでしょ」と言うのは："
-        },
-        "note": {
-            "en": "MSG = spicing up a story with exaggeration. 억텐 is forced, fake excitement, not an exaggerated story.",
-            "es": "MSG = condimentar una historia exagerándola. 억텐 es entusiasmo forzado, no una historia exagerada.",
-            "zh": "MSG＝誇大加料讓故事更好笑。억텐是硬擠出來的假high，不是誇大故事。",
-            "cn": "MSG＝夸大加料让故事更好笑。억텐是硬挤出来的假high，不是夸大故事。",
-            "ja": "MSG＝話を盛って面白くすること。억텐は無理に上げたテンションで、話を盛ることではない。"
-        }
-    },
     {
         "type": "meaning",
         "answer": "정뚝떨",
@@ -34645,6 +35041,74 @@ QUIZ = [
             "zh": "오독완＝오늘의 독서 완료（今日閱讀完成），模仿오운완（今日運動完成）。",
             "cn": "오독완＝오늘의 독서 완료（今日阅读完成），模仿오운완（今日运动完成）。",
             "ja": "오독완＝오늘의 독서 완료（今日の読書完了）。오운완（今日の運動完了）をまねた形。"
+        }
+    },
+    {
+        "type": "meaning",
+        "answer": "롬곡",
+        "options": [
+            "롬곡",
+            "야민정음",
+            "현타",
+            "ㅋㅋ"
+        ]
+    },
+    {
+        "type": "meaning",
+        "answer": "짬바",
+        "options": [
+            "짬바",
+            "예능감",
+            "억텐",
+            "찐텐"
+        ]
+    },
+    {
+        "type": "situation",
+        "answer": "환승이별",
+        "options": [
+            "환승이별",
+            "잠수이별",
+            "권태기",
+            "썸"
+        ],
+        "situation": {
+            "en": "Your friend's boyfriend breaks up with her, and two days later he's posting couple photos with someone he'd clearly been seeing for weeks. Everyone calls it a:",
+            "es": "El novio de tu amiga termina con ella y dos días después ya sube fotos de pareja con alguien con quien claramente salía desde hacía semanas. Todos lo llaman:",
+            "zh": "朋友的男友跟她分手，兩天後就和另一個人發情侶照，看得出來已經交往好幾週了。大家都說這是：",
+            "cn": "朋友的男友跟她分手，两天后就和另一个人发情侣照，看得出来已经交往好几周了。大家都说这是：",
+            "ja": "友達の彼氏が別れを切り出して、2日後にはもう別の人とのカップル写真を投稿。明らかに何週間も前から会っていた。みんなが言うのは："
+        },
+        "note": {
+            "en": "환승이별 = dumping someone for a new partner you already had lined up. 잠수이별 is disappearing without ever saying it's over.",
+            "es": "환승이별 = dejar a alguien por una nueva pareja que ya tenías. 잠수이별 es desaparecer sin decir nunca que se terminó.",
+            "zh": "환승이별＝已經有新對象才甩掉對方。잠수이별則是連分手都沒說就直接消失。",
+            "cn": "환승이별＝已经有新对象才甩掉对方。잠수이별则是连分手都没说就直接消失。",
+            "ja": "환승이별＝次の相手がもういる状態で別れること。잠수이별は別れも告げずに音信不通になること。"
+        }
+    },
+    {
+        "type": "situation",
+        "answer": "멍청비용",
+        "options": [
+            "멍청비용",
+            "탕진잼",
+            "텅장",
+            "영끌"
+        ],
+        "situation": {
+            "en": "You forgot to cancel a free trial, and now you've paid for three months of a streaming service you never watch. That money is your:",
+            "es": "Olvidaste cancelar una prueba gratis y ahora pagaste tres meses de un servicio de streaming que nunca ves. Ese dinero es tu:",
+            "zh": "你忘了取消免費試用，結果付了三個月根本沒在看的串流平台費用。這筆錢叫：",
+            "cn": "你忘了取消免费试用，结果付了三个月根本没在看的串流平台费用。这笔钱叫：",
+            "ja": "無料体験の解約を忘れて、まったく見ていない動画配信サービスに3か月分払ってしまった。このお金は："
+        },
+        "note": {
+            "en": "멍청비용 = money lost to your own carelessness. 탕진잼 is the fun of spending on purpose; 텅장 is the empty bank account afterward.",
+            "es": "멍청비용 = dinero perdido por tu propio descuido. 탕진잼 es la diversión de gastar a propósito; 텅장 es la cuenta vacía que queda.",
+            "zh": "멍청비용＝因為自己粗心白花的錢。탕진잼是故意花錢的樂趣，텅장是花完後空空的帳戶。",
+            "cn": "멍청비용＝因为自己粗心白花的钱。탕진잼是故意花钱的乐趣，텅장是花完后空空的帐户。",
+            "ja": "멍청비용＝自分のうっかりで失ったお金。탕진잼はわざとお金を使う楽しさ、텅장はその後の空っぽの口座。"
         }
     }
 ]
