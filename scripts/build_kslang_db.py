@@ -1039,6 +1039,12 @@ IDOL = [
      "하이라이트 메들리 듣자마자 수록곡 하나에 꽂혔어.", "As soon as I heard the highlight medley, I got hooked on one of the B-sides.",
      "En cuanto escuché el highlight medley, me enganché con una de las canciones del álbum.",
      "Comeback promotions, YouTube and SNS teasers", "Verified (web-checked)"),
+    ("육각형 아이돌", "yuk-gak-hyeong-a-i-dol", "Hexagon idol",
+     "An all-rounder idol who's great at everything — vocals, dance, visuals, variety, and more. Picture a hexagon stat chart where every side is maxed out.",
+     "Un idol completo que es bueno en todo: voz, baile, visual, variedades y más. Imagina una gráfica hexagonal de stats con todos los lados al máximo.",
+     "노래, 춤, 예능까지 다 되네. 완전 육각형 아이돌이다.", "Singing, dancing, even variety — a total hexagon idol.",
+     "Canta, baila y hasta es buena en variedades: una idol hexágono total.",
+     "Fan talk, entertainment news", "Verified (web-checked)"),
 ]
 
 
@@ -1925,6 +1931,12 @@ FANDOM = [
      "포도알 하나 남았는데 누르자마자 사라졌어.", "There was one grape left and it vanished the second I clicked.",
      "Quedaba una uva y desapareció en cuanto hice clic.",
      "Concert and fan-meeting ticketing", "Verified (web-checked)"),
+    ("네이비즘", "ne-i-bi-jeum", "Server-clock site",
+     "A website that shows a ticketing site's exact server time. Fans keep it open next to the booking page so they can click the very second tickets open.",
+     "Un sitio web que muestra la hora exacta del servidor de una página de boletos. Las fans lo tienen abierto junto a la página de reserva para hacer clic justo en el segundo en que abren los boletos.",
+     "티켓팅 5분 전, 네이비즘 켜놨어?", "Five minutes to ticketing — got 네이비즘 open?",
+     "Faltan cinco minutos para el ticketing, ¿ya abriste 네이비즘?",
+     "Concert ticketing, fan chats", "Verified (web-checked)"),
 ]
 
 BROADCAST = [
@@ -2762,6 +2774,12 @@ BROADCAST = [
      "100화짜리 웹툰을 숏툰으로 1분 만에 봤어.", "I got through a 100-episode webtoon in one minute with a short-toon.",
      "Me vi un webtoon de 100 capítulos en un minuto con un 숏툰.",
      "YouTube Shorts, TikTok, Reels, articles about short-form trends", "Verified (web-checked)"),
+    ("서브병", "seo-beu-byeong", "Second lead syndrome",
+     "\"Second lead syndrome\" — falling for the drama's second male (or female) lead, the one who's sweet and devoted but almost never ends up with the heroine.",
+     "\"Síndrome del segundo protagonista\": enamorarte del segundo galán (o segunda protagonista) del drama, el que es tierno y fiel pero casi nunca se queda con la chica.",
+     "또 서브병 걸렸어. 왜 맨날 서브만 좋냐고.", "I've got second lead syndrome again. Why do I always like the second lead?",
+     "Otra vez tengo síndrome del segundo galán. ¿Por qué siempre me gusta el segundo?",
+     "K-drama fandom, reviews, entertainment news", "Verified (web-checked)"),
 ]
 
 MEME = [
@@ -4066,7 +4084,7 @@ MEME = [
      "Comprar o vender artículos de segunda mano en 당근마켓 (Karrot), una app de mercado local muy popular.",
      "안 쓰는 응원봉 당근했어.", "I sold my unused light stick on Karrot.",
      "Vendí mi light stick sin usar en Karrot.",
-     "Everyday life", "Draft — please double-check"),
+     "Everyday life", "Verified (web-checked)"),
     ("꼰대", "kkon-dae", "Condescending old-timer",
      "Someone (often older or a boss) who lectures and forces outdated views on younger people.",
      "Alguien (a menudo mayor o un jefe) que sermonea e impone ideas anticuadas a los más jóvenes.",
@@ -4469,6 +4487,24 @@ MEME = [
      "요즘 슬립맥싱 중이라 밤 10시에 자.", "I'm sleepmaxxing these days, so I'm in bed by 10 p.m.",
      "Estoy en modo 슬립맥싱, así que me duermo a las 10 de la noche.",
      "Social media, wellness and self-improvement content, trend articles", "Verified (web-checked)"),
+    ("거제 야호", "geo-je-ya-ho", "Geoje, yaho!",
+     "A cheerful, slightly random shout-out meme — \"Geoje, yaho~!\" — that went viral in 2026 from an idol's YouTube clip. People now shout it at the beach, on trips, or whenever they feel like greeting a place with zero context.",
+     "Un meme alegre y algo random — \"¡Geoje, yaho~!\" — que se hizo viral en 2026 a partir de un clip de YouTube de una idol. Ahora se grita en la playa, en viajes o cuando quieres saludar a un lugar sin ningún contexto.",
+     "바다 도착! 거제 야호~!", "Made it to the beach! Geoje, yaho~!",
+     "¡Llegamos a la playa! ¡Geoje, yaho~!",
+     "Social media, travel posts, idol fan content", "Verified (web-checked)"),
+    ("댕댕이", "daeng-daeng-i", "Doggo",
+     "A cute word for a dog — \"doggo.\" It started as 야민정음 wordplay: 멍멍이 (woof-woof, puppy) looks like 댕댕이 if you squint, and the new spelling stuck.",
+     "Una forma tierna de decir perro, como \"perrito\" o \"doggo\". Empezó como juego de 야민정음: 멍멍이 (guau-guau, perrito) se parece visualmente a 댕댕이, y la nueva forma se quedó.",
+     "우리 집 댕댕이 산책 가자고 문 앞에서 기다려.", "My doggo is waiting at the door for a walk.",
+     "Mi perrito me espera en la puerta para salir a pasear.",
+     "Everyday chat, pet accounts, ads", "Verified (web-checked)"),
+    ("꽁냥이", "kkong-nyang-i", "Frozen-river cat meme",
+     "A meme from a TV news line: \"A cat is walking on the frozen-solid Han River\" (꽁꽁 얼어붙은 한강 위로 고양이가 걸어 다닙니다). 꽁냥이 is the short name for the line, remixes and dance challenge it spawned.",
+     "Un meme nacido de una frase de noticiero: \"Un gato camina sobre el río Han, congelado por completo\" (꽁꽁 얼어붙은 한강 위로 고양이가 걸어 다닙니다). 꽁냥이 es el nombre corto de la frase y de los remixes y el challenge de baile que surgieron.",
+     "오늘 진짜 춥다… 꽁꽁 얼어붙은 한강 위로 고양이가 걸어 다닙니다~", "It's freezing today… a cat is walking on the frozen-solid Han River~",
+     "Hoy hace un frío… un gato camina sobre el río Han congelado~",
+     "Winter small talk, short-form videos, challenges", "Verified (web-checked)"),
 ]
 
 DATING = [
@@ -5126,6 +5162,24 @@ DATING = [
      "걔한테 밥 먹자고 했는데 \"바빠서\"만 다섯 번째야. 철벽 장난 아니다.", "I asked him to grab dinner and that's the fifth \"I'm busy.\" What an iron wall.",
      "Lo invité a cenar y es el quinto \"estoy ocupado\". Qué muro de hierro.",
      "Dating talk, dating shows, chats with friends", "Verified (web-checked)"),
+    ("결정사", "gyeol-jeong-sa", "Matchmaking agency",
+     "Short for 결혼정보회사 — a paid marriage-matchmaking agency that sets you up with partners based on your profile (job, education, age and so on).",
+     "Abreviatura de 결혼정보회사: una agencia de pago que te presenta posibles parejas para casarte según tu perfil (trabajo, estudios, edad, etc.).",
+     "소개팅은 지쳤어. 결정사 가입해 볼까?", "I'm tired of blind dates. Should I sign up with a matchmaking agency?",
+     "Estoy cansada de las citas a ciegas. ¿Me inscribo en una agencia matrimonial?",
+     "Dating talk, marriage, news features", "Verified (web-checked)"),
+    ("CC", "cc", "Campus couple",
+     "Short for \"campus couple\" — two students at the same university who are dating. Everyone in the department usually knows.",
+     "Abreviatura de \"campus couple\": dos estudiantes de la misma universidad que salen juntos. Normalmente todo el departamento lo sabe.",
+     "우리 과에 CC가 벌써 세 쌍이야.", "There are already three campus couples in our department.",
+     "Ya hay tres parejas de campus en nuestra carrera.",
+     "University life, dating talk, dramas", "Verified (web-checked)"),
+    ("고스팅", "go-seu-ting", "Ghosting",
+     "Cutting off all contact and disappearing without explanation — the English \"ghosting,\" now an everyday Korean dating word.",
+     "Cortar todo contacto y desaparecer sin explicación: el \"ghosting\" del inglés, ya una palabra común en el vocabulario de citas coreano.",
+     "세 번 만났는데 갑자기 고스팅당했어.", "We went out three times and then I suddenly got ghosted.",
+     "Salimos tres veces y de repente me hizo ghosting.",
+     "Dating apps, relationship talk, news", "Verified (web-checked)"),
 ]
 
 CATEGORIES = [
@@ -5149,6 +5203,7 @@ CATEGORIES = [
 # Format: ("YYYY-MM-DD", ["단어1", "단어2", ...])
 # ---------------------------------------------------------------------------
 NEW_WORDS_LOG = [
+    ("2026-12-14", ["거제 야호", "네이비즘", "댕댕이", "육각형 아이돌", "결정사", "CC", "고스팅", "꽁냥이", "서브병"]),
     ("2026-12-07", ["환승이별", "철벽", "월급루팡", "퇴준생", "롬곡", "짬바", "혼영", "멍청비용", "맥싱", "숏툰"]),
     ("2026-11-30", ["웃수저", "밥수저", "뽀시래기", "독파민", "오독완", "벽돌책", "맵찔이", "맵부심", "샬랑", "논샬랑"]),
     ("2026-11-25", ["하이라이트 메들리"]),
@@ -6042,6 +6097,15 @@ ZH_TW_TRANSLATIONS = {
     "멍청비용": ("因為自己粗心而白花的錢——辦了卻沒去的健身房、逾期罰款、買了家裡早就有的東西。字面是「笨蛋費用」。", "雨傘忘在計程車上又買了一把。今天光멍청비용就兩萬韓元。"),
     "맥싱": ("把某件事做到極致、最有效率——來自英文網路後綴「-maxxing」。常組成슬립맥싱（睡眠最大化）、프로틴맥싱（蛋白質最大化）等。", "最近在슬립맥싱，晚上十點就睡。"),
     "숏툰": ("把長篇網漫濃縮成不到一分鐘的影片，用快速切換的畫面交代劇情。短影音＋網漫。", "一百話的網漫，用숏툰一分鐘就看完了。"),
+    "거제 야호": ("2026年從偶像YouTube片段爆紅的歡樂迷因「巨濟，야호~！」。現在大家去海邊、旅行，或想沒頭沒腦跟某個地方打招呼時都會喊。", "到海邊啦！巨濟，야호~！"),
+    "네이비즘": ("顯示售票網站伺服器精準時間的網站。粉絲搶票時會把它開在訂票頁旁邊，好在開賣那一秒準時點下去。", "搶票前五分鐘，네이비즘開了沒？"),
+    "댕댕이": ("狗狗的可愛說法，類似「狗勾」。起源於야민정음文字遊戲：멍멍이（汪汪、小狗）乍看很像댕댕이，結果新寫法就流行起來了。", "我家狗勾在門口等著要去散步。"),
+    "육각형 아이돌": ("樣樣都強的全能偶像——唱歌、跳舞、顏值、綜藝感都在線。想像一張六角形能力圖，每一邊都拉滿。", "唱跳加綜藝全都行，根本是六角形偶像。"),
+    "결정사": ("결혼정보회사（婚姻介紹公司）的縮寫——付費依照你的條件（職業、學歷、年齡等）介紹結婚對象的婚介所。", "相親約會累了，要不要乾脆加入婚介所？"),
+    "CC": ("「campus couple」的縮寫——同校學生交往。通常整個系都知道。", "我們系上已經有三對班對了。"),
+    "고스팅": ("不解釋就斷聯消失——就是英文的「ghosting」，現在已是韓國常見的戀愛用語。", "見了三次面，結果突然被搞消失了。"),
+    "꽁냥이": ("源自新聞播報的一句話：「有隻貓走在凍得硬邦邦的漢江上」（꽁꽁 얼어붙은 한강 위로 고양이가 걸어 다닙니다）。꽁냥이是這句話及其衍生remix、舞蹈挑戰的簡稱。", "今天真的好冷……有隻貓走在凍得硬邦邦的漢江上～"),
+    "서브병": ("「男二病」——愛上劇中的男二（或女二），那個又溫柔又專一、卻幾乎從來追不到女主角的人。", "又得男二病了，為什麼我老是喜歡男二啦。"),
 }
 
 # ---------------------------------------------------------------------------
@@ -6906,6 +6970,15 @@ ZH_CN_TRANSLATIONS = {
     "멍청비용": ("因为自己粗心而白花的钱——办了却没去的健身房、逾期罚款、买了家里早就有的东西。字面是“笨蛋费用”。", "雨伞忘在出租车上又买了一把。今天光멍청비용就两万韩元。"),
     "맥싱": ("把某件事做到极致、最有效率——来自英文网络后缀“-maxxing”。常组成슬립맥싱（睡眠最大化）、프로틴맥싱（蛋白质最大化）等。", "最近在슬립맥싱，晚上十点就睡。"),
     "숏툰": ("把长篇网漫浓缩成不到一分钟的视频，用快速切换的画面交代剧情。短影音＋网漫。", "一百话的网漫，用숏툰一分钟就看完了。"),
+    "거제 야호": ("2026年从偶像YouTube片段爆红的欢乐迷因“巨济，야호~！”。现在大家去海边、旅行，或想没头没脑跟某个地方打招呼时都会喊。", "到海边啦！巨济，야호~！"),
+    "네이비즘": ("显示售票网站服务器精准时间的网站。粉丝抢票时会把它开在订票页旁边，好在开卖那一秒准时点下去。", "抢票前五分钟，네이비즘开了没？"),
+    "댕댕이": ("狗狗的可爱说法，类似“狗勾”。起源于야민정음文本游戏：멍멍이（汪汪、小狗）乍看很像댕댕이，结果新写法就流行起来了。", "我家狗勾在门口等着要去散步。"),
+    "육각형 아이돌": ("样样都强的全能偶像——唱歌、跳舞、颜值、综艺感都在线。想像一张六角形能力图，每一边都拉满。", "唱跳加综艺全都行，根本是六角形偶像。"),
+    "결정사": ("결혼정보회사（婚姻介绍公司）的缩写——付费依照你的条件（职业、学历、年龄等）介绍结婚对象的婚介所。", "相亲约会累了，要不要干脆加入婚介所？"),
+    "CC": ("“campus couple”的缩写——同校学生交往。通常整个系都知道。", "我们系上已经有三对班对了。"),
+    "고스팅": ("不解释就断联消失——就是英文的“ghosting”，现在已是韩国常见的恋爱用语。", "见了三次面，结果突然被搞消失了。"),
+    "꽁냥이": ("源自新闻播报的一句话：“有只猫走在冻得硬邦邦的汉江上”（꽁꽁 얼어붙은 한강 위로 고양이가 걸어 다닙니다）。꽁냥이是这句话及其衍生remix、舞蹈挑战的简称。", "今天真的好冷……有只猫走在冻得硬邦邦的汉江上～"),
+    "서브병": ("“男二病”——爱上剧中的男二（或女二），那个又温柔又专一、却几乎从来追不到女主角的人。", "又得男二病了，为什么我老是喜欢男二啦。"),
 }
 
 # ---------------------------------------------------------------------------
@@ -7784,6 +7857,15 @@ JA_TRANSLATIONS = {
     "멍청비용": ("自分のうっかりで無駄にしたお金。行かないジムの会費、延滞料、家にあるのにまた買った物など。直訳は「バカ費用」。", "タクシーに傘を置き忘れてまた買った。今日の멍청비용だけで2万ウォン。"),
     "맥싱": ("何かをとことん、最も効率よくやること。英語のネットスラング「-maxxing」から。슬립맥싱（睡眠マックス）、프로틴맥싱（プロテインマックス）のように組み合わせて使う。", "最近슬립맥싱中だから夜10時に寝てる。"),
     "숏툰": ("長編ウェブトゥーンを1分以内の動画にまとめ、テンポのいい画像でストーリーを紹介するもの。ショート動画＋ウェブトゥーン。", "100話のウェブトゥーンを숏툰で1分で見た。"),
+    "거제 야호": ("2026年にアイドルのYouTube動画から広まった「コジェ、ヤッホー〜！」という明るいミーム。海や旅行先で、とりあえずその土地にあいさつしたい時に叫ぶ。", "海に着いた！コジェ、ヤッホー〜！"),
+    "네이비즘": ("チケットサイトのサーバー時刻を正確に表示してくれるサイト。ファンは予約ページの横に開いて、販売開始の1秒目にクリックする。", "チケッティング5分前、네이비즘開いた？"),
+    "댕댕이": ("犬のかわいい呼び方で「わんこ」に近い。야민정음という文字遊びが始まりで、멍멍이（ワンワン）が댕댕이に見えることから定着した。", "うちのわんこ、散歩行こうって玄関で待ってる。"),
+    "육각형 아이돌": ("歌・ダンス・ビジュアル・バラエティ…すべて完璧な万能アイドル。六角形のステータス図が全部MAXのイメージ。", "歌もダンスもバラエティも全部できる。完全に六角形アイドルだね。"),
+    "결정사": ("결혼정보회사（結婚相談所）の略。職業・学歴・年齢などのプロフィールをもとに結婚相手を紹介する有料の相談所。", "合コンにも疲れた。結婚相談所に入ってみようかな？"),
+    "CC": ("「キャンパスカップル」の略。同じ大学の学生同士で付き合っていること。たいてい学科中に知れ渡っている。", "うちの学科、もうキャンパスカップルが3組いる。"),
+    "고스팅": ("何の説明もなく連絡を絶って消えること。英語の「ゴースティング」で、今では韓国でも普通の恋愛用語。", "3回会ったのに、急にゴースティングされた。"),
+    "꽁냥이": ("ニュースの一言「カチカチに凍った漢江の上を猫が歩いています」（꽁꽁 얼어붙은 한강 위로 고양이가 걸어 다닙니다）から生まれたミーム。꽁냥이はそのフレーズと、リミックスやダンスチャレンジの略称。", "今日ほんと寒い…カチカチに凍った漢江の上を猫が歩いています〜"),
+    "서브병": ("「当て馬沼」——ドラマの二番手（サブ男主など）に落ちてしまうこと。優しくて一途なのに、ほぼヒロインと結ばれない人。", "また当て馬沼にハマった。なんでいつも二番手ばっかり好きになるの。"),
 }
 
 # ---------------------------------------------------------------------------
@@ -30273,6 +30355,12 @@ DETAILS = {
                 "publisher": "뉴스토마토",
                 "date": "2020-09-09",
                 "url": "https://newstomato.com/ReadNews.aspx?no=995215"
+            },
+            {
+                "title": "당근마켓의 진화는 어디까지",
+                "publisher": "GQ 코리아",
+                "date": "2021-05-13",
+                "url": "https://www.gqkorea.co.kr/2021/05/13/%eb%8b%b9%ea%b7%bc%eb%a7%88%ec%bc%93%ec%9d%98-%ec%a7%84%ed%99%94%eb%8a%94-%ec%96%b4%eb%94%94%ea%b9%8c%ec%a7%80/"
             }
         ]
     },
@@ -34621,6 +34709,378 @@ DETAILS = {
             }
         ]
     },
+    "거제 야호": {
+        "nuance": {
+            "en": "Pure good vibes — it's silly on purpose. The fun is in yelling a place name plus \"yaho\" like a casual hello.",
+            "es": "Pura buena vibra, tonto a propósito. La gracia está en gritar el nombre de un lugar más \"yaho\" como un saludo casual.",
+            "zh": "純粹好心情，故意傻傻的。好玩的地方在於把地名加上「야호」當成隨口打招呼。",
+            "cn": "纯粹好心情，故意傻傻的。好玩的地方在于把地名加上“야호”当成随口打招呼。",
+            "ja": "ノリだけで成立するゆるいミーム。地名＋「ヤッホー」を軽いあいさつみたいに叫ぶのが面白さ。"
+        },
+        "usage": {
+            "en": "Swap in any place: \"부산 야호~!\" Works in captions, stories and group chats.",
+            "es": "Cambia el lugar: \"부산 야호~!\". Funciona en captions, historias y chats grupales.",
+            "zh": "地名可以隨便換：「부산 야호~!」。適合貼文、限動和群組聊天。",
+            "cn": "地名可以随便换：“부산 야호~!”。适合贴文、限动和群组聊天。",
+            "ja": "地名は自由に入れ替えOK：「부산 야호~!」。キャプションやストーリー、グルチャで使える。"
+        },
+        "culture": {
+            "en": "It comes from a 2026 YouTube clip where a Japanese member of the girl group RESCENE answered a teasing comment with \"Geoje! Yaho~\" — \"yaho\" being a light hello among young Japanese. The meme got so big that Geoje City made the group its PR ambassador.",
+            "es": "Viene de un clip de YouTube de 2026 en el que una integrante japonesa del grupo RESCENE respondió a una broma con \"¡Geoje! Yaho~\" — \"yaho\" es un saludo ligero entre jóvenes japoneses. El meme creció tanto que la ciudad de Geoje nombró al grupo embajador.",
+            "zh": "源自2026年的YouTube片段：女團RESCENE的日本成員被開玩笑時回了一句「巨濟！야호~」——「やっほー」是日本年輕人的輕鬆招呼。迷因紅到巨濟市請該團擔任宣傳大使。",
+            "cn": "源自2026年的YouTube片段：女团RESCENE的日本成员被开玩笑时回了一句“巨济！야호~”——“やっほー”是日本年轻人的轻松招呼。迷因红到巨济市请该团担任宣传大使。",
+            "ja": "2026年のYouTube動画で、ガールズグループRESCENEの日本人メンバーがツッコミに「コジェ！ヤッホー〜」と返したのが始まり。巨済市がグループを広報大使に任命するほど話題に。"
+        },
+        "register": "casual",
+        "similar": [
+            "야르",
+            "무야호"
+        ],
+        "tags": [
+            "internet",
+            "funny",
+            "kpop-fan"
+        ],
+        "sources": [
+            {
+                "title": "리센느 '거제 야호'가 던진 질문 \"지역은 어떻게 브랜드가 되는가?\" [금주의 이슈]",
+                "publisher": "매일신문",
+                "date": "2026-06-06",
+                "url": "https://www.imaeil.com/page/view/2026052818283879085"
+            },
+            {
+                "title": "\"거제 야호\" '밈' 인기에 아이돌도 지자체도 '싱글벙글'",
+                "publisher": "YTN",
+                "date": "2026-06-08",
+                "url": "https://www.ytn.co.kr/_ln/0115_202606080137024258"
+            }
+        ]
+    },
+    "네이비즘": {
+        "nuance": {
+            "en": "It's a proper name, but fans say it like a tool everyone owns — part of the ticketing ritual, along with refreshing and praying.",
+            "es": "Es un nombre propio, pero las fans lo dicen como una herramienta que todas tienen: parte del ritual del ticketing, junto con refrescar y rezar.",
+            "zh": "其實是網站名稱，但粉絲講起來像人人必備的工具——跟狂刷新、祈禱一樣是搶票儀式的一部分。",
+            "cn": "其实是网站名称，但粉丝讲起来像人人必备的工具——跟狂刷新、祈祷一样是抢票仪式的一部分。",
+            "ja": "サイト名だけど、ファンの間では誰もが使う必須ツール扱い。更新ボタン連打とお祈りと並ぶチケッティングの儀式。"
+        },
+        "usage": {
+            "en": "\"네이비즘 켜\" (turn on 네이비즘) is standard advice before any big ticket opening.",
+            "es": "\"네이비즘 켜\" (abre 네이비즘) es el consejo básico antes de cualquier venta grande.",
+            "zh": "「네이비즘 켜」（打開네이비즘）是大型開賣前的標準叮嚀。",
+            "cn": "“네이비즘 켜”（打开네이비즘）是大型开卖前的标准叮咛。",
+            "ja": "「네이비즘 켜」（네이비즘つけて）は大きな販売開始前の定番アドバイス。"
+        },
+        "culture": {
+            "en": "Korean concert tickets often sell out in seconds, so fans obsess over timing — the same culture that gave us 피케팅 and 취켓팅.",
+            "es": "Los boletos de conciertos en Corea suelen agotarse en segundos, así que las fans se obsesionan con el tiempo: la misma cultura de 피케팅 y 취켓팅.",
+            "zh": "韓國演唱會門票常常幾秒就賣光，所以粉絲對時間超講究——피케팅、취켓팅也是從這種文化來的。",
+            "cn": "韩国演唱会门票常常几秒就卖光，所以粉丝对时间超讲究——피케팅、취켓팅也是从这种文化来的。",
+            "ja": "韓国のコンサートチケットは数秒で完売することも多く、ファンは時間に命をかける。피케팅や취켓팅と同じ文化。"
+        },
+        "register": "casual",
+        "similar": [
+            "피케팅",
+            "취켓팅",
+            "이선좌"
+        ],
+        "tags": [
+            "kpop-fan",
+            "internet"
+        ],
+        "sources": [
+            {
+                "title": "네이비즘 켜고 취켓팅…아이돌 팬만 알던 '덕질 기술'이 예능으로 [가요 뷰]",
+                "publisher": "데일리안",
+                "date": "2026-08-10",
+                "url": "https://www.dailian.co.kr/news/view/1676178/"
+            }
+        ]
+    },
+    "댕댕이": {
+        "nuance": {
+            "en": "Affectionate and soft — it's now so common that brands and pet cafés use it too, not just internet kids.",
+            "es": "Cariñoso y suave; ya es tan común que lo usan marcas y cafés de mascotas, no solo gente de internet.",
+            "zh": "親暱又可愛，現在普遍到連品牌和寵物咖啡廳都在用，不只是網友。",
+            "cn": "亲暱又可爱，现在普遍到连品牌和宠物咖啡厅都在用，不只是网友。",
+            "ja": "愛情たっぷりのやわらかい言い方。今ではネット民だけでなく、ブランドやペットカフェも普通に使う。"
+        },
+        "usage": {
+            "en": "Use it for any dog you love: \"댕댕이 사진 좀 보내줘\" (send me doggo pics).",
+            "es": "Úsalo con cualquier perro que quieras: \"댕댕이 사진 좀 보내줘\" (mándame fotos del perrito).",
+            "zh": "對任何你喜歡的狗都能用：「댕댕이 사진 좀 보내줘」（傳狗勾照片給我）。",
+            "cn": "对任何你喜欢的狗都能用：“댕댕이 사진 좀 보내줘”（传狗勾照片给我）。",
+            "ja": "好きな犬なら何にでも：「댕댕이 사진 좀 보내줘」（わんこの写真送って）。"
+        },
+        "culture": {
+            "en": "야민정음 swaps Hangul letters that look alike (멍→댕, 명→띵). Cats got the same treatment: 고양이 is sometimes written 냥이.",
+            "es": "El 야민정음 cambia letras de hangul que se parecen (멍→댕, 명→띵). Los gatos también: a 고양이 a veces se le dice 냥이.",
+            "zh": "야민정음是把長得像的韓文字母互換（멍→댕、명→띵）。貓咪也有類似叫法：고양이常說成냥이。",
+            "cn": "야민정음是把长得像的韩文本母互换（멍→댕、명→띵）。猫咪也有类似叫法：고양이常说成냥이。",
+            "ja": "야민정음は形の似たハングルを入れ替える遊び（멍→댕、명→띵）。猫も고양이を냥이と呼んだりする。"
+        },
+        "register": "casual",
+        "similar": [
+            "야민정음"
+        ],
+        "tags": [
+            "internet",
+            "chat"
+        ],
+        "sources": [
+            {
+                "title": "Korea's New Slang Evolves Faster Than Generations Can Follow",
+                "publisher": "Seoul Economic Daily",
+                "date": "2026-10-07",
+                "url": "https://en.sedaily.com/society/2026/10/07/koreas-new-slang-evolves-faster-than-generations-can-follow"
+            }
+        ]
+    },
+    "육각형 아이돌": {
+        "nuance": {
+            "en": "High praise. Fans use it to brag that their bias has no weak spot.",
+            "es": "Un gran elogio. Las fans lo usan para presumir que su bias no tiene puntos débiles.",
+            "zh": "超高評價。粉絲用來炫耀自家本命沒有弱點。",
+            "cn": "超高评价。粉丝用来炫耀自家本命没有弱点。",
+            "ja": "最上級の褒め言葉。推しに弱点がないと自慢するときに使う。"
+        },
+        "usage": {
+            "en": "Also general: 육각형 인간 = a person who seems perfect at everything (looks, school, job, personality...).",
+            "es": "También en general: 육각형 인간 = una persona que parece perfecta en todo (físico, estudios, trabajo, personalidad...).",
+            "zh": "也可泛用：육각형 인간＝外貌、學歷、工作、個性樣樣完美的人。",
+            "cn": "也可泛用：육각형 인간＝外貌、学历、工作、个性样样完美的人。",
+            "ja": "一般にも：육각형 인간＝見た目・学歴・仕事・性格すべて完璧な人。"
+        },
+        "culture": {
+            "en": "The hexagon comes from game-style stat charts. 육각형 인간 was named a 2024 trend keyword in the book 트렌드 코리아 2024, and idols were often cited as the perfect example.",
+            "es": "El hexágono viene de las gráficas de stats de los videojuegos. 육각형 인간 fue una palabra clave de tendencias para 2024 en el libro 트렌드 코리아 2024, y los idols se citaban como el ejemplo perfecto.",
+            "zh": "六角形來自遊戲式的能力值圖。「육각형 인간」被《트렌드 코리아 2024》選為2024年趨勢關鍵詞，偶像常被拿來當最佳例子。",
+            "cn": "六角形来自游戏式的能力值图。“육각형 인간”被《트렌드 코리아 2024》选为2024年趋势关键词，偶像常被拿来当最佳例子。",
+            "ja": "六角形はゲームのステータス図から。「육각형 인간」は『트렌드 코리아 2024』で2024年のトレンドキーワードになり、アイドルはその代表例とされた。"
+        },
+        "register": "casual",
+        "similar": [
+            "비주얼",
+            "춤신춤왕"
+        ],
+        "tags": [
+            "kpop-fan",
+            "praise",
+            "stage"
+        ],
+        "sources": [
+            {
+                "title": "'K-POP아이돌이란 무엇일까③' 이니셜N [엔터XENTER]",
+                "publisher": "엑스포츠뉴스",
+                "date": "2023-01-21",
+                "url": "https://www.xportsnews.com/article/1679655"
+            },
+            {
+                "title": "육각형 인간",
+                "publisher": "얼루어 코리아",
+                "date": "2023-12-18",
+                "url": "https://www.allurekorea.com/2023/12/18/%EC%9C%A1%EA%B0%81%ED%98%95-%EC%9D%B8%EA%B0%84/"
+            }
+        ]
+    },
+    "결정사": {
+        "nuance": {
+            "en": "Neutral but practical — it signals someone is serious about getting married, not just dating.",
+            "es": "Neutral pero práctico: indica que alguien va en serio con casarse, no solo con salir.",
+            "zh": "中性但很實際——表示這個人是認真想結婚，不只是談戀愛。",
+            "cn": "中性但很实际——表示这个人是认真想结婚，不只是谈恋爱。",
+            "ja": "中立的だけど現実的なニュアンス。恋愛ではなく本気で結婚を考えているサイン。"
+        },
+        "usage": {
+            "en": "\"결정사 통해 만났어\" = we met through a matchmaking agency.",
+            "es": "\"결정사 통해 만났어\" = nos conocimos por una agencia matrimonial.",
+            "zh": "「결정사 통해 만났어」＝我們是透過婚介所認識的。",
+            "cn": "“결정사 통해 만났어”＝我们是通过婚介所认识的。",
+            "ja": "「결정사 통해 만났어」＝結婚相談所で出会った。"
+        },
+        "culture": {
+            "en": "Matchmaking agencies are a big business in Korea and often rank members by \"specs\" — a frequent topic in news and dating shows.",
+            "es": "Las agencias matrimoniales son un gran negocio en Corea y suelen clasificar a sus miembros por \"specs\", un tema frecuente en noticias y realities de citas.",
+            "zh": "婚介所在韓國是大產業，常依「條件（스펙）」替會員分級，也是新聞和戀愛綜藝常聊的話題。",
+            "cn": "婚介所在韩国是大产业，常依“条件（스펙）”替会员分级，也是新闻和恋爱综艺常聊的话题。",
+            "ja": "韓国では結婚相談所が大きなビジネスで、会員を「スペック」で格付けすることも多く、ニュースや恋愛番組でもよく話題になる。"
+        },
+        "register": "everyday",
+        "similar": [
+            "소개팅",
+            "스드메"
+        ],
+        "tags": [
+            "romance"
+        ],
+        "sources": [
+            {
+                "title": "[엘르보이스] 결정사에 가입하기로 했다",
+                "publisher": "엘르 코리아",
+                "date": "2025-03-24",
+                "url": "https://www.elle.co.kr/article/1879043"
+            }
+        ]
+    },
+    "CC": {
+        "nuance": {
+            "en": "Exciting at first, risky later: if you break up, you still see each other in every class.",
+            "es": "Emocionante al principio, arriesgado después: si terminan, se siguen viendo en cada clase.",
+            "zh": "剛開始很甜，之後有風險：分手了還是每堂課都會遇到。",
+            "cn": "刚开始很甜，之后有风险：分手了还是每堂课都会遇到。",
+            "ja": "最初はときめくけど、別れたら毎回授業で顔を合わせるリスクあり。"
+        },
+        "usage": {
+            "en": "Pronounced \"씨씨.\" \"CC 하지 마\" is classic (half-joking) senior advice.",
+            "es": "Se pronuncia \"씨씨\". \"CC 하지 마\" (no seas CC) es el consejo clásico (medio en broma) de los mayores.",
+            "zh": "念作「씨씨」。「CC 하지 마」（別談班對）是學長姐經典的半開玩笑忠告。",
+            "cn": "念作“씨씨”。“CC 하지 마”（别谈班对）是学长姐经典的半开玩笑忠告。",
+            "ja": "読みは「씨씨」。「CC 하지 마」（CCはやめとけ）は先輩の定番アドバイス（半分冗談）。"
+        },
+        "culture": {
+            "en": "A staple of Korean campus life and K-dramas. Similar patterns: 사내연애 (office romance).",
+            "es": "Un clásico de la vida universitaria coreana y los K-dramas. Patrón parecido: 사내연애 (romance en la oficina).",
+            "zh": "韓國大學生活和韓劇的經典元素。類似說法：사내연애（辦公室戀情）。",
+            "cn": "韩国大学生活和韩剧的经典元素。类似说法：사내연애（办公室恋情）。",
+            "ja": "韓国の大学生活や韓ドラの定番。似たパターン：사내연애（社内恋愛）。"
+        },
+        "register": "everyday",
+        "similar": [
+            "사내연애"
+        ],
+        "tags": [
+            "romance",
+            "chat"
+        ],
+        "sources": [
+            {
+                "title": "나만 몰랐던 대학교 캠퍼스 속 전설",
+                "publisher": "한경잡앤조이",
+                "date": "2023-02-10",
+                "url": "https://magazine.hankyung.com/job-joy/article/202302108426d"
+            }
+        ]
+    },
+    "고스팅": {
+        "nuance": {
+            "en": "Stings more than a clear rejection. Korean also has its own cousin: 잠수이별 (\"going underwater\" to end things).",
+            "es": "Duele más que un rechazo claro. El coreano tiene su propio primo: 잠수이별 (\"sumergirse\" para terminar).",
+            "zh": "比直接拒絕更傷。韓文也有自己的近親說法：잠수이별（「潛水」式分手）。",
+            "cn": "比直接拒绝更伤。韩文也有自己的近亲说法：잠수이별（“潜水”式分手）。",
+            "ja": "はっきり振られるよりこたえる。韓国語には잠수이별（「潜水」して別れる）という近い言葉もある。"
+        },
+        "usage": {
+            "en": "Usually passive: \"고스팅당했어\" (I got ghosted).",
+            "es": "Suele ir en pasiva: \"고스팅당했어\" (me hicieron ghosting).",
+            "zh": "多用被動：「고스팅당했어」（我被搞消失了）。",
+            "cn": "多用被动：“고스팅당했어”（我被搞消失了）。",
+            "ja": "受け身でよく使う：「고스팅당했어」（ゴースティングされた）。"
+        },
+        "register": "everyday",
+        "similar": [
+            "잠수이별",
+            "읽씹",
+            "안읽씹"
+        ],
+        "tags": [
+            "romance",
+            "internet"
+        ],
+        "sources": [
+            {
+                "title": "연애가 복잡해지니 말도 늘었다…요즘 데이팅 신조어 어디까지 아세요",
+                "publisher": "웨딩TV",
+                "date": "2026-08-12",
+                "url": "https://www.wedd.tv/news/articleView.html?idxno=13392"
+            }
+        ]
+    },
+    "꽁냥이": {
+        "nuance": {
+            "en": "Comes back every winter. Quoting it in a news-anchor voice is half the joke.",
+            "es": "Vuelve cada invierno. Citarlo con voz de presentador de noticias es la mitad del chiste.",
+            "zh": "每年冬天都會回來。用新聞主播腔念出來才是笑點。",
+            "cn": "每年冬天都会回来。用新闻主播腔念出来才是笑点。",
+            "ja": "毎年冬になると復活する。ニュースキャスター風に読むのがお約束。"
+        },
+        "usage": {
+            "en": "Drop the full line on cold days, or just say \"꽁냥이 날씨\" (cat-on-the-river weather).",
+            "es": "Suelta la frase completa en días fríos, o di \"꽁냥이 날씨\" (clima de gato en el río).",
+            "zh": "天冷時直接念整句，或說「꽁냥이 날씨」（貓走漢江的天氣）。",
+            "cn": "天冷时直接念整句，或说“꽁냥이 날씨”（猫走汉江的天气）。",
+            "ja": "寒い日にフルで言うか、「꽁냥이 날씨」（猫が漢江を歩く天気）とだけ言う。"
+        },
+        "culture": {
+            "en": "The line was from a December 2021 cold-wave report. In 2024 it resurfaced as an edited remix and became a dance challenge joined by many celebrities — the reporter himself took it with good humor.",
+            "es": "La frase salió de un reporte sobre la ola de frío de diciembre de 2021. En 2024 volvió como remix y se convirtió en un challenge de baile al que se sumaron muchas celebridades; el propio reportero lo tomó con humor.",
+            "zh": "這句話出自2021年12月的寒流報導。2024年被剪成remix重新爆紅，變成許多藝人參與的舞蹈挑戰——記者本人也笑著接受。",
+            "cn": "这句话出自2021年12月的寒流报导。2024年被剪成remix重新爆红，变成许多艺人参与的舞蹈挑战——记者本人也笑着接受。",
+            "ja": "2021年12月の寒波報道での一言。2024年にリミックス動画で再浮上し、多くの芸能人が参加するダンスチャレンジに。記者本人も笑って受け止めた。"
+        },
+        "register": "casual",
+        "similar": [
+            "밈각",
+            "챌린지"
+        ],
+        "tags": [
+            "internet",
+            "funny"
+        ],
+        "sources": [
+            {
+                "title": "'꽁냥이' 챌린지 열풍에 기자가 춤을 춥니다",
+                "publisher": "한국기자협회",
+                "date": "2024-04-26",
+                "url": "https://journalist.or.kr/m/m_article.html?no=55727"
+            }
+        ]
+    },
+    "서브병": {
+        "nuance": {
+            "en": "Joked about like an incurable illness — \"걸리면 약도 없다\" (no cure once you catch it).",
+            "es": "Se bromea como si fuera una enfermedad incurable: \"걸리면 약도 없다\" (si te da, no hay cura).",
+            "zh": "常被開玩笑說是不治之症——「걸리면 약도 없다」（得了就沒藥醫）。",
+            "cn": "常被开玩笑说是不治之症——“걸리면 약도 없다”（得了就没药医）。",
+            "ja": "不治の病扱いで冗談にされる——「걸리면 약도 없다」（かかったら薬もない）。"
+        },
+        "usage": {
+            "en": "\"서브병 유발자\" = an actor/character who gives everyone second lead syndrome.",
+            "es": "\"서브병 유발자\" = el actor/personaje que provoca síndrome del segundo galán en todos.",
+            "zh": "「서브병 유발자」＝讓大家都得男二病的演員或角色。",
+            "cn": "“서브병 유발자”＝让大家都得男二病的演员或角色。",
+            "ja": "「서브병 유발자」＝みんなを当て馬沼に落とす俳優・キャラ。"
+        },
+        "culture": {
+            "en": "K-dramas often give the second lead a heartbreaking one-sided love — international fans know this as \"second lead syndrome,\" and the Korean term is the same idea.",
+            "es": "Los K-dramas suelen darle al segundo galán un amor no correspondido desgarrador; los fans internacionales lo conocen como \"second lead syndrome\", y el término coreano es la misma idea.",
+            "zh": "韓劇常讓男二經歷心碎的單戀——海外粉絲叫它「second lead syndrome」，韓文說法就是同一回事。",
+            "cn": "韩剧常让男二经历心碎的单恋——海外粉丝叫它“second lead syndrome”，韩文说法就是同一回事。",
+            "ja": "韓ドラでは二番手が切ない片思いをする展開が定番。海外ファンの「second lead syndrome」と同じ意味。"
+        },
+        "register": "casual",
+        "similar": [
+            "심쿵",
+            "인생캐릭터"
+        ],
+        "tags": [
+            "drama",
+            "romance"
+        ],
+        "sources": [
+            {
+                "title": "빠지면 답도 없는 서브 남주의 매력",
+                "publisher": "GQ 코리아",
+                "date": "2021-02-10",
+                "url": "https://www.gqkorea.co.kr/2021/02/10/%EC%A3%BC%EC%9D%B8%EA%B3%B5%EC%9D%84-%EB%84%98%EC%96%B4%EC%84%9C%EB%8A%94-%EC%84%9C%EB%B8%8C-%EB%82%A8%EC%A3%BC%EC%9D%98-%EB%A7%A4%EB%A0%A5/"
+            },
+            {
+                "title": "[더보기] 김현진·이종원·김재영에 빠졌어! 약도 답도 없는 신흥 서브병 유발자들",
+                "publisher": "일간스포츠",
+                "date": "2022-11-07",
+                "url": "https://isplus.com/article/view/isp202211070023"
+            }
+        ]
+    },
 }
 
 
@@ -34901,80 +35361,12 @@ QUIZ_UI = {
 # order; the home page "trending" strip shows the first three. Every entry must
 # be a `kr` that exists in CATEGORIES. update_main_pages.py injects these into
 # the pages, so edit them here only. The weekly update swaps these out.
-EDITOR_PICKS = ['환승이별', '롬곡', '철벽', '가요대전', '대상']
+EDITOR_PICKS = ['꽁냥이', '서브병', '거제 야호', '가요대전', '육각형 아이돌']
 
 # Home page "today's card" — rotates daily through this pool (by date).
-TODAYS_CARD_POOL = ['맥싱', '짬바', '혼영', '멍청비용', '월급루팡', '퇴준생', '숏툰']
+TODAYS_CARD_POOL = ['댕댕이', '네이비즘', '고스팅', 'CC', '결정사', '당근하다', '환승이별']
 
 QUIZ = [
-    {
-        "type": "meaning",
-        "answer": "정뚝떨",
-        "options": [
-            "정뚝떨",
-            "권태기",
-            "밀당",
-            "썸"
-        ]
-    },
-    {
-        "type": "meaning",
-        "answer": "이선좌",
-        "options": [
-            "이선좌",
-            "포도알",
-            "피케팅",
-            "취켓팅"
-        ]
-    },
-    {
-        "type": "situation",
-        "answer": "무공해",
-        "options": [
-            "무공해",
-            "팩폭",
-            "답정너",
-            "할많하않"
-        ],
-        "situation": {
-            "en": "Your friend had a terrible day and just wants to vent. You promise to take her side on everything, no advice. You tell her you're in ___ mode.",
-            "es": "Tu amiga tuvo un día horrible y solo quiere desahogarse. Le prometes darle la razón en todo, sin consejos. Le dices que estás en modo ___.",
-            "zh": "朋友今天過得超慘，只想吐苦水。你保證什麼都挺她、不給建議，跟她說你現在是___模式。",
-            "cn": "朋友今天过得超惨，只想吐苦水。你保证什么都挺她、不给建议，跟她说你现在是___模式。",
-            "ja": "友達が最悪な一日で、とにかく愚痴を聞いてほしい。アドバイスなしで全部味方になると約束して、「今日は___モードだよ」と言う。"
-        },
-        "note": {
-            "en": "무공해 = 무조건 공감해드림 (\"I'll agree with you no matter what\"), a pun on 무공해 \"pollution-free.\"",
-            "es": "무공해 = 무조건 공감해드림 (\"te doy la razón pase lo que pase\"), juego de palabras con 무공해 \"sin contaminación\".",
-            "zh": "무공해＝무조건 공감해드림（無條件挺你），和「無公害」諧音。",
-            "cn": "무공해＝무조건 공감해드림（无条件挺你），和“无公害”谐音。",
-            "ja": "무공해＝무조건 공감해드림（無条件で共感してあげる）。「無公害」とかけたダジャレ。"
-        }
-    },
-    {
-        "type": "situation",
-        "answer": "슬세권",
-        "options": [
-            "슬세권",
-            "스세권",
-            "자취",
-            "혼족"
-        ],
-        "situation": {
-            "en": "Your apartment has a convenience store, a laundromat and a clinic right outside, so you run every errand in slippers and pajamas. Your neighborhood is a:",
-            "es": "Tu departamento tiene una tienda, una lavandería y una clínica justo al lado, así que haces todos tus recados en chanclas y pijama. Tu barrio es un:",
-            "zh": "你家樓下就有便利商店、自助洗衣店和診所，所以你穿拖鞋、睡衣就能辦完所有事。你住的地方是：",
-            "cn": "你家楼下就有便利商店、自助洗衣店和诊所，所以你穿拖鞋、睡衣就能办完所有事。你住的地方是：",
-            "ja": "家のすぐそばにコンビニ、コインランドリー、クリニックがあって、スリッパとパジャマのまま用事が全部済む。そんな生活圏は："
-        },
-        "note": {
-            "en": "슬세권 = 슬리퍼 (slippers) + 역세권 (near a station). 스세권 means near a Starbucks.",
-            "es": "슬세권 = 슬리퍼 (chanclas) + 역세권 (cerca de una estación). 스세권 significa cerca de un Starbucks.",
-            "zh": "슬세권＝슬리퍼（拖鞋）＋역세권（車站生活圈）。스세권則是星巴克附近。",
-            "cn": "슬세권＝슬리퍼（拖鞋）＋역세권（车站生活圈）。스세권则是星巴克附近。",
-            "ja": "슬세권＝슬리퍼（スリッパ）＋역세권（駅近）。스세권はスタバの近くという意味。"
-        }
-    },
     {
         "type": "meaning",
         "answer": "웃수저",
@@ -35109,6 +35501,74 @@ QUIZ = [
             "zh": "멍청비용＝因為自己粗心白花的錢。탕진잼是故意花錢的樂趣，텅장是花完後空空的帳戶。",
             "cn": "멍청비용＝因为自己粗心白花的钱。탕진잼是故意花钱的乐趣，텅장是花完后空空的帐户。",
             "ja": "멍청비용＝自分のうっかりで失ったお金。탕진잼はわざとお金を使う楽しさ、텅장はその後の空っぽの口座。"
+        }
+    },
+    {
+        "type": "meaning",
+        "answer": "서브병",
+        "options": [
+            "서브병",
+            "심쿵",
+            "철벽",
+            "금사빠"
+        ]
+    },
+    {
+        "type": "meaning",
+        "answer": "댕댕이",
+        "options": [
+            "댕댕이",
+            "야민정음",
+            "롬곡",
+            "현타"
+        ]
+    },
+    {
+        "type": "situation",
+        "answer": "네이비즘",
+        "options": [
+            "네이비즘",
+            "피케팅",
+            "취켓팅",
+            "이선좌"
+        ],
+        "situation": {
+            "en": "Concert tickets open at 8 p.m. sharp. Next to the booking page, you open a site that shows the ticketing server's exact time down to the second. That site is:",
+            "es": "Los boletos del concierto salen a las 8 p.m. en punto. Junto a la página de reserva abres un sitio que muestra la hora exacta del servidor, al segundo. Ese sitio es:",
+            "zh": "演唱會門票晚上8點整開賣。你在訂票頁旁邊打開一個網站，能精準顯示售票伺服器的時間到秒。這個網站是：",
+            "cn": "演唱会门票晚上8点整开卖。你在订票页旁边打开一个网站，能精准显示售票服务器的时间到秒。这个网站是：",
+            "ja": "コンサートのチケットは夜8時ちょうどに販売開始。予約ページの横に、チケットサイトのサーバー時刻を秒単位で表示するサイトを開く。そのサイトは："
+        },
+        "note": {
+            "en": "네이비즘 is the server-clock site fans use for ticketing. 피케팅 is the bloody ticket war itself, 취켓팅 is grabbing cancelled seats, and 이선좌 is the \"seat already taken\" pop-up.",
+            "es": "네이비즘 es el sitio con la hora del servidor que usan las fans. 피케팅 es la guerra sangrienta por boletos, 취켓팅 es atrapar asientos cancelados e 이선좌 es el aviso de \"asiento ya ocupado\".",
+            "zh": "네이비즘是粉絲搶票用的伺服器時間網站。피케팅是血腥搶票戰本身，취켓팅是撿別人取消的位子，이선좌是「已被選走的座位」提示。",
+            "cn": "네이비즘是粉丝抢票用的服务器时间网站。피케팅是血腥抢票战本身，취켓팅是捡别人取消的位子，이선좌是“已被选走的座位”提示。",
+            "ja": "네이비즘はファンがチケッティングで使うサーバー時計サイト。피케팅は血みどろのチケット争奪戦、취켓팅はキャンセル席狙い、이선좌は「すでに選択された席です」の表示。"
+        }
+    },
+    {
+        "type": "situation",
+        "answer": "결정사",
+        "options": [
+            "결정사",
+            "소개팅",
+            "셀소",
+            "연프"
+        ],
+        "situation": {
+            "en": "Your cousin is tired of casual dating and wants to get married. She pays a company that matches her with candidates based on job, education and age. She signed up with a:",
+            "es": "Tu prima está cansada de las citas casuales y quiere casarse. Le paga a una empresa que le presenta candidatos según trabajo, estudios y edad. Se inscribió en un:",
+            "zh": "表姊厭倦了隨便約會，想結婚了。她付錢給一家公司，依職業、學歷和年齡幫她配對對象。她加入的是：",
+            "cn": "表姊厌倦了随便约会，想结婚了。她付钱给一家公司，依职业、学历和年龄帮她配对对象。她加入的是：",
+            "ja": "いとこは気軽な恋愛に疲れて、結婚したいと思っている。職業・学歴・年齢をもとに相手を紹介してくれる会社にお金を払って登録した。それは："
+        },
+        "note": {
+            "en": "결정사 = 결혼정보회사, a paid matchmaking agency. 소개팅 is a blind date set up by friends, 셀소 is posting a self-introduction to find a date, and 연프 is a dating reality show.",
+            "es": "결정사 = 결혼정보회사, una agencia matrimonial de pago. 소개팅 es una cita a ciegas que arreglan amigos, 셀소 es publicar tu autopresentación para buscar pareja y 연프 es un reality de citas.",
+            "zh": "결정사＝결혼정보회사，付費婚介所。소개팅是朋友介紹的相親約會，셀소是自己發自我介紹文找對象，연프是戀愛實境節目。",
+            "cn": "결정사＝결혼정보회사，付费婚介所。소개팅是朋友介绍的相亲约会，셀소是自己发自我介绍文找对象，연프是恋爱实境节目。",
+            "ja": "결정사＝결혼정보회사（有料の結婚相談所）。소개팅は友達が設定するブラインドデート、셀소は自己紹介を投稿して相手を探すこと、연프は恋愛リアリティ番組。"
         }
     }
 ]
