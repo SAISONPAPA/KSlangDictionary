@@ -2780,6 +2780,12 @@ BROADCAST = [
      "또 서브병 걸렸어. 왜 맨날 서브만 좋냐고.", "I've got second lead syndrome again. Why do I always like the second lead?",
      "Otra vez tengo síndrome del segundo galán. ¿Por qué siempre me gusta el segundo?",
      "K-drama fandom, reviews, entertainment news", "Verified (web-checked)"),
+    ("왜 때문에", "wae-ttae-mun-e", "Why because?",
+     "A deliberately clumsy way of asking \"why?\" — literally \"because of why\". Used to sound cute or playfully baffled.",
+     "Una forma a propósito torpe de preguntar \"¿por qué?\" — literalmente \"¿por causa de por qué?\". Se usa para sonar tierno o confundido en broma.",
+     "월요일인데 왜 때문에 벌써 피곤하죠?", "It's only Monday — why because am I already tired?",
+     "Apenas es lunes, ¿por qué por qué ya estoy cansada?",
+     "Variety show captions, chats, comments", "Verified (web-checked)"),
 ]
 
 MEME = [
@@ -4505,6 +4511,54 @@ MEME = [
      "오늘 진짜 춥다… 꽁꽁 얼어붙은 한강 위로 고양이가 걸어 다닙니다~", "It's freezing today… a cat is walking on the frozen-solid Han River~",
      "Hoy hace un frío… un gato camina sobre el río Han congelado~",
      "Winter small talk, short-form videos, challenges", "Verified (web-checked)"),
+    ("오구오구", "o-gu-o-gu", "Aww, so cute",
+     "A cooing exclamation for something adorable — like saying \"aww\" while patting a baby or puppy.",
+     "Exclamación tierna ante algo adorable, como decir \"awww\" mientras acaricias a un bebé o a un cachorro.",
+     "오구오구 우리 강아지 밥 다 먹었어요?", "Aww, did my little puppy finish all his food?",
+     "Awww, ¿mi perrito se comió toda su comida?",
+     "Comments on cute photos, talking to pets and babies, fan comments", "Verified (web-checked)"),
+    ("난리자베스", "nan-ri-ja-be-seu", "Total chaos (royal edition)",
+     "A joke word for a hectic, messy or absurd situation — 난리 (\"chaos, uproar\") mashed with \"Elizabeth\".",
+     "Palabra en broma para una situación caótica, desordenada o absurda: 난리 (\"caos, alboroto\") mezclado con \"Elizabeth\".",
+     "오늘 회사 완전 난리자베스였어. 점심도 못 먹었어.", "Work was total 난리자베스 today. I didn't even get lunch.",
+     "Hoy el trabajo fue un 난리자베스 total. Ni almorcé.",
+     "Chats, social media captions, comments", "Verified (web-checked)"),
+    ("막나귀", "mak-na-gwi", "Too lazy now that it's time to go",
+     "Short for 막상 나가려니 귀찮다 — \"now that I actually have to go out, I can't be bothered.\" That sudden drop in motivation right before plans.",
+     "Abreviatura de 막상 나가려니 귀찮다: \"ahora que de verdad tengo que salir, me da pereza\". Ese bajón de ganas justo antes de un plan.",
+     "약속 한 시간 남았는데 막나귀 왔다…", "One hour before plans and the 막나귀 just hit…",
+     "Falta una hora para el plan y me dio el 막나귀…",
+     "Chats with friends, social media", "Verified (web-checked)"),
+    ("밍글링", "ming-geul-ling", "Mingling",
+     "From English \"mingle\": chatting easily with lots of people at a gathering, like a year-end party — even just warming up to the people next to you.",
+     "Del inglés \"mingle\": charlar con soltura con mucha gente en una reunión, como una fiesta de fin de año, aunque sea solo con quienes tienes al lado.",
+     "오늘 송년회는 밍글링 타임도 있대.", "Tonight's year-end party apparently has a mingling session.",
+     "Dicen que la fiesta de fin de año de hoy tiene un rato de 밍글링.",
+     "Year-end parties, networking events, meetups", "Verified (web-checked)"),
+    ("붕세권", "bung-se-gwon", "Fish-bread zone",
+     "A neighborhood where a 붕어빵 (fish-shaped red-bean pastry) street stall is within walking distance — 붕어빵 + 역세권 (\"near a subway station\").",
+     "Un barrio con un puesto callejero de 붕어빵 (pastelito con forma de pez relleno de frijol rojo) a poca distancia: 붕어빵 + 역세권 (\"cerca del metro\").",
+     "우리 동네 붕세권이라 겨울이 행복해.", "My neighborhood is a fish-bread zone, so winter is great.",
+     "Mi barrio tiene 붕세권, así que el invierno es feliz.",
+     "Winter social media posts, neighborhood talk", "Verified (web-checked)"),
+    ("시성비", "si-seong-bi", "Time-for-value",
+     "Value for your time — like 가성비 (bang for your buck), but judging things by how much satisfaction or convenience you get for the time spent.",
+     "Rendimiento del tiempo: como 가성비 (relación calidad-precio), pero valorando cuánta satisfacción o comodidad obtienes por el tiempo invertido.",
+     "두 시간짜리 영화 대신 요약 영상 봤어. 시성비 최고.", "I watched a recap instead of the two-hour movie. Peak time-for-value.",
+     "Vi un resumen en vez de la película de dos horas. Máximo 시성비.",
+     "Shopping, content, lifestyle talk", "Verified (web-checked)"),
+    ("안 봐도 비디오", "an-bwa-do-bi-di-o", "I can already picture it",
+     "\"No need to watch, it's (already) a video\" — you can predict exactly how something will go. Like \"I can see it already.\"",
+     "\"No hace falta verlo, ya es un video\": puedes predecir exactamente cómo va a salir algo. Como \"ya me lo imagino\".",
+     "걔가 또 늦잠 잤다고? 안 봐도 비디오다.", "He overslept again? I can already picture it.",
+     "¿Se volvió a quedar dormido? Ya me lo imagino.",
+     "Chats, teasing friends, comments", "Verified (web-checked)"),
+    ("퍼네이션", "peo-ne-i-syeon", "Fun + donation",
+     "Fun + donation: giving to charity through hobbies or everyday activities you already enjoy, like charity walks or bazaars.",
+     "Fun + donation: donar a través de pasatiempos o actividades cotidianas que ya disfrutas, como caminatas solidarias o bazares benéficos.",
+     "이번 주말 걷기 퍼네이션 같이 할래?", "Want to join a charity-walk 퍼네이션 this weekend?",
+     "¿Te unes a una caminata de 퍼네이션 este fin de semana?",
+     "Charity events, brand campaigns, social media", "Verified (web-checked)"),
 ]
 
 DATING = [
@@ -5180,6 +5234,12 @@ DATING = [
      "세 번 만났는데 갑자기 고스팅당했어.", "We went out three times and then I suddenly got ghosted.",
      "Salimos tres veces y de repente me hizo ghosting.",
      "Dating apps, relationship talk, news", "Verified (web-checked)"),
+    ("공개연애", "gong-gae-yeon-ae", "Going public with a relationship",
+     "Dating openly — a couple (especially celebrities) confirms the relationship instead of hiding or denying it. The opposite of 비밀연애 (secret dating).",
+     "Salir abiertamente: una pareja (sobre todo famosos) confirma la relación en vez de ocultarla o negarla. Lo contrario de 비밀연애 (relación secreta).",
+     "우리 이제 공개연애 하자. 숨기는 거 너무 피곤해.", "Let's just go public now. Hiding it is exhausting.",
+     "Hagámoslo público ya. Esconderlo cansa demasiado.",
+     "Entertainment news, dating talk, fan reactions to dating news", "Verified (web-checked)"),
 ]
 
 CATEGORIES = [
@@ -5203,6 +5263,7 @@ CATEGORIES = [
 # Format: ("YYYY-MM-DD", ["단어1", "단어2", ...])
 # ---------------------------------------------------------------------------
 NEW_WORDS_LOG = [
+    ("2026-12-21", ["공개연애", "오구오구", "왜 때문에", "난리자베스", "막나귀", "밍글링", "붕세권", "시성비", "안 봐도 비디오", "퍼네이션"]),
     ("2026-12-14", ["거제 야호", "네이비즘", "댕댕이", "육각형 아이돌", "결정사", "CC", "고스팅", "꽁냥이", "서브병"]),
     ("2026-12-07", ["환승이별", "철벽", "월급루팡", "퇴준생", "롬곡", "짬바", "혼영", "멍청비용", "맥싱", "숏툰"]),
     ("2026-11-30", ["웃수저", "밥수저", "뽀시래기", "독파민", "오독완", "벽돌책", "맵찔이", "맵부심", "샬랑", "논샬랑"]),
@@ -6106,6 +6167,16 @@ ZH_TW_TRANSLATIONS = {
     "고스팅": ("不解釋就斷聯消失——就是英文的「ghosting」，現在已是韓國常見的戀愛用語。", "見了三次面，結果突然被搞消失了。"),
     "꽁냥이": ("源自新聞播報的一句話：「有隻貓走在凍得硬邦邦的漢江上」（꽁꽁 얼어붙은 한강 위로 고양이가 걸어 다닙니다）。꽁냥이是這句話及其衍生remix、舞蹈挑戰的簡稱。", "今天真的好冷……有隻貓走在凍得硬邦邦的漢江上～"),
     "서브병": ("「男二病」——愛上劇中的男二（或女二），那個又溫柔又專一、卻幾乎從來追不到女主角的人。", "又得男二病了，為什麼我老是喜歡男二啦。"),
+    "공개연애": ("公開戀愛——情侶（尤其是藝人）大方承認交往，不再隱瞞或否認。相反是비밀연애（祕密戀愛）。", "我們乾脆公開戀愛吧，一直藏著好累。"),
+    "오구오구": ("看到可愛東西時發出的寵溺感嘆，像摸摸小寶寶或小狗時說的「哎唷～」。", "哎唷～我們家狗狗飯都吃完了嗎？"),
+    "왜 때문에": ("故意說得彆扭的「為什麼？」——字面是「因為為什麼」。用來裝可愛或假裝一頭霧水。", "才星期一，為什麼因為我已經累了？"),
+    "난리자베스": ("形容兵荒馬亂、一團糟或很荒謬的狀況的搞笑詞——난리（大亂、騷動）加上「伊莉莎白」。", "今天公司完全난리자베스，連午餐都沒吃。"),
+    "막나귀": ("막상 나가려니 귀찮다的縮寫——「真的要出門了反而好懶」。約好的事快到時突然沒動力的感覺。", "離約定還有一小時，막나귀來了……"),
+    "밍글링": ("來自英文「mingle」：在聚會（例如尾牙、年末聚餐）上輕鬆地跟很多人聊天，就算只是跟旁邊的人變熟也算。", "聽說今天的年末聚會還有밍글링時間。"),
+    "붕세권": ("走路就能買到붕어빵（鯛魚燒）路邊攤的區域——붕어빵＋역세권（捷運站附近）。", "我家這區是붕세권，冬天超幸福。"),
+    "시성비": ("時間性價比——跟가성비（CP值）一樣，但看的是花掉的時間換到多少滿足感或便利。", "我沒看兩小時的電影，看了懶人包。시성비最高。"),
+    "안 봐도 비디오": ("「不用看也是錄影帶」——事情會怎麼發展完全猜得到，就像「想都不用想」。", "他又睡過頭了？안 봐도 비디오。"),
+    "퍼네이션": ("Fun＋Donation：透過本來就喜歡的興趣或日常活動來做公益，例如公益健走、義賣市集。", "這週末要一起參加健走퍼네이션嗎？"),
 }
 
 # ---------------------------------------------------------------------------
@@ -6979,6 +7050,16 @@ ZH_CN_TRANSLATIONS = {
     "고스팅": ("不解释就断联消失——就是英文的“ghosting”，现在已是韩国常见的恋爱用语。", "见了三次面，结果突然被搞消失了。"),
     "꽁냥이": ("源自新闻播报的一句话：“有只猫走在冻得硬邦邦的汉江上”（꽁꽁 얼어붙은 한강 위로 고양이가 걸어 다닙니다）。꽁냥이是这句话及其衍生remix、舞蹈挑战的简称。", "今天真的好冷……有只猫走在冻得硬邦邦的汉江上～"),
     "서브병": ("“男二病”——爱上剧中的男二（或女二），那个又温柔又专一、却几乎从来追不到女主角的人。", "又得男二病了，为什么我老是喜欢男二啦。"),
+    "공개연애": ("公开恋爱——情侣（尤其是艺人）大方承认交往，不再隐瞒或否认。相反是비밀연애（秘密恋爱）。", "我们干脆公开恋爱吧，一直藏着好累。"),
+    "오구오구": ("看到可爱东西时发出的宠溺感叹，像摸摸小宝宝或小狗时说的“哎唷～”。", "哎唷～我们家狗狗饭都吃完了吗？"),
+    "왜 때문에": ("故意说得别扭的“为什么？”——字面是“因为为什么”。用来装可爱或假装一头雾水。", "才星期一，为什么因为我已经累了？"),
+    "난리자베스": ("形容兵荒马乱、一团糟或很荒谬的状况的搞笑词——난리（大乱、骚动）加上“伊莉莎白”。", "今天公司完全난리자베스，连午餐都没吃。"),
+    "막나귀": ("막상 나가려니 귀찮다的缩写——“真的要出门了反而好懒”。约好的事快到时突然没动力的感觉。", "离约定还有一小时，막나귀来了……"),
+    "밍글링": ("来自英文“mingle”：在聚会（例如尾牙、年末聚餐）上轻松地跟很多人聊天，就算只是跟旁边的人变熟也算。", "听说今天的年末聚会还有밍글링时间。"),
+    "붕세권": ("走路就能买到붕어빵（鲷鱼烧）路边摊的区域——붕어빵＋역세권（捷运站附近）。", "我家这区是붕세권，冬天超幸福。"),
+    "시성비": ("时间性价比——跟가성비（CP值）一样，但看的是花掉的时间换到多少满足感或便利。", "我没看两小时的电影，看了懒人包。시성비最高。"),
+    "안 봐도 비디오": ("“不用看也是录制带”——事情会怎么发展完全猜得到，就像“想都不用想”。", "他又睡过头了？안 봐도 비디오。"),
+    "퍼네이션": ("Fun＋Donation：通过本来就喜欢的兴趣或日常活动来做公益，例如公益健走、义卖市集。", "这周末要一起参加健走퍼네이션吗？"),
 }
 
 # ---------------------------------------------------------------------------
@@ -7866,6 +7947,16 @@ JA_TRANSLATIONS = {
     "고스팅": ("何の説明もなく連絡を絶って消えること。英語の「ゴースティング」で、今では韓国でも普通の恋愛用語。", "3回会ったのに、急にゴースティングされた。"),
     "꽁냥이": ("ニュースの一言「カチカチに凍った漢江の上を猫が歩いています」（꽁꽁 얼어붙은 한강 위로 고양이가 걸어 다닙니다）から生まれたミーム。꽁냥이はそのフレーズと、リミックスやダンスチャレンジの略称。", "今日ほんと寒い…カチカチに凍った漢江の上を猫が歩いています〜"),
     "서브병": ("「当て馬沼」——ドラマの二番手（サブ男主など）に落ちてしまうこと。優しくて一途なのに、ほぼヒロインと結ばれない人。", "また当て馬沼にハマった。なんでいつも二番手ばっかり好きになるの。"),
+    "공개연애": ("公開恋愛。カップル（特に芸能人）が交際を隠したり否定したりせず、堂々と認めること。反対は비밀연애（秘密の恋愛）。", "もう公開恋愛しよう。隠すの疲れちゃった。"),
+    "오구오구": ("かわいいものを見たときの甘やかし系の感嘆。赤ちゃんや子犬をなでながら言う「よしよし～」みたいな感じ。", "よしよし～うちのわんこ、ごはん全部食べたの？"),
+    "왜 때문에": ("わざとぎこちなく言う「なんで？」。直訳すると「なぜのせいで」。かわいく、またはふざけて困惑してみせるときに使う。", "まだ月曜なのに、なぜのせいでもう疲れてるの？"),
+    "난리자베스": ("てんやわんや・めちゃくちゃ・ありえない状況を表すネタ語。난리（大騒ぎ）と「エリザベス」を合体させたもの。", "今日の会社、完全に난리자베스だった。お昼も食べられなかった。"),
+    "막나귀": ("막상 나가려니 귀찮다の略。「いざ出かけようとすると面倒くさい」。予定の直前に急にやる気が消えるあの感じ。", "約束まであと1時間なのに막나귀きた…"),
+    "밍글링": ("英語の「mingle」から。忘年会などの集まりで、いろんな人と気軽におしゃべりすること。隣の人と打ち解けるだけでもOK。", "今日の忘年会、밍글링タイムもあるんだって。"),
+    "붕세권": ("歩いて行ける距離に붕어빵（たい焼き）の屋台がある地域。붕어빵＋역세권（駅近）。", "うちの近所は붕세권だから冬が幸せ。"),
+    "시성비": ("タイパ（タイムパフォーマンス）。가성비（コスパ）の時間版で、かけた時間に対してどれだけ満足や便利さを得られるかで判断すること。", "2時間の映画の代わりに要約動画を見た。タイパ最強。"),
+    "안 봐도 비디오": ("「見なくてもビデオ」＝見なくても展開が丸わかり。「目に浮かぶ」「想像つく」に近い。", "また寝坊したって？안 봐도 비디오だね。"),
+    "퍼네이션": ("Fun＋Donation。チャリティーウォークやバザーなど、もともと楽しんでいる趣味や日常の活動を通じて寄付すること。", "今週末、ウォーキングの퍼네이션一緒に参加しない？"),
 }
 
 # ---------------------------------------------------------------------------
@@ -35081,6 +35172,348 @@ DETAILS = {
             }
         ]
     },
+    "공개연애": {
+        "nuance": {
+            "en": "Neutral, but in K-pop it carries weight — for idols, going public used to be rare and risky, so fans read it as a bold choice.",
+            "es": "Neutral, pero en el K-pop tiene peso: para los idols hacerlo público era raro y arriesgado, así que los fans lo ven como una decisión valiente.",
+            "zh": "中性詞，但在K-pop圈很有分量——偶像公開戀愛過去很少見也有風險，所以粉絲會覺得這是很大膽的決定。",
+            "cn": "中性词，但在K-pop圈很有分量——偶像公开恋爱过去很少见也有风险，所以粉丝会觉得这是很大胆的决定。",
+            "ja": "中立的な言葉だけど、K-POPでは重みがある。アイドルの交際公表は昔は珍しくリスクも大きかったので、ファンは思い切った選択として受け止める。"
+        },
+        "usage": {
+            "en": "\"공개연애 중\" (\"dating publicly\"), \"공개연애 선언\" (\"announcing the relationship\"). Ordinary couples use it too, e.g. posting couple photos.",
+            "es": "\"공개연애 중\" (\"en una relación pública\"), \"공개연애 선언\" (\"anunciar la relación\"). Las parejas normales también lo usan, por ejemplo al subir fotos juntos.",
+            "zh": "「공개연애 중」（公開交往中）、「공개연애 선언」（宣布戀情）。一般情侶也會用，例如開始放合照。",
+            "cn": "“공개연애 중”（公开交往中）、“공개연애 선언”（宣布恋情）。一般情侣也会用，例如开始放合照。",
+            "ja": "「공개연애 중」（公開交際中）、「공개연애 선언」（交際宣言）。一般のカップルも、ツーショットを載せ始めたときなどに使う。"
+        },
+        "culture": {
+            "en": "Korean entertainment news has noted a 'public dating boom', with more celebrity couples confirming rumors instead of denying them.",
+            "es": "La prensa de espectáculos coreana ha hablado de un 'boom de relaciones públicas': cada vez más parejas famosas confirman los rumores en vez de negarlos.",
+            "zh": "韓國娛樂新聞曾報導「公開戀愛熱潮」——越來越多藝人情侶面對緋聞選擇承認而不是否認。",
+            "cn": "韩国娱乐新闻曾报导“公开恋爱热潮”——越来越多艺人情侣面对绯闻选择承认而不是否认。",
+            "ja": "韓国の芸能ニュースでは「公開恋愛ブーム」と報じられ、熱愛説を否定せず認めるスターカップルが増えている。"
+        },
+        "register": "everyday",
+        "similar": [
+            "열애설",
+            "럽스타그램"
+        ],
+        "tags": [
+            "romance",
+            "industry"
+        ],
+        "sources": [
+            {
+                "title": "숨길필요 있어? 연예계 '공개연애' 붐 [Oh!쎈 이슈]",
+                "publisher": "OSEN",
+                "date": "2023-07-02",
+                "url": "https://www.osen.co.kr/article/G1112135121"
+            }
+        ]
+    },
+    "오구오구": {
+        "nuance": {
+            "en": "Warm and doting. Fans also throw it at idols doing something cute, half teasing.",
+            "es": "Cálido y consentidor. Los fans también se lo dicen a los idols cuando hacen algo tierno, medio en broma.",
+            "zh": "溫暖又寵溺。粉絲看到偶像做可愛的事也會半開玩笑地說。",
+            "cn": "温暖又宠溺。粉丝看到偶像做可爱的事也会半开玩笑地说。",
+            "ja": "あたたかくて甘やかすニュアンス。推しがかわいいことをしたときに、ファンが半分からかって言うことも。"
+        },
+        "usage": {
+            "en": "Often doubled or stretched: \"오구오구~\", \"오구오구 그랬어요?\" (\"aww, is that so?\").",
+            "es": "Se suele alargar: \"오구오구~\", \"오구오구 그랬어요?\" (\"awww, ¿ah sí?\").",
+            "zh": "常拉長來說：「오구오구~」、「오구오구 그랬어요?」（哎唷～是這樣啊？）。",
+            "cn": "常拉长来说：“오구오구~”、“오구오구 그랬어요?”（哎唷～是这样啊？）。",
+            "ja": "伸ばして言うことが多い：「오구오구~」「오구오구 그랬어요?」（よしよし、そうだったの？）。"
+        },
+        "culture": {
+            "en": "It was an old cooing sound spelled many ways; it became the standard spelling after an actor used it in a widely shared 2013 congratulatory post.",
+            "es": "Era un sonido tierno que se escribía de muchas formas; se fijó esta escritura después de que un actor la usara en un mensaje de felicitación muy compartido en 2013.",
+            "zh": "原本是寫法很多種的擬聲詞，2013年一位演員在祝賀貼文中這樣寫而廣為流傳，後來就成了固定寫法。",
+            "cn": "原本是写法很多种的拟声词，2013年一位演员在祝贺贴文中这样写而广为流传，后来就成了固定写法。",
+            "ja": "もともと表記がばらばらな擬声語だったが、2013年にある俳優がお祝いの投稿で使って広まり、この表記が定着した。"
+        },
+        "register": "casual",
+        "similar": [
+            "졸귀",
+            "심쿵"
+        ],
+        "tags": [
+            "reaction",
+            "praise"
+        ],
+        "sources": [
+            {
+                "title": "일상서 자주 쓰는 연예인들이 만든 신조어 7",
+                "publisher": "인사이트",
+                "date": "2018-09-01",
+                "url": "https://www.insight.co.kr/news/173116"
+            }
+        ]
+    },
+    "왜 때문에": {
+        "nuance": {
+            "en": "Playful, never rude. The grammar mistake is the joke.",
+            "es": "Juguetón, nunca grosero. El error gramatical es la gracia.",
+            "zh": "俏皮，不會失禮。文法錯誤本身就是笑點。",
+            "cn": "俏皮，不会失礼。文法错误本身就是笑点。",
+            "ja": "おちゃめで失礼にはならない。文法の間違いそのものがネタ。"
+        },
+        "usage": {
+            "en": "Swap it in for 왜: \"왜 때문에 나만 몰라?\" (\"why because am I the only one who doesn't know?\").",
+            "es": "Se usa en lugar de 왜: \"왜 때문에 나만 몰라?\" (\"¿por qué por qué soy la única que no sabe?\").",
+            "zh": "直接取代「왜」：「왜 때문에 나만 몰라?」（為什麼因為只有我不知道？）。",
+            "cn": "直接取代“왜”：“왜 때문에 나만 몰라?”（为什么因为只有我不知道？）。",
+            "ja": "「왜」の代わりに：「왜 때문에 나만 몰라?」（なぜのせいで私だけ知らないの？）。"
+        },
+        "culture": {
+            "en": "It spread from a child on the family variety show 아빠! 어디가? who mixed up his words while asking why someone was crying.",
+            "es": "Se popularizó por un niño del programa familiar 아빠! 어디가? que se enredó al preguntar por qué alguien lloraba.",
+            "zh": "來自親子綜藝《爸爸！我們去哪裡？》裡一個小朋友，他想問別人為什麼哭時講錯了話。",
+            "cn": "来自亲子综艺《爸爸！我们去哪里？》里一个小朋友，他想问别人为什么哭时讲错了话。",
+            "ja": "親子バラエティ『パパ！どこ行くの？』で、誰かが泣いている理由を聞こうとした子どもが言い間違えたのが広まった。"
+        },
+        "register": "casual",
+        "similar": [],
+        "tags": [
+            "variety",
+            "funny"
+        ],
+        "sources": [
+            {
+                "title": "일상서 자주 쓰는 연예인들이 만든 신조어 7",
+                "publisher": "인사이트",
+                "date": "2018-09-01",
+                "url": "https://www.insight.co.kr/news/173116"
+            }
+        ]
+    },
+    "난리자베스": {
+        "nuance": {
+            "en": "Lighthearted — it turns stress into a joke. The random royal name is the punchline.",
+            "es": "Desenfadado: convierte el estrés en chiste. El nombre real al azar es el remate.",
+            "zh": "輕鬆幽默，把壓力變成笑話。莫名其妙的女王名字就是笑點。",
+            "cn": "轻松幽默，把压力变成笑话。莫名其妙的女王名字就是笑点。",
+            "ja": "軽いノリでストレスを笑いに変える言葉。脈絡のない女王の名前がオチ。"
+        },
+        "usage": {
+            "en": "Mostly \"완전 난리자베스\" (\"total chaos\") or \"난리자베스 났다\".",
+            "es": "Sobre todo \"완전 난리자베스\" (\"caos total\") o \"난리자베스 났다\".",
+            "zh": "常說「완전 난리자베스」（完全大亂）或「난리자베스 났다」。",
+            "cn": "常说“완전 난리자베스”（完全大乱）或“난리자베스 났다”。",
+            "ja": "「완전 난리자베스」（もう大混乱）や「난리자베스 났다」の形でよく使う。"
+        },
+        "register": "casual",
+        "similar": [
+            "대환장파티",
+            "멘붕"
+        ],
+        "tags": [
+            "funny",
+            "reaction"
+        ],
+        "sources": [
+            {
+                "title": "[요즘말 사전] 정신없는 날엔 \"난리자베스\"",
+                "publisher": "브라보 마이 라이프",
+                "date": "2026-07-06",
+                "url": "https://bravo.etoday.co.kr/view/atc_view/19509"
+            }
+        ]
+    },
+    "막나귀": {
+        "nuance": {
+            "en": "Self-deprecating and relatable, not a real excuse to cancel — you usually still go.",
+            "es": "Autocrítico y muy identificable; no es una excusa real para cancelar, normalmente igual vas.",
+            "zh": "自嘲又很有共鳴，不是真的要放鳥——通常最後還是會出門。",
+            "cn": "自嘲又很有共鸣，不是真的要放鸟——通常最后还是会出门。",
+            "ja": "自虐っぽくて共感される言葉。ドタキャンの言い訳ではなく、たいていは結局ちゃんと行く。"
+        },
+        "usage": {
+            "en": "\"막나귀 왔다\" (\"the laziness hit\"), \"완전 막나귀\". It sounds like 당나귀 (donkey), which makes it stick.",
+            "es": "\"막나귀 왔다\" (\"me llegó la flojera\"), \"완전 막나귀\". Suena como 당나귀 (burro), por eso se queda en la cabeza.",
+            "zh": "「막나귀 왔다」（懶病來了）、「완전 막나귀」。聽起來像당나귀（驢子），所以很好記。",
+            "cn": "“막나귀 왔다”（懒病来了）、“완전 막나귀”。听起来像당나귀（驴子），所以很好记。",
+            "ja": "「막나귀 왔다」（めんどくさいが来た）、「완전 막나귀」。당나귀（ロバ）っぽい響きで覚えやすい。"
+        },
+        "register": "casual",
+        "similar": [],
+        "tags": [
+            "chat",
+            "annoyed"
+        ],
+        "sources": [
+            {
+                "title": "[요즘말 사전] 혹시 나도 '막나귀'?",
+                "publisher": "브라보 마이 라이프",
+                "date": "2026-08-03",
+                "url": "https://bravo.etoday.co.kr/view/atc_view/19663"
+            }
+        ]
+    },
+    "밍글링": {
+        "nuance": {
+            "en": "Positive and a bit trendy — sounds more relaxed than formal networking.",
+            "es": "Positivo y algo de moda; suena más relajado que el networking formal.",
+            "zh": "正面、有點潮的說法，聽起來比正式的社交活動輕鬆。",
+            "cn": "正面、有点潮的说法，听起来比正式的社交活动轻松。",
+            "ja": "ポジティブで少しおしゃれな響き。かしこまったネットワーキングより気軽な感じ。"
+        },
+        "usage": {
+            "en": "\"밍글링하다\" (\"to mingle\"), \"밍글링 파티\". The National Institute of Korean Language suggests 어울림 as a native alternative.",
+            "es": "\"밍글링하다\" (\"socializar\"), \"밍글링 파티\". El Instituto Nacional de la Lengua Coreana sugiere 어울림 como alternativa nativa.",
+            "zh": "「밍글링하다」（交流）、「밍글링 파티」。國立國語院建議用固有詞어울림代替。",
+            "cn": "“밍글링하다”（交流）、“밍글링 파티”。国立国语院建议用固有词어울림代替。",
+            "ja": "「밍글링하다」（交流する）、「밍글링 파티」。国立国語院は固有語の어울림への言い換えを提案している。"
+        },
+        "register": "everyday",
+        "similar": [
+            "인싸",
+            "핵인싸"
+        ],
+        "tags": [
+            "worklife"
+        ],
+        "sources": [
+            {
+                "title": "[요즘말 사전] 송년회 필수템, '밍글링'",
+                "publisher": "브라보 마이 라이프",
+                "date": "2026-12-14",
+                "url": "https://bravo.etoday.co.kr/view/atc_view/20602"
+            }
+        ]
+    },
+    "붕세권": {
+        "nuance": {
+            "en": "Cozy and a little proud — stalls have become harder to find, so having one nearby is a small luxury.",
+            "es": "Acogedor y con algo de orgullo: los puestos son cada vez más difíciles de encontrar, así que tener uno cerca es un pequeño lujo.",
+            "zh": "溫暖又有點驕傲——路邊攤越來越難找，附近有一攤就是小確幸。",
+            "cn": "温暖又有点骄傲——路边摊越来越难找，附近有一摊就是小确幸。",
+            "ja": "ほっこりして少し自慢げ。屋台が見つけにくくなった今、近所にあるのはささやかな贅沢。"
+        },
+        "usage": {
+            "en": "\"여기 붕세권이야?\" (\"is there a fish-bread stall around here?\"). Follows the -세권 pattern like 슬세권.",
+            "es": "\"여기 붕세권이야?\" (\"¿hay un puesto de 붕어빵 por aquí?\"). Sigue el patrón -세권 como 슬세권.",
+            "zh": "「여기 붕세권이야?」（這附近有鯛魚燒攤嗎？）。跟슬세권一樣是「-세권」句型。",
+            "cn": "“여기 붕세권이야?”（这附近有鲷鱼烧摊吗？）。跟슬세권一样是“-세권”句型。",
+            "ja": "「여기 붕세권이야?」（この辺たい焼きの屋台ある？）。슬세권と同じ「-세권」パターン。"
+        },
+        "culture": {
+            "en": "붕어빵 is Korea's classic winter street snack. Rising ingredient costs and stricter street-vendor rules have made stalls rarer.",
+            "es": "El 붕어빵 es el clásico snack callejero del invierno coreano. El alza de ingredientes y normas más estrictas para vendedores ambulantes han hecho los puestos más escasos.",
+            "zh": "붕어빵是韓國冬天的經典路邊小吃。食材漲價加上攤販規定變嚴，攤位越來越少。",
+            "cn": "붕어빵是韩国冬天的经典路边小吃。食材涨价加上摊贩规定变严，摊位越来越少。",
+            "ja": "붕어빵は韓国の冬の定番屋台おやつ。材料費の高騰や露店規制の強化で屋台が減っている。"
+        },
+        "register": "casual",
+        "similar": [
+            "슬세권"
+        ],
+        "tags": [
+            "food"
+        ],
+        "sources": [
+            {
+                "title": "[요즘말 사전] 겨울이면 부러워지는 '붕세권'",
+                "publisher": "브라보 마이 라이프",
+                "date": "2026-11-30",
+                "url": "https://bravo.etoday.co.kr/view/atc_view/20367"
+            }
+        ]
+    },
+    "시성비": {
+        "nuance": {
+            "en": "Practical and modern; sometimes used with a wink at people who speed-watch everything.",
+            "es": "Práctico y moderno; a veces se usa con ironía hacia quien lo ve todo en velocidad rápida.",
+            "zh": "實際又很現代，有時也拿來調侃什麼都開倍速看的人。",
+            "cn": "实际又很现代，有时也拿来调侃什么都开倍速看的人。",
+            "ja": "実用的で今っぽい言葉。何でも倍速で見る人へのちょっとしたツッコミにも使われる。"
+        },
+        "usage": {
+            "en": "\"시성비 좋다/나쁘다\" (\"good/bad time-for-value\"), \"시성비 따지다\" (\"to weigh time-for-value\").",
+            "es": "\"시성비 좋다/나쁘다\" (\"buen/mal 시성비\"), \"시성비 따지다\" (\"calcular el 시성비\").",
+            "zh": "「시성비 좋다/나쁘다」（時間CP值高／低）、「시성비 따지다」（計較時間CP值）。",
+            "cn": "“시성비 좋다/나쁘다”（时间CP值高／低）、“시성비 따지다”（计较时间CP值）。",
+            "ja": "「시성비 좋다/나쁘다」（タイパがいい／悪い）、「시성비 따지다」（タイパを気にする）。"
+        },
+        "register": "everyday",
+        "similar": [
+            "갓성비",
+            "가심비"
+        ],
+        "tags": [
+            "worklife",
+            "internet"
+        ],
+        "sources": [
+            {
+                "title": "2026년 한국인의 모습 담아낸 유행어 세 가지 : '시성비' '휴먼 인 더 루프' '제로클릭'",
+                "publisher": "허프포스트코리아",
+                "date": "2026-11-29",
+                "url": "https://www.huffingtonpost.kr/article/262394"
+            }
+        ]
+    },
+    "안 봐도 비디오": {
+        "nuance": {
+            "en": "Teasing and knowing — usually about a friend's predictable habits.",
+            "es": "Burlón y de complicidad; suele referirse a costumbres predecibles de un amigo.",
+            "zh": "帶點調侃、心照不宣，通常是說朋友可預料的習慣。",
+            "cn": "带点调侃、心照不宣，通常是说朋友可预料的习惯。",
+            "ja": "からかい半分で「わかってるよ」という感じ。友達のお決まりのパターンに使うことが多い。"
+        },
+        "usage": {
+            "en": "Said as a reply: \"안 봐도 비디오야\". It comes from the videotape era, so it has a slightly retro feel.",
+            "es": "Se dice como respuesta: \"안 봐도 비디오야\". Viene de la época de las cintas de video, así que suena algo retro.",
+            "zh": "多用來回話：「안 봐도 비디오야」。來自錄影帶時代，所以有點復古感。",
+            "cn": "多用来回话：“안 봐도 비디오야”。来自录制带时代，所以有点复古感。",
+            "ja": "返事として「안 봐도 비디오야」と言う。ビデオテープ時代の言葉なので少しレトロな響き。"
+        },
+        "register": "casual",
+        "similar": [],
+        "tags": [
+            "funny",
+            "chat"
+        ],
+        "sources": [
+            {
+                "title": "야르 뜻 유래 살펴보니… 이런 의미였습니다",
+                "publisher": "위키트리",
+                "date": "2026-09-30",
+                "url": "https://www.wikitree.co.kr/articles/1162963"
+            }
+        ]
+    },
+    "퍼네이션": {
+        "nuance": {
+            "en": "Positive — it's about making giving feel fun and easy to join, not about the size of the donation.",
+            "es": "Positivo: se trata de que donar sea divertido y fácil, no del tamaño de la donación.",
+            "zh": "正面的詞——重點是讓捐款變得好玩、容易參與，而不是捐多少。",
+            "cn": "正面的词——重点是让捐款变得好玩、容易参与，而不是捐多少。",
+            "ja": "ポジティブな言葉。寄付の額より、楽しく気軽に参加できることがポイント。"
+        },
+        "usage": {
+            "en": "\"퍼네이션 챌린지\", \"걷기 퍼네이션\" (charity walk). Often seen in campaign names.",
+            "es": "\"퍼네이션 챌린지\", \"걷기 퍼네이션\" (caminata solidaria). Aparece mucho en nombres de campañas.",
+            "zh": "「퍼네이션 챌린지」、「걷기 퍼네이션」（公益健走）。常出現在活動名稱裡。",
+            "cn": "“퍼네이션 챌린지”、“걷기 퍼네이션”（公益健走）。常出现在活动名称里。",
+            "ja": "「퍼네이션 챌린지」「걷기 퍼네이션」（チャリティーウォーク）。キャンペーン名でよく見かける。"
+        },
+        "register": "everyday",
+        "similar": [],
+        "tags": [
+            "internet"
+        ],
+        "sources": [
+            {
+                "title": "[요즘말 사전] 즐겼을 뿐인데 뿌듯하다! '퍼네이션'",
+                "publisher": "브라보 마이 라이프",
+                "date": "2026-12-07",
+                "url": "https://bravo.etoday.co.kr/view/atc_view/20599"
+            }
+        ]
+    },
 }
 
 
@@ -35361,80 +35794,12 @@ QUIZ_UI = {
 # order; the home page "trending" strip shows the first three. Every entry must
 # be a `kr` that exists in CATEGORIES. update_main_pages.py injects these into
 # the pages, so edit them here only. The weekly update swaps these out.
-EDITOR_PICKS = ['꽁냥이', '서브병', '거제 야호', '가요대전', '육각형 아이돌']
+EDITOR_PICKS = ['난리자베스', '공개연애', '붕세권', '시즌그리팅', '가요대전']
 
 # Home page "today's card" — rotates daily through this pool (by date).
-TODAYS_CARD_POOL = ['댕댕이', '네이비즘', '고스팅', 'CC', '결정사', '당근하다', '환승이별']
+TODAYS_CARD_POOL = ['오구오구', '밍글링', '막나귀', '시성비', '왜 때문에', '안 봐도 비디오', '퍼네이션']
 
 QUIZ = [
-    {
-        "type": "meaning",
-        "answer": "웃수저",
-        "options": [
-            "웃수저",
-            "밥수저",
-            "예능감",
-            "금사빠"
-        ]
-    },
-    {
-        "type": "meaning",
-        "answer": "뽀시래기",
-        "options": [
-            "뽀시래기",
-            "졸귀",
-            "세젤예",
-            "내돈내산"
-        ]
-    },
-    {
-        "type": "situation",
-        "answer": "맵찔이",
-        "options": [
-            "맵찔이",
-            "맵부심",
-            "먹짱",
-            "위쑤시개"
-        ],
-        "situation": {
-            "en": "At a tteokbokki place, your friend orders the mildest level and still needs a glass of milk after one bite. You laugh and call her a:",
-            "es": "En un local de tteokbokki, tu amiga pide el nivel más suave y aun así necesita un vaso de leche tras el primer bocado. Te ríes y le dices que es una:",
-            "zh": "在辣炒年糕店，朋友點了最不辣的等級，吃一口還是要灌牛奶。你笑著說她是：",
-            "cn": "在辣炒年糕店，朋友点了最不辣的等级，吃一口还是要灌牛奶。你笑着说她是：",
-            "ja": "トッポッキ屋で、友達は一番辛くないレベルを頼んだのに、一口で牛乳が必要に。あなたは笑ってこう呼ぶ："
-        },
-        "note": {
-            "en": "맵찔이 = someone who can't handle spice. 맵부심 is the opposite: pride in eating very spicy food.",
-            "es": "맵찔이 = alguien que no aguanta el picante. 맵부심 es lo contrario: el orgullo de comer muy picante.",
-            "zh": "맵찔이＝不太能吃辣的人。맵부심正好相反，是對很能吃辣的自豪。",
-            "cn": "맵찔이＝不太能吃辣的人。맵부심正好相反，是对很能吃辣的自豪。",
-            "ja": "맵찔이＝辛いものが苦手な人。맵부심はその反対で、激辛を食べられる自慢。"
-        }
-    },
-    {
-        "type": "situation",
-        "answer": "오독완",
-        "options": [
-            "오독완",
-            "오운완",
-            "텍스트힙",
-            "내돈내산"
-        ],
-        "situation": {
-            "en": "You read your 20 pages for the day, snap a photo of the open book and post it with a hashtag meaning \"today's reading, done.\" The hashtag is:",
-            "es": "Leíste tus 20 páginas del día, le tomas foto al libro abierto y la publicas con un hashtag que significa \"lectura de hoy, lista\". El hashtag es:",
-            "zh": "你讀完今天的20頁，拍下翻開的書，配上意思是「今日閱讀完成」的 hashtag 發文。這個 hashtag 是：",
-            "cn": "你读完今天的20页，拍下翻开的书，配上意思是“今日阅读完成”的 hashtag 发文。这个 hashtag 是：",
-            "ja": "今日の20ページを読み終えて、開いた本を撮って「今日の読書完了」という意味のハッシュタグで投稿。そのハッシュタグは："
-        },
-        "note": {
-            "en": "오독완 = 오늘의 독서 완료. It copies 오운완 (today's workout, done).",
-            "es": "오독완 = 오늘의 독서 완료. Imita a 오운완 (entrenamiento de hoy, listo).",
-            "zh": "오독완＝오늘의 독서 완료（今日閱讀完成），模仿오운완（今日運動完成）。",
-            "cn": "오독완＝오늘의 독서 완료（今日阅读完成），模仿오운완（今日运动完成）。",
-            "ja": "오독완＝오늘의 독서 완료（今日の読書完了）。오운완（今日の運動完了）をまねた形。"
-        }
-    },
     {
         "type": "meaning",
         "answer": "롬곡",
@@ -35569,6 +35934,74 @@ QUIZ = [
             "zh": "결정사＝결혼정보회사，付費婚介所。소개팅是朋友介紹的相親約會，셀소是自己發自我介紹文找對象，연프是戀愛實境節目。",
             "cn": "결정사＝결혼정보회사，付费婚介所。소개팅是朋友介绍的相亲约会，셀소是自己发自我介绍文找对象，연프是恋爱实境节目。",
             "ja": "결정사＝결혼정보회사（有料の結婚相談所）。소개팅は友達が設定するブラインドデート、셀소は自己紹介を投稿して相手を探すこと、연프は恋愛リアリティ番組。"
+        }
+    },
+    {
+        "type": "meaning",
+        "answer": "오구오구",
+        "options": [
+            "오구오구",
+            "졸귀",
+            "심쿵",
+            "현타"
+        ]
+    },
+    {
+        "type": "meaning",
+        "answer": "난리자베스",
+        "options": [
+            "난리자베스",
+            "멘붕",
+            "갓생",
+            "혼밥"
+        ]
+    },
+    {
+        "type": "situation",
+        "answer": "밍글링",
+        "options": [
+            "밍글링",
+            "인싸",
+            "무물보",
+            "혼밥"
+        ],
+        "situation": {
+            "en": "At the company year-end party, the host says: \"Okay, grab a drink and go chat with people from other teams!\" This time is called:",
+            "es": "En la fiesta de fin de año de la empresa, el presentador dice: \"¡Tomen algo y vayan a charlar con gente de otros equipos!\". Este momento se llama:",
+            "zh": "公司年末聚會上，主持人說：「拿杯飲料，去跟其他部門的人聊聊吧！」這段時間叫做：",
+            "cn": "公司年末聚会上，主持人说：“拿杯饮料，去跟其他部门的人聊聊吧！”这段时间叫做：",
+            "ja": "会社の忘年会で司会が「飲み物を持って、他のチームの人と話してきてください！」と言った。この時間のことを："
+        },
+        "note": {
+            "en": "밍글링 (from English \"mingle\") = chatting easily with lots of people at a gathering.",
+            "es": "밍글링 (del inglés \"mingle\") = charlar con soltura con mucha gente en una reunión.",
+            "zh": "밍글링（來自英文 mingle）＝在聚會上輕鬆地跟很多人聊天。",
+            "cn": "밍글링（来自英文 mingle）＝在聚会上轻松地跟很多人聊天。",
+            "ja": "밍글링（英語の mingle から）＝集まりでいろんな人と気軽に話すこと。"
+        }
+    },
+    {
+        "type": "situation",
+        "answer": "막나귀",
+        "options": [
+            "막나귀",
+            "아보하",
+            "갓생",
+            "스불재"
+        ],
+        "situation": {
+            "en": "You were excited about dinner plans all week, but an hour before leaving you're still on the couch thinking \"ugh, going out is such a hassle now.\" You text your friend that you've got the:",
+            "es": "Toda la semana estabas emocionada por la cena, pero una hora antes sigues en el sofá pensando \"uf, ahora me da pereza salir\". Le escribes a tu amiga que te dio el:",
+            "zh": "你整個禮拜都很期待晚餐約會，結果出門前一小時還癱在沙發上想：「唉，真的要出門好懶喔。」你傳訊息跟朋友說你：",
+            "cn": "你整个礼拜都很期待晚餐约会，结果出门前一小时还瘫在沙发上想：“唉，真的要出门好懒喔。”你传消息跟朋友说你：",
+            "ja": "一週間ずっと楽しみにしていた夕食の約束。でも出発1時間前、まだソファで「うわ、いざ出かけるとなると面倒…」。友達に送るメッセージは："
+        },
+        "note": {
+            "en": "막나귀 = 막상 나가려니 귀찮다, \"now that I actually have to go out, I can't be bothered.\"",
+            "es": "막나귀 = 막상 나가려니 귀찮다, \"ahora que de verdad tengo que salir, me da pereza\".",
+            "zh": "막나귀＝막상 나가려니 귀찮다，「真的要出門了反而好懶」。",
+            "cn": "막나귀＝막상 나가려니 귀찮다，“真的要出门了反而好懒”。",
+            "ja": "막나귀＝막상 나가려니 귀찮다、「いざ出かけようとすると面倒くさい」。"
         }
     }
 ]
