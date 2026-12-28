@@ -1937,6 +1937,12 @@ FANDOM = [
      "티켓팅 5분 전, 네이비즘 켜놨어?", "Five minutes to ticketing — got 네이비즘 open?",
      "Faltan cinco minutos para el ticketing, ¿ya abriste 네이비즘?",
      "Concert ticketing, fan chats", "Verified (web-checked)"),
+    ("어차피 오늘 울려고 했음", "eochapi-ullyeogo-haesseum", "I was gonna cry today anyway",
+     "\"I was planning to cry today anyway\" — a comment that admits a video or post moved you to tears while pretending it didn't, because the crying was already scheduled.",
+     "\"Igual hoy pensaba llorar\": un comentario que admite que un video o post te hizo llorar fingiendo que no, porque el llanto ya estaba planeado.",
+     "데뷔 때 영상이랑 지금 무대 비교한 거 봤는데… 어차피 오늘 울려고 했음.", "I saw the debut-vs-now stage comparison… I was gonna cry today anyway.",
+     "Vi la comparación de su debut con el escenario de ahora… igual hoy pensaba llorar.",
+     "Comments on emotional reels, fan edits, pet videos", "Verified (web-checked)"),
 ]
 
 BROADCAST = [
@@ -4559,6 +4565,54 @@ MEME = [
      "이번 주말 걷기 퍼네이션 같이 할래?", "Want to join a charity-walk 퍼네이션 this weekend?",
      "¿Te unes a una caminata de 퍼네이션 este fin de semana?",
      "Charity events, brand campaigns, social media", "Verified (web-checked)"),
+    ("줴줴이야", "jwejwe-iya", "GG, it's over",
+     "A stretched-out, playful way of saying \"GG\" (good game): \"it's over, I lost.\" Started in gaming, now used for anything that isn't going your way — a test, being late, a plan falling apart.",
+     "Una forma alargada y juguetona de decir \"GG\" (good game): \"se acabó, perdí\". Nació en los videojuegos y ahora se usa para cualquier cosa que no sale bien: un examen, llegar tarde, un plan que se cae.",
+     "버스 방금 떠났어… 지각 줴줴이야~", "The bus just left… I'm gonna be late, GG~",
+     "El bus se acaba de ir… voy a llegar tarde, GG~",
+     "Chat, comments, gaming streams", "Verified (web-checked)"),
+    ("L을 가져가", "l-eul-gajyeoga", "Take the L",
+     "Korean version of \"take the L\": accept the loss, you lost this one. Usually said teasingly, often with an L-shaped hand on the forehead.",
+     "Versión coreana de \"take the L\": acepta la derrota, esta la perdiste. Suele decirse en broma, a menudo con la mano en forma de L en la frente.",
+     "가위바위보 졌지? L을 가져가~", "You lost rock-paper-scissors, right? Take the L~",
+     "Perdiste en piedra, papel o tijera, ¿no? Acepta la L~",
+     "Games, friendly bets, short-form videos", "Verified (web-checked)"),
+    ("운동 많이 된다", "undong-mani-doenda", "Great workout",
+     "\"This is a great workout\" — said jokingly about a situation that is exhausting or painful, as if the suffering were good exercise.",
+     "\"Esto es buen ejercicio\": se dice en broma sobre una situación agotadora o dolorosa, como si el sufrimiento fuera un buen entrenamiento.",
+     "이삿짐 혼자 다 옮겼어. 운동 많이 된다…", "I carried all the moving boxes by myself. Great workout…",
+     "Cargué todas las cajas de la mudanza yo solo. Buen ejercicio…",
+     "Comments, chat, short-form videos", "Verified (web-checked)"),
+    ("합격 주파수", "hapgyeok-jupasu", "Good-luck frequency",
+     "A joke \"wish frequency\": people comment \"sending the pass-the-exam frequency\" (or any wish — \"the ○○-comes-true frequency\") as if good luck could be broadcast like a radio signal.",
+     "Una \"frecuencia de deseos\" en broma: se comenta \"te mando la frecuencia de aprobar el examen\" (o cualquier deseo: \"la frecuencia de que se cumpla ○○\"), como si la suerte se transmitiera por radio.",
+     "내일 시험이라고? 합격 주파수 보낸다 📡", "Your exam's tomorrow? Sending you the passing frequency 📡",
+     "¿Tu examen es mañana? Te mando la frecuencia de aprobar 📡",
+     "Instagram comments, group chats", "Verified (web-checked)"),
+    ("먹었음 청년", "meogeosseum-cheongnyeon", "\"Just ate\" youth",
+     "A joke label that twists the statistics term \"쉬었음 청년\" (young people who answer that they're \"just resting\" — not working or job-hunting). \"I'm a just-ate youth\" = all I did today was eat.",
+     "Etiqueta en broma que deforma el término estadístico \"쉬었음 청년\" (jóvenes que responden que solo están \"descansando\", sin trabajar ni buscar empleo). \"Soy un joven que solo comió\" = hoy solo comí.",
+     "주말 내내 뭐 했냐고? 그냥 먹었음 청년이야.", "What did I do all weekend? I'm just a \"just ate\" youth.",
+     "¿Qué hice todo el fin de semana? Soy un joven que solo comió.",
+     "Social media captions, chat", "Verified (web-checked)"),
+    ("전업자녀", "jeoneop-janyeo", "Full-time child",
+     "A \"full-time child\": an adult child who isn't employed, lives with their parents and takes care of the housework — like a stay-at-home job, but for your own family.",
+     "Un \"hijo a tiempo completo\": un hijo adulto sin empleo que vive con sus padres y se encarga de las tareas de la casa, como un trabajo en casa pero para tu propia familia.",
+     "요즘 뭐 하냐고? 전업자녀로 일하는 중. 설거지 담당이야.", "What am I up to? Working as a full-time child. I'm on dish duty.",
+     "¿Qué hago ahora? Trabajo como hijo a tiempo completo. Me toca lavar los platos.",
+     "Social media, news about youth employment", "Verified (web-checked)"),
+    ("회사에 와졌어", "hoesa-e-wajyeosseo", "I've somehow arrived at work",
+     "Literally \"I've been arrived at work\" — an oddly passive way of saying you ended up somewhere. Now used for anything that just happens to you: \"the package has been arrived,\" \"I've been arrived at the concert.\"",
+     "Literalmente \"he sido llegado al trabajo\": una forma rara y pasiva de decir que terminaste en algún lugar. Ahora se usa para cualquier cosa que simplemente te pasa: \"el paquete fue llegado\", \"fui llegado al concierto\".",
+     "알람 다섯 번 끄고 정신 차려 보니 회사에 와졌어.", "Snoozed five alarms, and next thing I know I've been arrived at work.",
+     "Apagué cinco alarmas y, cuando me di cuenta, ya había sido llegada al trabajo.",
+     "X (Twitter), group chats, captions", "Verified (web-checked)"),
+    ("좋음좋음좋음", "joeum-joeum-joeum", "Good good good",
+     "\"Good good good\" — saying a word three times to mean you're really happy or approving, copying an alien character's speech style from the 2026 film Project Hail Mary. Often posted with a thumbs-down 👎 (the character's mistaken thumbs-up).",
+     "\"Bien bien bien\": repetir una palabra tres veces para expresar que estás muy contento o de acuerdo, imitando el habla de un personaje alienígena de la película Project Hail Mary (2026). Suele ir con un 👎 (el \"pulgar arriba\" equivocado del personaje).",
+     "치킨 시킬까? — 좋음좋음좋음 👎", "Should we order fried chicken? — Good good good 👎",
+     "¿Pedimos pollo frito? — Bien bien bien 👎",
+     "Group chats, comments", "Verified (web-checked)"),
 ]
 
 DATING = [
@@ -5263,6 +5317,7 @@ CATEGORIES = [
 # Format: ("YYYY-MM-DD", ["단어1", "단어2", ...])
 # ---------------------------------------------------------------------------
 NEW_WORDS_LOG = [
+    ("2026-12-28", ["줴줴이야", "L을 가져가", "운동 많이 된다", "합격 주파수", "먹었음 청년", "전업자녀", "어차피 오늘 울려고 했음", "회사에 와졌어", "좋음좋음좋음"]),
     ("2026-12-21", ["공개연애", "오구오구", "왜 때문에", "난리자베스", "막나귀", "밍글링", "붕세권", "시성비", "안 봐도 비디오", "퍼네이션"]),
     ("2026-12-14", ["거제 야호", "네이비즘", "댕댕이", "육각형 아이돌", "결정사", "CC", "고스팅", "꽁냥이", "서브병"]),
     ("2026-12-07", ["환승이별", "철벽", "월급루팡", "퇴준생", "롬곡", "짬바", "혼영", "멍청비용", "맥싱", "숏툰"]),
@@ -6177,6 +6232,15 @@ ZH_TW_TRANSLATIONS = {
     "시성비": ("時間性價比——跟가성비（CP值）一樣，但看的是花掉的時間換到多少滿足感或便利。", "我沒看兩小時的電影，看了懶人包。시성비最高。"),
     "안 봐도 비디오": ("「不用看也是錄影帶」——事情會怎麼發展完全猜得到，就像「想都不用想」。", "他又睡過頭了？안 봐도 비디오。"),
     "퍼네이션": ("Fun＋Donation：透過本來就喜歡的興趣或日常活動來做公益，例如公益健走、義賣市集。", "這週末要一起參加健走퍼네이션嗎？"),
+    "줴줴이야": ("把「GG」（good game）拉長、搞笑地念成「줴줴」——意思是「完了，輸了」。原本是遊戲用語，現在考試考砸、確定要遲到、計畫泡湯都能用。", "公車剛剛開走了……確定遲到，줴줴이야~"),
+    "L을 가져가": ("英文「take the L」的韓文版：認輸吧，這局你輸了。多半是開玩笑說，常配上在額頭比L的手勢。", "猜拳輸了吧？L을 가져가～"),
+    "운동 많이 된다": ("「運動量很大喔」——開玩笑地形容一件很累、很折磨的事，好像吃苦也算在練身體。", "搬家的東西全是我一個人搬的。운동 많이 된다……"),
+    "합격 주파수": ("開玩笑的「願望頻率」：留言「傳送考試合格的頻率」（或任何願望——「○○成真的頻率」），好像好運能像電波一樣發送。", "明天考試？傳送합격 주파수給你 📡"),
+    "먹었음 청년": ("把統計用語「쉬었음 청년」（回答自己「在休息」、沒工作也沒在找工作的年輕人）改成的玩笑標籤。「我是吃了 청년」＝今天只做了吃這件事。", "整個週末做了什麼？我就是먹었음 청년。"),
+    "전업자녀": ("「全職子女」：沒有工作、跟父母同住、負責做家事的成年子女——像全職主婦／主夫，只是對象是自己的爸媽。", "最近在幹嘛？正在當전업자녀，負責洗碗。"),
+    "어차피 오늘 울려고 했음": ("「反正我今天本來就打算哭」——承認影片或貼文把你弄哭，卻假裝不是它的錯，因為哭本來就在行程裡。", "看了出道時和現在舞台的對比影片……어차피 오늘 울려고 했음。"),
+    "회사에 와졌어": ("字面是「我被到公司了」——用很怪的被動語氣說自己莫名其妙就到了某處。現在什麼「就這樣發生了」的事都能套：「包裹被到了」、「我被到演唱會了」。", "按掉五次鬧鐘，回過神來已經회사에 와졌어。"),
+    "좋음좋음좋음": ("「好好好」——把一個詞重複三次表示很開心或很贊同，模仿2026年電影《極限返航》（Project Hail Mary）裡外星角色的說話方式。常配上👎（角色比錯的讚）。", "要叫炸雞嗎？— 좋음좋음좋음 👎"),
 }
 
 # ---------------------------------------------------------------------------
@@ -7060,6 +7124,15 @@ ZH_CN_TRANSLATIONS = {
     "시성비": ("时间性价比——跟가성비（CP值）一样，但看的是花掉的时间换到多少满足感或便利。", "我没看两小时的电影，看了懒人包。시성비最高。"),
     "안 봐도 비디오": ("“不用看也是录制带”——事情会怎么发展完全猜得到，就像“想都不用想”。", "他又睡过头了？안 봐도 비디오。"),
     "퍼네이션": ("Fun＋Donation：通过本来就喜欢的兴趣或日常活动来做公益，例如公益健走、义卖市集。", "这周末要一起参加健走퍼네이션吗？"),
+    "줴줴이야": ("把“GG”（good game）拉长、搞笑地念成“줴줴”——意思是“完了，输了”。原本是游戏用语，现在考试考砸、确定要迟到、计划泡汤都能用。", "公车刚刚开走了……确定迟到，줴줴이야~"),
+    "L을 가져가": ("英文“take the L”的韩文版：认输吧，这局你输了。多半是开玩笑说，常配上在额头比L的手势。", "猜拳输了吧？L을 가져가～"),
+    "운동 많이 된다": ("“运动量很大喔”——开玩笑地形容一件很累、很折磨的事，好像吃苦也算在练身体。", "搬家的东西全是我一个人搬的。운동 많이 된다……"),
+    "합격 주파수": ("开玩笑的“愿望频率”：留言“发送考试合格的频率”（或任何愿望——“○○成真的频率”），好像好运能像电波一样发送。", "明天考试？发送합격 주파수给你 📡"),
+    "먹었음 청년": ("把统计用语“쉬었음 청년”（回答自己“在休息”、没工作也没在找工作的年轻人）改成的玩笑标签。“我是吃了 청년”＝今天只做了吃这件事。", "整个周末做了什么？我就是먹었음 청년。"),
+    "전업자녀": ("“全职子女”：没有工作、跟父母同住、负责做家事的成年子女——像全职主妇／主夫，只是对象是自己的爸妈。", "最近在干嘛？正在当전업자녀，负责洗碗。"),
+    "어차피 오늘 울려고 했음": ("“反正我今天本来就打算哭”——承认视频或贴文把你弄哭，却假装不是它的错，因为哭本来就在行程里。", "看了出道时和现在舞台的对比视频……어차피 오늘 울려고 했음。"),
+    "회사에 와졌어": ("字面是“我被到公司了”——用很怪的被动语气说自己莫名其妙就到了某处。现在什么“就这样发生了”的事都能套：“包裹被到了”、“我被到演唱会了”。", "按掉五次闹钟，回过神来已经회사에 와졌어。"),
+    "좋음좋음좋음": ("“好好好”——把一个词重复三次表示很开心或很赞同，模仿2026年电影《极限返航》（Project Hail Mary）里外星角色的说话方式。常配上👎（角色比错的赞）。", "要叫炸鸡吗？— 좋음좋음좋음 👎"),
 }
 
 # ---------------------------------------------------------------------------
@@ -7957,6 +8030,15 @@ JA_TRANSLATIONS = {
     "시성비": ("タイパ（タイムパフォーマンス）。가성비（コスパ）の時間版で、かけた時間に対してどれだけ満足や便利さを得られるかで判断すること。", "2時間の映画の代わりに要約動画を見た。タイパ最強。"),
     "안 봐도 비디오": ("「見なくてもビデオ」＝見なくても展開が丸わかり。「目に浮かぶ」「想像つく」に近い。", "また寝坊したって？안 봐도 비디오だね。"),
     "퍼네이션": ("Fun＋Donation。チャリティーウォークやバザーなど、もともと楽しんでいる趣味や日常の活動を通じて寄付すること。", "今週末、ウォーキングの퍼네이션一緒に参加しない？"),
+    "줴줴이야": ("「GG」（good game）を伸ばしてふざけて言った形。「終わった、負けた」という意味。ゲーム発祥で、今はテストの失敗や遅刻確定など、うまくいかない場面全般に使う。", "バスいま行っちゃった…遅刻確定、줴줴이야〜"),
+    "L을 가져가": ("英語の「take the L」の韓国語版。「負けを認めな、今回はあんたの負け」。からかい気味に、おでこにL字の手を当てながら言うことが多い。", "じゃんけん負けたでしょ？L을 가져가〜"),
+    "운동 많이 된다": ("「いい運動になる」——しんどい状況やつらい目に遭ったときに、その苦労をトレーニング扱いして冗談で言う。", "引っ越しの荷物、全部ひとりで運んだ。운동 많이 된다…"),
+    "합격 주파수": ("冗談の「願いが叶う周波数」。「合格する周波数を送ります」（何でも可：「○○になる周波数」）とコメントして、運気を電波みたいに飛ばすノリ。", "明日試験？합격 주파수送るね 📡"),
+    "먹었음 청년": ("統計用語「쉬었음 청년」（仕事も求職もせず「休んでいた」と答える若者）をもじった冗談のラベル。「食べてた青年です」＝今日は食べてただけ。", "週末ずっと何してたかって？ただの먹었음 청년だよ。"),
+    "전업자녀": ("「専業子ども」。仕事をせず親と同居して家事を担う大人の子ども。専業主婦（主夫）の、自分の親版のようなもの。", "最近何してるって？전업자녀として勤務中。皿洗い担当。"),
+    "어차피 오늘 울려고 했음": ("「どうせ今日泣く予定だったし」——動画や投稿で泣いたことを認めつつ、そのせいじゃないふりをするコメント。泣くのは最初から予定通り、という強がり。", "デビュー当時と今のステージ比較動画見た…어차피 오늘 울려고 했음。"),
+    "회사에 와졌어": ("直訳すると「会社に着かされた」。どこかに気づいたら着いていた、という妙な受け身の言い方。今は「荷物が届かされた」「コンサートに来させられた」など、自然とそうなったこと全般に使う。", "アラーム5回止めて、気づいたら회사에 와졌어。"),
+    "좋음좋음좋음": ("「いいいいいい」——単語を3回繰り返して「すごくいい」「賛成」を表す言い方。2026年の映画『プロジェクト・ヘイル・メアリー』の異星人キャラの話し方をまねたもの。キャラが間違えたグッドサインとして👎を添えることが多い。", "チキン頼む？— 좋음좋음좋음 👎"),
 }
 
 # ---------------------------------------------------------------------------
@@ -35514,6 +35596,358 @@ DETAILS = {
             }
         ]
     },
+    "줴줴이야": {
+        "nuance": {
+            "en": "Self-mocking and light; you admit defeat with a laugh instead of getting upset.",
+            "es": "Autoburla ligera: admites la derrota riéndote en vez de enfadarte.",
+            "zh": "自嘲又輕鬆，笑著認輸，而不是真的生氣。",
+            "cn": "自嘲又轻松，笑着认输，而不是真的生气。",
+            "ja": "自虐っぽく軽いノリ。怒るより笑って負けを認める感じ。"
+        },
+        "usage": {
+            "en": "Put it at the end of a sentence: \"시험 줴줴이야\" (\"the exam's a GG\"). People often add \"네?\" or \"엄…\" before it for comic timing.",
+            "es": "Va al final de la frase: \"시험 줴줴이야\" (\"el examen, GG\"). A menudo se antepone \"네?\" o \"엄…\" para darle ritmo cómico.",
+            "zh": "放在句尾：「시험 줴줴이야」（考試GG了）。常在前面加「네?」或「엄…」製造笑點。",
+            "cn": "放在句尾：“시험 줴줴이야”（考试GG了）。常在前面加“네?”或“엄…”制造笑点。",
+            "ja": "文末に付ける：「시험 줴줴이야」（テスト終わった）。前に「네?」や「엄…」を付けて間を作ることが多い。"
+        },
+        "culture": {
+            "en": "It spread from a short clip of a streamer repeatedly shouting it while watching a League of Legends match. It went mainstream in late 2026 after a well-known actor used it in a social media caption.",
+            "es": "Se difundió a partir de un clip de un streamer que lo gritaba una y otra vez mientras veía una partida de League of Legends. Se popularizó a finales de 2026 cuando un actor conocido lo usó en un pie de foto.",
+            "zh": "源自一位實況主看《英雄聯盟》比賽時一直喊這句的短片。2026年底一位知名演員在社群貼文用了它，就更紅了。",
+            "cn": "源自一位实况主看《英雄联盟》比赛时一直喊这句的短片。2026年底一位知名演员在社群贴文用了它，就更红了。",
+            "ja": "配信者が『リーグ・オブ・レジェンド』の試合を見ながら何度も叫んだ短い切り抜きから広まった。2026年末に有名俳優がSNSの投稿で使って一気に一般化した。"
+        },
+        "register": "casual",
+        "similar": [
+            "딸깍"
+        ],
+        "tags": [
+            "internet",
+            "funny",
+            "reaction"
+        ],
+        "sources": [
+            {
+                "title": "“네? 엄..줴줴이야~” 고수가 SNS에 남긴 말, 뜻 유래 알아보니",
+                "publisher": "위키트리",
+                "date": "2026-11-17",
+                "url": "https://www.wikitree.co.kr/articles/1175274"
+            }
+        ]
+    },
+    "L을 가져가": {
+        "nuance": {
+            "en": "Teasing but friendly — rubbing in a small, harmless loss.",
+            "es": "Burlón pero amistoso: restregar una derrota pequeña e inofensiva.",
+            "zh": "調侃但友善，是在糗對方一個無傷大雅的小失敗。",
+            "cn": "调侃但友善，是在糗对方一个无伤大雅的小失败。",
+            "ja": "からかいだけど仲良しのノリ。ちょっとした負けをいじる感じ。"
+        },
+        "usage": {
+            "en": "Say it to someone who just lost a game, bet or argument. Keep it for small things — using it on someone's real failure comes off as mean.",
+            "es": "Se le dice a quien acaba de perder un juego, una apuesta o una discusión. Mejor para cosas pequeñas: usarlo ante un fracaso real suena cruel.",
+            "zh": "對剛輸了遊戲、打賭或爭論的人說。只用在小事上——對別人真正的失敗這樣說會很沒禮貌。",
+            "cn": "对刚输了游戏、打赌或争论的人说。只用在小事上——对别人真正的失败这样说会很没礼貌。",
+            "ja": "ゲームや賭け、言い合いで負けた相手に言う。小さなことだけにすること。本当の失敗に使うと意地悪に聞こえる。"
+        },
+        "culture": {
+            "en": "\"L\" stands for loss. The English phrase spread through a Fortnite emote; in Korea it took off in 2026 through Roblox and short-form videos. People sometimes mishear it as \"애를 가져가\" (\"take the kid\"), which became part of the joke.",
+            "es": "La \"L\" es de loss (derrota). La frase inglesa se difundió por un emote de Fortnite; en Corea despegó en 2026 con Roblox y videos cortos. A veces se oye mal como \"애를 가져가\" (\"llévate al niño\"), y eso se volvió parte del chiste.",
+            "zh": "「L」是loss（輸）。英文說法因《要塞英雄》的表情動作流行；在韓國則是2026年透過Roblox和短影音紅起來。有人會聽成「애를 가져가」（把小孩帶走），這也成了笑點。",
+            "cn": "“L”是loss（输）。英文说法因《要塞英雄》的表情动作流行；在韩国则是2026年通过Roblox和短影音红起来。有人会听成“애를 가져가”（把小孩带走），这也成了笑点。",
+            "ja": "「L」はloss（負け）の略。英語のフレーズは『フォートナイト』のエモートで広まり、韓国では2026年にRobloxやショート動画で流行した。「애를 가져가」（子どもを連れてって）と聞き間違えられることもあり、それもネタになっている。"
+        },
+        "register": "casual",
+        "similar": [
+            "줴줴이야"
+        ],
+        "tags": [
+            "internet",
+            "funny"
+        ],
+        "sources": [
+            {
+                "title": "‘L을 가져가’가 대체 무슨 뜻? 요즘 밈 해독해 드림",
+                "publisher": "캐릿 (Careet, 대학내일)",
+                "date": "2026-10-15",
+                "url": "https://careet.net/2008"
+            }
+        ]
+    },
+    "운동 많이 된다": {
+        "nuance": {
+            "en": "Deadpan and self-mocking; the joke is the calm tone about something clearly rough.",
+            "es": "Humor seco y de autoburla; la gracia está en el tono tranquilo ante algo claramente duro.",
+            "zh": "面無表情式的自嘲，笑點在於用很平靜的語氣說一件明顯很慘的事。",
+            "cn": "面无表情式的自嘲，笑点在于用很平静的语气说一件明显很惨的事。",
+            "ja": "淡々とした自虐。明らかにきついことを落ち着いた口調で言うのが笑いどころ。"
+        },
+        "usage": {
+            "en": "Comment it on videos of someone struggling, or say it about your own hard day: \"출근길 지옥철… 운동 많이 된다\".",
+            "es": "Se comenta en videos de alguien pasándola mal, o se dice de tu propio día duro: \"출근길 지옥철… 운동 많이 된다\".",
+            "zh": "可以留言在別人辛苦掙扎的影片下，或說自己累的一天：「출근길 지옥철… 운동 많이 된다」。",
+            "cn": "可以留言在别人辛苦挣扎的视频下，或说自己累的一天：“출근길 지옥철… 운동 많이 된다”。",
+            "ja": "誰かが苦戦している動画へのコメントや、自分の大変な一日について：「출근길 지옥철… 운동 많이 된다」。"
+        },
+        "culture": {
+            "en": "It comes from an offhand line by a former MMA fighter turned TV personality in a sparring clip that got re-edited and shared widely in 2026.",
+            "es": "Viene de una frase casual de un exluchador de MMA convertido en personalidad de TV, en un clip de sparring que se reeditó y compartió mucho en 2026.",
+            "zh": "出自一位綜合格鬥選手出身的藝人在對練影片裡隨口說的話，這段影片在2026年被剪輯後大量轉傳。",
+            "cn": "出自一位综合格斗选手出身的艺人在对练视频里随口说的话，这段视频在2026年被剪辑后大量转传。",
+            "ja": "総合格闘技出身のタレントがスパーリング動画で何気なく言った一言から。2026年に切り抜きが大量に拡散した。"
+        },
+        "register": "casual",
+        "similar": [
+            "현타"
+        ],
+        "tags": [
+            "internet",
+            "funny"
+        ],
+        "sources": [
+            {
+                "title": "2026년 밈 총정리…올해 나의 한국인 %는? [해시태그]",
+                "publisher": "이투데이",
+                "date": "2026-12-22",
+                "url": "https://www.etoday.co.kr/news/view/2664143"
+            }
+        ]
+    },
+    "합격 주파수": {
+        "nuance": {
+            "en": "Warm and playful — half joke, half real cheering.",
+            "es": "Cálido y juguetón: mitad broma, mitad ánimo de verdad.",
+            "zh": "溫暖又俏皮，一半玩笑一半真心加油。",
+            "cn": "温暖又俏皮，一半玩笑一半真心加油。",
+            "ja": "あたたかくて遊び心がある。半分冗談、半分本気の応援。"
+        },
+        "usage": {
+            "en": "Swap in any wish: \"월급 오르는 주파수\" (\"the raise frequency\"), \"컴백 빨리 하는 주파수\" (\"the comeback-soon frequency\"). Often posted with a 📡 emoji.",
+            "es": "Cambia el deseo: \"월급 오르는 주파수\" (\"la frecuencia del aumento\"), \"컴백 빨리 하는 주파수\" (\"la frecuencia del comeback pronto\"). Suele ir con 📡.",
+            "zh": "可以換成任何願望：「월급 오르는 주파수」（加薪的頻率）、「컴백 빨리 하는 주파수」（快點回歸的頻率）。常配上📡表情。",
+            "cn": "可以换成任何愿望：“월급 오르는 주파수”（加薪的频率）、“컴백 빨리 하는 주파수”（快点回归的频率）。常配上📡表情。",
+            "ja": "願いは何でも入れ替えOK：「월급 오르는 주파수」（昇給の周波数）、「컴백 빨리 하는 주파수」（早くカムバする周波数）。📡の絵文字を添えることが多い。"
+        },
+        "register": "casual",
+        "similar": [
+            "럭키비키"
+        ],
+        "tags": [
+            "internet",
+            "chat"
+        ],
+        "sources": [
+            {
+                "title": "2026년 밈 총정리…올해 나의 한국인 %는? [해시태그]",
+                "publisher": "이투데이",
+                "date": "2026-12-22",
+                "url": "https://www.etoday.co.kr/news/view/2664143"
+            }
+        ]
+    },
+    "먹었음 청년": {
+        "nuance": {
+            "en": "Self-deprecating humor about a lazy or food-filled day; it borrows a serious term, so the tone is wry.",
+            "es": "Humor autocrítico sobre un día flojo o lleno de comida; toma prestado un término serio, así que el tono es irónico.",
+            "zh": "對自己懶散或一直吃的一天自嘲；借用了一個嚴肅的詞，所以語氣帶點苦笑。",
+            "cn": "对自己懒散或一直吃的一天自嘲；借用了一个严肃的词，所以语气带点苦笑。",
+            "ja": "だらけた日や食べてばかりの日の自虐ネタ。真面目な用語を借りているので、ちょっと皮肉っぽいトーン。"
+        },
+        "usage": {
+            "en": "Change the verb to fit your day: \"놀았음 청년\" (\"just played\"), \"잤음 청년\" (\"just slept\"). Use it about yourself, not to tease someone who is actually job-hunting.",
+            "es": "Cambia el verbo según tu día: \"놀았음 청년\" (\"solo jugué\"), \"잤음 청년\" (\"solo dormí\"). Úsalo sobre ti, no para burlarte de alguien que de verdad busca trabajo.",
+            "zh": "動詞可以隨當天換：「놀았음 청년」（只顧玩）、「잤음 청년」（只顧睡）。用來說自己，不要拿來笑真的在找工作的人。",
+            "cn": "动词可以随当天换：“놀았음 청년”（只顾玩）、“잤음 청년”（只顾睡）。用来说自己，不要拿来笑真的在找工作的人。",
+            "ja": "その日に合わせて動詞を変える：「놀았음 청년」（遊んでた）、「잤음 청년」（寝てた）。自分に使うもので、本当に就活中の人をからかうのには使わない。"
+        },
+        "culture": {
+            "en": "\"쉬었음\" (\"was resting\") is an answer option in Korea's official labor survey, and the growing number of young people choosing it became news in 2025–2026. The meme turned the dry phrase into a template.",
+            "es": "\"쉬었음\" (\"estuvo descansando\") es una opción de respuesta en la encuesta laboral oficial de Corea, y el aumento de jóvenes que la eligen fue noticia en 2025–2026. El meme convirtió esa frase seca en plantilla.",
+            "zh": "「쉬었음」（在休息）是韓國官方勞動統計調查的選項之一，選這項的年輕人變多，在2025–2026年成了新聞話題。這個梗把這個生硬的用語變成了套用句型。",
+            "cn": "“쉬었음”（在休息）是韩国官方劳动统计调查的选项之一，选这项的年轻人变多，在2025–2026年成了新闻话题。这个梗把这个生硬的用语变成了套用句型。",
+            "ja": "「쉬었음」（休んでいた）は韓国の公式な労働統計調査の回答項目で、これを選ぶ若者の増加が2025〜2026年にニュースになった。ミームはその硬い言葉をテンプレにした。"
+        },
+        "register": "casual",
+        "similar": [
+            "전업자녀"
+        ],
+        "tags": [
+            "internet",
+            "funny",
+            "food",
+            "worklife"
+        ],
+        "sources": [
+            {
+                "title": "2026년 밈 총정리…올해 나의 한국인 %는? [해시태그]",
+                "publisher": "이투데이",
+                "date": "2026-12-22",
+                "url": "https://www.etoday.co.kr/news/view/2664143"
+            },
+            {
+                "title": "야르 VS 쌰갈, 올해 언급량 1위인 밈은? 밈으로 회고하는 2026 트렌드 총정리",
+                "publisher": "캐릿 (Careet, 대학내일)",
+                "date": "2026-10-27",
+                "url": "https://www.careet.net/2017"
+            }
+        ]
+    },
+    "전업자녀": {
+        "nuance": {
+            "en": "Half joke, half honest — people use it about themselves to make a tough job market sound lighter.",
+            "es": "Mitad broma, mitad sinceridad: se usa sobre uno mismo para hacer más ligero un mercado laboral difícil.",
+            "zh": "半開玩笑半認真，用來說自己，讓艱難的就業環境聽起來輕鬆一點。",
+            "cn": "半开玩笑半认真，用来说自己，让艰难的就业环境听起来轻松一点。",
+            "ja": "半分冗談、半分本音。厳しい就職事情を少し軽く言うために自分について使う。"
+        },
+        "usage": {
+            "en": "Mostly self-description: \"나 전업자녀야\". Calling someone else this can sound like a dig, so be careful.",
+            "es": "Sobre todo para describirse a uno mismo: \"나 전업자녀야\". Decírselo a otra persona puede sonar a pulla.",
+            "zh": "多半用來形容自己：「나 전업자녀야」。拿來說別人可能聽起來像在酸，要小心。",
+            "cn": "多半用来形容自己：“나 전업자녀야”。拿来说别人可能听起来像在酸，要小心。",
+            "ja": "主に自己紹介として：「나 전업자녀야」。他人に言うと嫌味に聞こえることがあるので注意。"
+        },
+        "culture": {
+            "en": "The term came over from a Chinese neologism (全职儿女) and spread in Korea in 2026 amid a tough job market for young people.",
+            "es": "El término viene de un neologismo chino (全职儿女) y se difundió en Corea en 2026 en medio de un mercado laboral difícil para los jóvenes.",
+            "zh": "這個詞源自中國的新詞「全職兒女」，2026年在年輕人就業困難的背景下在韓國流行起來。",
+            "cn": "这个词源自中国的新词“全职儿女”，2026年在年轻人就业困难的背景下在韩国流行起来。",
+            "ja": "中国の新語「全职儿女」から来た言葉で、若者の就職難を背景に2026年に韓国で広まった。"
+        },
+        "register": "everyday",
+        "similar": [
+            "먹었음 청년"
+        ],
+        "tags": [
+            "worklife"
+        ],
+        "sources": [
+            {
+                "title": "야르 VS 쌰갈, 올해 언급량 1위인 밈은? 밈으로 회고하는 2026 트렌드 총정리",
+                "publisher": "캐릿 (Careet, 대학내일)",
+                "date": "2026-10-27",
+                "url": "https://www.careet.net/2017"
+            },
+            {
+                "title": "전업 자녀부터 1인 가장까지",
+                "publisher": "캐릿 (Careet, 대학내일)",
+                "date": "2025-11-12",
+                "url": "https://www.careet.net/1775"
+            }
+        ]
+    },
+    "어차피 오늘 울려고 했음": {
+        "nuance": {
+            "en": "Tsundere-style: tough-acting on the surface, clearly moved underneath.",
+            "es": "Estilo tsundere: duro por fuera, claramente conmovido por dentro.",
+            "zh": "傲嬌式的嘴硬，表面裝沒事，其實明顯被感動到。",
+            "cn": "傲娇式的嘴硬，表面装没事，其实明显被感动到。",
+            "ja": "ツンデレ風。表面は強がりつつ、内心は明らかに感動している。"
+        },
+        "usage": {
+            "en": "Comment it under touching content — fan edits of your favorite, reunion videos, animal stories. Variants: \"마침 울려고 했음\", \"자기 전에 울려고 했음\".",
+            "es": "Se comenta bajo contenido emotivo: edits de tu bias, videos de reencuentros, historias de animales. Variantes: \"마침 울려고 했음\", \"자기 전에 울려고 했음\".",
+            "zh": "留言在感人內容下面——本命的粉絲剪輯、重逢影片、動物故事。變化版：「마침 울려고 했음」、「자기 전에 울려고 했음」。",
+            "cn": "留言在感人内容下面——本命的粉丝剪辑、重逢视频、动物故事。变化版：“마침 울려고 했음”、“자기 전에 울려고 했음”。",
+            "ja": "感動系の投稿の下にコメントする——推しのファン編集動画、再会動画、動物のエピソードなど。バリエーション：「마침 울려고 했음」「자기 전에 울려고 했음」。"
+        },
+        "register": "text",
+        "similar": [
+            "ㅠㅠ",
+            "오열"
+        ],
+        "tags": [
+            "internet",
+            "reaction",
+            "kpop-fan"
+        ],
+        "sources": [
+            {
+                "title": "유행 밈 소개 ← 이 부분 진짜 감동 [2026년 11월 최신 밈 모음]",
+                "publisher": "Gogumafarm (고구마팜)",
+                "date": "2026-11-24",
+                "url": "https://gogumafarm.kr/?p=57875"
+            },
+            {
+                "title": "[Trend A Word #668] 겨울이라 그런가… 눈물이 난다",
+                "publisher": "Trend A Word (maily)",
+                "date": "2026-12-01",
+                "url": "https://maily.so/trendaword/posts/2nznj3emrp5"
+            }
+        ]
+    },
+    "회사에 와졌어": {
+        "nuance": {
+            "en": "Dazed and funny — like you had no say in it and your body just showed up.",
+            "es": "Aturdido y gracioso: como si no hubieras decidido nada y tu cuerpo simplemente apareció ahí.",
+            "zh": "恍惚又好笑，好像自己完全沒做決定，身體就自己出現在那裡了。",
+            "cn": "恍惚又好笑，好像自己完全没做决定，身体就自己出现在那里了。",
+            "ja": "ぼーっとした感じで面白い。自分の意思じゃなく、体が勝手にそこにいた、というニュアンス。"
+        },
+        "usage": {
+            "en": "The grammar is deliberately wrong (\"와지다\" isn't standard), which is the joke. Swap the place: \"콘서트에 와졌어\", \"택배가 와졌어\".",
+            "es": "La gramática es incorrecta a propósito (\"와지다\" no es estándar), y ahí está el chiste. Cambia el lugar: \"콘서트에 와졌어\", \"택배가 와졌어\".",
+            "zh": "文法故意錯（「와지다」不是標準說法），這就是笑點。地點可以換：「콘서트에 와졌어」、「택배가 와졌어」。",
+            "cn": "文法故意错（“와지다”不是标准说法），这就是笑点。地点可以换：“콘서트에 와졌어”、“택배가 와졌어”。",
+            "ja": "文法がわざと間違っている（「와지다」は標準語ではない）のが笑いどころ。場所を入れ替えて：「콘서트에 와졌어」「택배가 와졌어」。"
+        },
+        "culture": {
+            "en": "It went viral in late 2026 after a community post: someone with a sulking boyfriend wrote that they had \"been arrived\" at work, and an X user praised the phrasing.",
+            "es": "Se volvió viral a finales de 2026 tras un post en una comunidad: alguien con un novio enfurruñado escribió que \"había sido llegado\" al trabajo, y un usuario de X elogió la frase.",
+            "zh": "2026年底因一篇社群貼文爆紅：有人在男友鬧彆扭時寫說自己「被到公司了」，一位X用戶稱讚這個說法，就傳開了。",
+            "cn": "2026年底因一篇社群贴文爆红：有人在男友闹别扭时写说自己“被到公司了”，一位X用户称赞这个说法，就传开了。",
+            "ja": "2026年末、あるコミュニティ投稿から広まった。すねている彼氏がいる人が「会社に着かされた」と書き、Xのユーザーがその言い回しを絶賛したのがきっかけ。"
+        },
+        "register": "text",
+        "similar": [],
+        "tags": [
+            "internet",
+            "funny",
+            "chat"
+        ],
+        "sources": [
+            {
+                "title": "유행 밈 소개 ← 이 부분 진짜 감동 [2026년 11월 최신 밈 모음]",
+                "publisher": "Gogumafarm (고구마팜)",
+                "date": "2026-11-24",
+                "url": "https://gogumafarm.kr/?p=57875"
+            }
+        ]
+    },
+    "좋음좋음좋음": {
+        "nuance": {
+            "en": "Cute and nerdy — enthusiastic yes with a movie in-joke.",
+            "es": "Tierno y friki: un sí entusiasta con un guiño a la película.",
+            "zh": "可愛又宅，是帶著電影梗的熱情同意。",
+            "cn": "可爱又宅，是带着电影梗的热情同意。",
+            "ja": "かわいくてちょっとオタクっぽい。映画ネタ入りの全力イエス。"
+        },
+        "usage": {
+            "en": "Repeat any word three times the same way (\"배고픔배고픔배고픔\"), and add 👎 like the character does. The thumbs-down here means approval, not dislike.",
+            "es": "Repite cualquier palabra tres veces igual (\"배고픔배고픔배고픔\") y añade 👎 como el personaje. Aquí el pulgar abajo significa aprobación, no rechazo.",
+            "zh": "任何詞都能照樣重複三次（「배고픔배고픔배고픔」），再像角色一樣加上👎。這裡的倒讚是贊同，不是討厭。",
+            "cn": "任何词都能照样重复三次（“배고픔배고픔배고픔”），再像角色一样加上👎。这里的倒赞是赞同，不是讨厌。",
+            "ja": "どんな単語も同じように3回繰り返し（「배고픔배고픔배고픔」）、キャラのように👎を付ける。ここでの👎は「いいね」の意味で、否定ではない。"
+        },
+        "register": "text",
+        "similar": [
+            "야르"
+        ],
+        "tags": [
+            "internet",
+            "reaction",
+            "praise"
+        ],
+        "sources": [
+            {
+                "title": "2026년 밈 정리 '딸깍'… 올해를 접수한 밈 총결산!",
+                "publisher": "Gogumafarm (고구마팜)",
+                "date": "2026-12-23",
+                "url": "https://gogumafarm.kr/2026년-밈-정리-딸깍-올해를-접수한-밈-총결산/"
+            }
+        ]
+    },
 }
 
 
@@ -35794,80 +36228,12 @@ QUIZ_UI = {
 # order; the home page "trending" strip shows the first three. Every entry must
 # be a `kr` that exists in CATEGORIES. update_main_pages.py injects these into
 # the pages, so edit them here only. The weekly update swaps these out.
-EDITOR_PICKS = ['난리자베스', '공개연애', '붕세권', '시즌그리팅', '가요대전']
+EDITOR_PICKS = ['줴줴이야', '어차피 오늘 울려고 했음', '딸깍', 'L을 가져가', '대상']
 
 # Home page "today's card" — rotates daily through this pool (by date).
-TODAYS_CARD_POOL = ['오구오구', '밍글링', '막나귀', '시성비', '왜 때문에', '안 봐도 비디오', '퍼네이션']
+TODAYS_CARD_POOL = ['회사에 와졌어', '합격 주파수', '좋음좋음좋음', '운동 많이 된다', '먹었음 청년', '야르', '영크크']
 
 QUIZ = [
-    {
-        "type": "meaning",
-        "answer": "롬곡",
-        "options": [
-            "롬곡",
-            "야민정음",
-            "현타",
-            "ㅋㅋ"
-        ]
-    },
-    {
-        "type": "meaning",
-        "answer": "짬바",
-        "options": [
-            "짬바",
-            "예능감",
-            "억텐",
-            "찐텐"
-        ]
-    },
-    {
-        "type": "situation",
-        "answer": "환승이별",
-        "options": [
-            "환승이별",
-            "잠수이별",
-            "권태기",
-            "썸"
-        ],
-        "situation": {
-            "en": "Your friend's boyfriend breaks up with her, and two days later he's posting couple photos with someone he'd clearly been seeing for weeks. Everyone calls it a:",
-            "es": "El novio de tu amiga termina con ella y dos días después ya sube fotos de pareja con alguien con quien claramente salía desde hacía semanas. Todos lo llaman:",
-            "zh": "朋友的男友跟她分手，兩天後就和另一個人發情侶照，看得出來已經交往好幾週了。大家都說這是：",
-            "cn": "朋友的男友跟她分手，两天后就和另一个人发情侣照，看得出来已经交往好几周了。大家都说这是：",
-            "ja": "友達の彼氏が別れを切り出して、2日後にはもう別の人とのカップル写真を投稿。明らかに何週間も前から会っていた。みんなが言うのは："
-        },
-        "note": {
-            "en": "환승이별 = dumping someone for a new partner you already had lined up. 잠수이별 is disappearing without ever saying it's over.",
-            "es": "환승이별 = dejar a alguien por una nueva pareja que ya tenías. 잠수이별 es desaparecer sin decir nunca que se terminó.",
-            "zh": "환승이별＝已經有新對象才甩掉對方。잠수이별則是連分手都沒說就直接消失。",
-            "cn": "환승이별＝已经有新对象才甩掉对方。잠수이별则是连分手都没说就直接消失。",
-            "ja": "환승이별＝次の相手がもういる状態で別れること。잠수이별は別れも告げずに音信不通になること。"
-        }
-    },
-    {
-        "type": "situation",
-        "answer": "멍청비용",
-        "options": [
-            "멍청비용",
-            "탕진잼",
-            "텅장",
-            "영끌"
-        ],
-        "situation": {
-            "en": "You forgot to cancel a free trial, and now you've paid for three months of a streaming service you never watch. That money is your:",
-            "es": "Olvidaste cancelar una prueba gratis y ahora pagaste tres meses de un servicio de streaming que nunca ves. Ese dinero es tu:",
-            "zh": "你忘了取消免費試用，結果付了三個月根本沒在看的串流平台費用。這筆錢叫：",
-            "cn": "你忘了取消免费试用，结果付了三个月根本没在看的串流平台费用。这笔钱叫：",
-            "ja": "無料体験の解約を忘れて、まったく見ていない動画配信サービスに3か月分払ってしまった。このお金は："
-        },
-        "note": {
-            "en": "멍청비용 = money lost to your own carelessness. 탕진잼 is the fun of spending on purpose; 텅장 is the empty bank account afterward.",
-            "es": "멍청비용 = dinero perdido por tu propio descuido. 탕진잼 es la diversión de gastar a propósito; 텅장 es la cuenta vacía que queda.",
-            "zh": "멍청비용＝因為自己粗心白花的錢。탕진잼是故意花錢的樂趣，텅장是花完後空空的帳戶。",
-            "cn": "멍청비용＝因为自己粗心白花的钱。탕진잼是故意花钱的乐趣，텅장是花完后空空的帐户。",
-            "ja": "멍청비용＝自分のうっかりで失ったお金。탕진잼はわざとお金を使う楽しさ、텅장はその後の空っぽの口座。"
-        }
-    },
     {
         "type": "meaning",
         "answer": "서브병",
@@ -36002,6 +36368,74 @@ QUIZ = [
             "zh": "막나귀＝막상 나가려니 귀찮다，「真的要出門了反而好懶」。",
             "cn": "막나귀＝막상 나가려니 귀찮다，“真的要出门了反而好懒”。",
             "ja": "막나귀＝막상 나가려니 귀찮다、「いざ出かけようとすると面倒くさい」。"
+        }
+    },
+    {
+        "type": "meaning",
+        "answer": "줴줴이야",
+        "options": [
+            "줴줴이야",
+            "딸깍",
+            "럭키비키",
+            "야르"
+        ]
+    },
+    {
+        "type": "meaning",
+        "answer": "전업자녀",
+        "options": [
+            "전업자녀",
+            "월급루팡",
+            "퇴준생",
+            "갓생"
+        ]
+    },
+    {
+        "type": "situation",
+        "answer": "어차피 오늘 울려고 했음",
+        "options": [
+            "어차피 오늘 울려고 했음",
+            "현타",
+            "킹받다",
+            "럭키비키"
+        ],
+        "situation": {
+            "en": "You watch a fan edit comparing your favorite's debut stage to now, and you tear up. In the comments you insist the video isn't the reason. You write:",
+            "es": "Ves un edit que compara el escenario de debut de tu bias con el de ahora y se te salen las lágrimas. En los comentarios insistes en que no es por el video. Escribes:",
+            "zh": "你看了一支把本命出道舞台和現在對比的剪輯，眼眶都濕了。但在留言裡堅持不是因為這支影片。你寫：",
+            "cn": "你看了一支把本命出道舞台和现在对比的剪辑，眼眶都湿了。但在留言里坚持不是因为这支视频。你写：",
+            "ja": "推しのデビューステージと今を比べたファン編集動画を見て涙が出た。でもコメントでは動画のせいじゃないと言い張る。書くのは："
+        },
+        "note": {
+            "en": "어차피 오늘 울려고 했음 = \"I was gonna cry today anyway\" — admitting you're moved while acting tough. 현타 is a sobering reality check, not happy tears.",
+            "es": "어차피 오늘 울려고 했음 = \"igual hoy pensaba llorar\": admitir que te conmovió haciéndote el fuerte. 현타 es un baño de realidad, no lágrimas de emoción.",
+            "zh": "어차피 오늘 울려고 했음＝「反正我今天本來就打算哭」，嘴硬地承認被感動。현타是突然清醒過來的空虛感，不是感動的眼淚。",
+            "cn": "어차피 오늘 울려고 했음＝“反正我今天本来就打算哭”，嘴硬地承认被感动。현타是突然清醒过来的空虚感，不是感动的眼泪。",
+            "ja": "어차피 오늘 울려고 했음＝「どうせ今日泣く予定だった」。強がりつつ感動を認める言い方。현타は急に我に返る虚しさで、感動の涙ではない。"
+        }
+    },
+    {
+        "type": "situation",
+        "answer": "L을 가져가",
+        "options": [
+            "L을 가져가",
+            "오구오구",
+            "럭키비키",
+            "갓생"
+        ],
+        "situation": {
+            "en": "You beat your friend at rock-paper-scissors for who pays for coffee. Grinning, you make an L shape on your forehead and say:",
+            "es": "Le ganas a tu amigo en piedra, papel o tijera para ver quién paga el café. Sonriendo, haces una L en la frente y dices:",
+            "zh": "你跟朋友猜拳決定誰請咖啡，結果你贏了。你笑著在額頭比個L說：",
+            "cn": "你跟朋友猜拳决定谁请咖啡，结果你赢了。你笑着在额头比个L说：",
+            "ja": "コーヒー代をかけたじゃんけんで友達に勝った。ニヤッとしておでこにL字を当てて言うのは："
+        },
+        "note": {
+            "en": "L을 가져가 = \"take the L\" — accept the loss. 럭키비키 is about your own good luck, not teasing someone who lost.",
+            "es": "L을 가져가 = \"take the L\": acepta la derrota. 럭키비키 habla de tu propia buena suerte, no de burlarte de quien perdió.",
+            "zh": "L을 가져가＝「take the L」，認輸吧。럭키비키是說自己運氣好，不是在糗輸的人。",
+            "cn": "L을 가져가＝“take the L”，认输吧。럭키비키是说自己运气好，不是在糗输的人。",
+            "ja": "L을 가져가＝「take the L」、負けを認めな。럭키비키は自分の運の良さを言う言葉で、負けた相手をいじる言葉ではない。"
         }
     }
 ]
